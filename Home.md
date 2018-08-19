@@ -1,0 +1,14 @@
+# Requisitos de Software 2018/1
+## Grupo 02 - Instagram
+
+### Equipe
+||Nome|Git|
+|---|--|--|
+|![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|
+|![]()|Adrianne Alves|[@drianne](https://github.com/drianne)|
+|![]()|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|
+|![]()|João Pedro de Lima|[@jplpereira](https://github.com/jplpereira)|
+|![]()|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|
+|![]()|Mariana de Souza|[@marimendes](https://github.com/marimendes)|
+|![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
+|![](https://avatars0.githubusercontent.com/u/26861439?s=70&v=4)|Natália Rodrigues|[@nahmrodrigues](https://github.com/nahmrodrigues)|
