@@ -1,5 +1,4 @@
-# Requisitos de Software 2018/1
-## Grupo 02 - Instagram
+# Desenho e Arquitetura de Software 2018-2
 
 ### Equipe
 ||Nome|Git|
