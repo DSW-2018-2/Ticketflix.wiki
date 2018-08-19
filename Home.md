@@ -6,7 +6,7 @@
 |![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|
 |![]()|Adrianne Alves|[@drianne](https://github.com/drianne)|
 |![]()|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|
-|![](https://avatars1.githubusercontent.com/u/13935419?s=400&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|
+|![](https://avatars1.githubusercontent.com/u/13935419?s=70&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|
 |![]()|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|
 |![]()|Mariana de Souza|[@marimendes](https://github.com/marimendes)|
 |![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
