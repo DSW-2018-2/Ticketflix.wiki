@@ -2,7 +2,7 @@
 ### Dinâmica I
 #### [5W2H](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/5W2H)
 #### [Diagrama de Causa e Efeito](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Diagrama-de-Causa-e-Efeito)
-#### [Rich Picture]()
+#### [Rich Picture](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/RichPicture)
 ### Dinâmica II
 ### Dinâmica III
 ### Dinâmica IV
