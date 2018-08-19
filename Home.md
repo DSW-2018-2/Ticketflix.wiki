@@ -8,6 +8,6 @@
 |![]()|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|
 |![](https://avatars1.githubusercontent.com/u/13935419?s=70&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|
 |![](https://avatars0.githubusercontent.com/u/11671985?s=70&v=4)|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|
-|![](https://avatars3.githubusercontent.com/u/11450196?s=70&v=4)|Mariana de Souza|[@marimendes](https://github.com/marimendes)|
+|![](https://avatars3.githubusercontent.com/u/11450196?s=70&v=4)|Mariana Mendes|[@marimendes](https://github.com/marimendes)|
 |![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
 |![](https://avatars0.githubusercontent.com/u/26861439?s=70&v=4)|Natália Rodrigues|[@nahmrodrigues](https://github.com/nahmrodrigues)|
