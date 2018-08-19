@@ -1,5 +1,5 @@
 ### Dinâmica I
-#### [5W2H]()
+#### [5W2H](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/5W2H)
 #### [Diagrama de Causa e Efeito]()
 #### [Rich Picture]()
 ### Dinâmica II
