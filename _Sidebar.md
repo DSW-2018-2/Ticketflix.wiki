@@ -8,4 +8,4 @@
 ### Dinâmica IV
 ### Dinâmica V
 ### Extras
-- [Atas de Reunião]()
+- [Atas de Reunião](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Atas-de-Reunião)
