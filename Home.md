@@ -11,3 +11,11 @@
 |![](https://avatars3.githubusercontent.com/u/11450196?s=70&v=4)|Mariana Mendes|[@marimendes](https://github.com/marimendes)|
 |![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
 |![](https://avatars0.githubusercontent.com/u/26861439?s=70&v=4)|Natália Rodrigues|[@nahmrodrigues](https://github.com/nahmrodrigues)|
+
+### Colaboradores 
+
+Farão parte como consultores do projeto, apenas a professora, que terá como papel avaliar os artefatos criados assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.
+
+|Nome|E-mail|Git|
+|---|--|--|
+|Milene Serrano|mileneserrano@gmail.com|[@mileneserrano](https://github.com/mileneserrano)|
