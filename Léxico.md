@@ -8,9 +8,9 @@
 | Performance divulgada por um estabelecimento (cinemas, teatros, casas de show e afins). |
 | Atividade desenvolvida com o objetivo  de entreter. Pode ser caracterizada por um exercício teatral ou musical, por exemplo. |
 | **Impacto** |
-| É divulgada por cinemas, teatros e casas de show. |
-| Atrai um público específico. |
-| Faz parte da programação do estabelecimento. |
+| Uma atração é divulgada por cinemas, teatros e casas de show. |
+| Uma atração cativa um público específico. |
+| A atração faz parte da programação de um estabelecimento. |
 
 | Classificação Etária <a name="classificacaoEtaria"></a>|
 | -- |
@@ -20,6 +20,19 @@
 | Limite de idade estabelecido para assistir à uma atividade de entretenimento, como filme, show, musical ou peças de teatro. |
 | Informação prestada às famílias sobre a faixa de idade para a qual obras audiovisuais não são indicadas. |
 | **Impacto** |
-| Identifica o público de uma [atração](#atracao). |
-| Restringe o acesso a uma [exibição](#atracao). |
-| Garante que o conteúdo exposto só será percebido por um público com maturidade para lidar com todas as situações apresentadas (nudez, sexo, violência, etc) |
+| Um público só poderá assistir a uma [atração](#atracao) se tiver idade de acordo à faixa etária estabelecida. |
+| Um estabelecimento que exibe obras audiovisuais deve divulgar a faixa etária permitida. |
+| Uma [atração](#atracao) recebe classificação etária de acordo com as situações apresentadas (nudez, sexo, violência, etc) |
+
+| Sessão <a name="sessão"></a>|
+| -- |
+| **Sinônimos** |
+| Apresentação, espetáculo, exibição. |
+| **Noção** |
+| É um espaço de tempo de um espetáculo de cinema, teatro, etc. |
+| Compreende o tempo de execução de uma [atração](#atracao) em um estabelecimento para um público |
+| **Impacto** |
+| Uma sessão é contemplada por um público. |
+| A sessão identifica a exibição de uma [atração](#atracao). |
+| Uma sessão, quando criada, passa a fazer parte da programação de um estabelecimento (cinema, teatro, etc). |
+| O lançamento de um espetáculo necessita da criação de uma sessão. |
