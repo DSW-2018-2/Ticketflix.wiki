@@ -5,21 +5,21 @@
 |---|---|---|---|
 |Andrew Lucas|20/08/2018|Criação e iniciação do documento|0.0.1|
 
-1. [Introdução](#1-Introdução)  
-1.1 [Referências](#11-Referências)	  
-2. [Posicionamento](#2-Posicionamento)	  
-2.1 [Descrição do Problema](#21-Descrição-do-Problema)	  
-2.2 [Sentença de Posição do Produto](#22-Sentença-de-Posição-do-Produto)	  
-3. [Descrições dos Envolvidos e Usuários](#3-Descrições-dos-Envolvidos-e-Usuários)  
-3.1 [Resumo dos Envolvidos](#31-Resumo-dos-Envolvidos)	  
-3.2 [Resumo dos Usuários](#32-Resumo-dos-Usuários)	  
-3.3 [Principais Necessidades dos Usuários ou dos Envolvidos](#33-Principais-Necessidades-dos-Usuários-ou-dos-Envolvidos)	  
-3.4 [Alternativas e Concorrência](#34-Alternativas-e-Concorrência)	  
-4. [Visão Geral do Produto](#4-Visão-Geral-do-Produto)	  
-4.1 [Perspectiva do Produto](#41-Perspectiva-do-Produto)  
-4.2 [Suposições e Dependências](#42-Suposições-e-Dependências)  
-5. [Recursos do Produto](#5-Recursos-do-Produto)  
-6. [Outros Requisitos do Produto](#6-Outros-Requisitos-do-Produto)  
+1. [Introdução](#1-introdução)  
+1.1 [Referências](#11-referências)	  
+2. [Posicionamento](#2-posicionamento)	  
+2.1 [Descrição do Problema](#21-descrição-do-problema)	  
+2.2 [Sentença de Posição do Produto](#22-sentença-de-posição-do-produto)	  
+3. [Descrições dos Envolvidos e Usuários](#3-descrições-dos-envolvidos-e-usuários)  
+3.1 [Resumo dos Envolvidos](#31-resumo-dos-envolvidos)	  
+3.2 [Resumo dos Usuários](#32-resumo-dos-usuários)	  
+3.3 [Principais Necessidades dos Usuários ou dos Envolvidos](#33-principais-necessidades-dos-usuários-ou-dos-envolvidos)	  
+3.4 [Alternativas e Concorrência](#34-alternativas-e-concorrência)	  
+4. [Visão Geral do Produto](#4-visão-geral-do-produto)	  
+4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)  
+4.2 [Suposições e Dependências](#42-suposições-e-dependências)  
+5. [Recursos do Produto](#5-recursos-do-produto)  
+6. [Outros Requisitos do Produto](#6-outros-requisitos-do-produto)  
 
 ## 1. Introdução
 Este documento tem como finalidade definir, quais são as necessidades e recursos dos envolvidos no Projeto. Preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.
