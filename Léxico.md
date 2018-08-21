@@ -48,3 +48,19 @@
 | Uma sala comporta o público de uma [sessão](#sessao). |
 | Para executar uma exibição é preciso reservar uma sala. |
 | Um estabelecimento (cinema, teatro, etc) deve possuir uma quantidade de salas suficiente para atender à sua programação e público estimado. |
+
+| Filme <a name="filme"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Produto audiovisual originado em estúdio e exibido no cinema, televisão ou outro veículo. |
+| Obra de arte proveniente de um conjunto de atores, equipe técnica, diretor, entre outros que, munidos de um roteiro, geram um produto audiovisual. |
+| **Impacto** |
+| Uma [sala](#sala) de cinema é alocada para a reprodução de um filme. |
+| A exibição de um filme produz uma [sessão](#sessao) no cinema e necessita da alocação de uma [sala](#sala). |
+| A obtenção de um filme por um cinema produz um período de lançamento. |
+| Um filme faz parte da programação de um cinema. |
+| Um filme pode ser apresentado em versão 2D ou 3D. |
+| Um [cinéfilo](cinefilo) assiste filmes recorrentemente. |
+| Os filmes possuem uma [classificação etária](#classificacaoEtaria). |  
