@@ -77,3 +77,14 @@
 | Os estabelecimentos que oferecem atrações produzem e comercializam ingressos. |
 | O valor pago por um ingresso pode ser integral ou meia entrada, sendo o segundo disponível para o público de estudantes. |
 | Os ingressos limitam o número de pessoas em uma [sessão](#sessao), auxiliando no controle das [salas](#sala). |
+
+| Cinéfilo <a name="cinefilo"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Pessoa que possui grande apreço por cinema, seja como arte ou forma de lazer. |
+| Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
+| **Impacto** |
+| Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
+| Nas estréias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
