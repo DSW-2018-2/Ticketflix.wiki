@@ -4,7 +4,7 @@
 - [Diagrama de Causa e Efeito](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Diagrama-de-Causa-e-Efeito)
 - [RichPicture](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/RichPicture)
 - [Documento de Visão](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Documento-de-Visão)
-- Léxico
+- [Léxico](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/L%C3%A9xico)
 - [Brainstorming](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Brainstorming)
 ### Dinâmica II
 ### Dinâmica III
