@@ -64,3 +64,16 @@
 | Um filme pode ser apresentado em versão 2D ou 3D. |
 | Um [cinéfilo](cinefilo) assiste filmes recorrentemente. |
 | Os filmes possuem uma [classificação etária](#classificacaoEtaria). |  
+
+| Ingresso <a name="ingresso"></a>|
+| -- |
+| **Sinônimos** |
+|  Bilhete, entrada, convite |
+| **Noção** |
+| Documento digital ou físico que garante a participação em um [espetáculo](#atracao). |
+| **Impacto** |
+| Sem um ingresso não é possível assistir à uma [atração](#atracao). |
+| Os ingressos arrecadam dinheiro do público para obtenção de lucro. |
+| Os estabelecimentos que oferecem atrações produzem e comercializam ingressos. |
+| O valor pago por um ingresso pode ser integral ou meia entrada, sendo o segundo disponível para o público de estudantes. |
+| Os ingressos limitam o número de pessoas em uma [sessão](#sessao), auxiliando no controle das [salas](#sala). |
