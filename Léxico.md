@@ -2,9 +2,9 @@
 
 | nomeLéxico <a name="tag_nome"></a>|
 | -- |
-| **Sinônimos**
-| 
-| **Noção**
-| 
-| **Impacto**
-| 
+| **Sinônimos** |
+|  |
+| **Noção** |
+|  |
+| **Impacto** |
+|  |
