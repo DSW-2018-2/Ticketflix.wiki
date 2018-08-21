@@ -36,3 +36,15 @@
 | A sessão identifica a exibição de uma [atração](#atracao). |
 | Uma sessão, quando criada, passa a fazer parte da programação de um estabelecimento (cinema, teatro, etc). |
 | O lançamento de um espetáculo necessita da criação de uma sessão. |
+
+| Sala <a name="sala"></a>|
+| -- |
+| **Sinônimos** |
+| anfiteatro |
+| **Noção** |
+| Espaço físico onde uma [sessão](#sessão) é alocada. |
+| Compreende o local em que ocorre a exibição de um filme, concerto ou apresentação teatral. |
+| **Impacto** |
+| Uma sala comporta o público de uma [sessão](#sessao). |
+| Para executar uma exibição é preciso reservar uma sala. |
+| Um estabelecimento (cinema, teatro, etc) deve possuir uma quantidade de salas suficiente para atender à sua programação e público estimado. |
