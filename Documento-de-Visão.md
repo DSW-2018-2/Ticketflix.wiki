@@ -5,21 +5,21 @@
 |---|---|---|---|
 |Andrew Lucas|20/08/2018|Criação e iniciação do documento|0.0.1|
 
-1. [Introdução](#1-Introdução)	
-1.1 [Referências](#11-Referências)	
-2. [Posicionamento](#2-Posicionamento)	
-2.1 [Descrição do Problema](#21-Descrição-do-Problema)	
-2.2 [Sentença de Posição do Produto](#22-Sentença-de-Posição-do-Produto)	
-3. [Descrições dos Envolvidos e Usuários](#3-Descrições-dos-Envolvidos-e-Usuários)
-3.1 [Resumo dos Envolvidos](#31-Resumo-dos-Envolvidos)	
-3.2 [Resumo dos Usuários](#32-Resumo-dos-Usuários)	
-3.3 [Principais Necessidades dos Usuários ou dos Envolvidos](#33-Principais-Necessidades-dos-Usuários-ou-dos-Envolvidos)	
-3.4 [Alternativas e Concorrência](#34-Alternativas-e-Concorrência)	
-4. [Visão Geral do Produto](#4-Visão-Geral-do-Produto)	
-4.1 [Perspectiva do Produto](#41-Perspectiva-do-Produto)
-4.2 [Suposições e Dependências](#42-Suposições-e-Dependências)
-5. [Recursos do Produto](#5-Recursos-do-Produto)
-6. [Outros Requisitos do Produto](#6-Outros-Requisitos-do-Produto)
+1. [Introdução](#1-Introdução)  
+1.1 [Referências](#11-Referências)	  
+2. [Posicionamento](#2-Posicionamento)	  
+2.1 [Descrição do Problema](#21-Descrição-do-Problema)	  
+2.2 [Sentença de Posição do Produto](#22-Sentença-de-Posição-do-Produto)	  
+3. [Descrições dos Envolvidos e Usuários](#3-Descrições-dos-Envolvidos-e-Usuários)  
+3.1 [Resumo dos Envolvidos](#31-Resumo-dos-Envolvidos)	  
+3.2 [Resumo dos Usuários](#32-Resumo-dos-Usuários)	  
+3.3 [Principais Necessidades dos Usuários ou dos Envolvidos](#33-Principais-Necessidades-dos-Usuários-ou-dos-Envolvidos)	  
+3.4 [Alternativas e Concorrência](#34-Alternativas-e-Concorrência)	  
+4. [Visão Geral do Produto](#4-Visão-Geral-do-Produto)	  
+4.1 [Perspectiva do Produto](#41-Perspectiva-do-Produto)  
+4.2 [Suposições e Dependências](#42-Suposições-e-Dependências)  
+5. [Recursos do Produto](#5-Recursos-do-Produto)  
+6. [Outros Requisitos do Produto](#6-Outros-Requisitos-do-Produto)  
 
 ## 1. Introdução
 Este documento tem como finalidade definir, quais são as necessidades e recursos dos envolvidos no Projeto. Preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.
@@ -35,7 +35,7 @@ A tabela a baixo descreve qual o problema a ser solucionado, quem ele afeta, qua
 |**afetando**| o público interessado em comprar ingressos para esssas atrações|
 |**cujo impacto é**| pessoas não conseguem comprar seus ingressos, e assim ficam imposisbilitadas de assistir aos filmes/shows, gerando reclamações ao estabelecimento responsável, levando a perda de clientes|
 |**uma boa solução seria**| uma aplicação digital disponível na internet, onde as interessados possam vizualizar o catálogo com as atrações do estabelecimento, e conseguir comprar seu ingresso, diretamente pela aplicação, evitando filas e reclamações|
-|
+|||
 
 ### 2.2 Sentença de Posição do Produto	
 A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido, e qual o seu diferencial diante do mercado:
@@ -48,7 +48,7 @@ A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido, e q
 **Que**|garante que os interessados possam comprar ingressos para atrações, de qualquer lugar, sem fila, e sem perca de tempo, gerando assim uma maior satisfação.
 **Diferente da**| [Ingressos.com](https://www.ingresso.com), que divulga atrações de vários estabelecimentos em uma unica plataforma genérica.
 **Nosso produto**|permitirá que empresas possuam suas próprias instâncias da plataforma. Tornando-se uma plataforma mais personalizada ao estilo do estabelecimento.
-|
+|||
 
 ## 3. Descrições dos Envolvidos e Usuários	
 ### 3.1 Resumo dos Envolvidos	
