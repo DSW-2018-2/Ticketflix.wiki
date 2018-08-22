@@ -5,10 +5,20 @@
 | **Sinônimos** |
 | Artista |
 | **Noção** |
-| É a pessoa que representa em um [filme](#filme) ou [peça de teatro](#peca-de-teatro) |
+| É a pessoa que representa em um [filme](#filme) ou [peça de teatro](#peca-de-teatro). |
 | **Impacto** |
 | Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
 | Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
+
+| Assento <a name="assento"></a> |
+| -- |
+| **Sinônimos** |
+| Poltrona, cadeira |
+| **Noção** |
+| Local onde o espectador senta para assistir uma [atração](#atracao). |
+| **Impacto** |
+| Deve-se ter tanto a quantidade total de assentos do local onde a [atração](#atracao) será apresentada quanto a quantidade (e se possível quais) ainda estão disponíveis. |
+| Caso os assentos sejam numerados, é necessário que o [cliente](#cliente) possa escolher sua poltrona, entre as ainda disponíveis, durante a compra do [ingresso](#ingresso). |
 
 | Atração <a name="atracao"></a>|
 | -- |
@@ -47,6 +57,16 @@
 | Um cliente necessita ter informações sobre o local no qual a [atração](#atracao) será exibida (como [localização](#localizacao) e [horário de funcionamento](#horario-de-funcionamento)) assim como da própria atração (como [preço](#preco) e [classificação etária](#classificacao-etaria)). |
 | Um cliente deve ser auxiliado a usar o site com êxito. |
 | Um cliente deve ter como checar seu histórico de compras e o estado dessas. |
+
+| Diretor <a name="diretor"></a>|
+| -- |
+| **Sinônimos** |
+| Cineasta |
+| **Noção** |
+| Pessoa que dirige o [filme](#filme) ou a [peça de teatro](#peca-de-teatro). |
+| **Impacto** |
+| O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
+| O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
 
 | Sessão <a name="sessão"></a>|
 | -- |
