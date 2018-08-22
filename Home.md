@@ -1,4 +1,5 @@
-# Desenho e Arquitetura de Software 2018-2
+# Ticketflix
+## Desenho e Arquitetura de Software 2018-2
 
 ### Equipe
 ||Nome|Git|
