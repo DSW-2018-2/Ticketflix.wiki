@@ -88,3 +88,40 @@
 | Um filme pode ser apresentado em versão 2D ou 3D. |
 | Um [cinéfilo](cinefilo) assiste filmes recorrentemente. |
 | Os filmes possuem uma [classificação etária](#classificacaoEtaria). |
+
+| Ingresso <a name="ingresso"></a>|
+| -- |
+| **Sinônimos** |
+|  Bilhete, entrada, convite |
+| **Noção** |
+| Documento digital ou físico que garante a participação em um [espetáculo](#atracao). |
+| **Impacto** |
+| Sem um ingresso não é possível assistir à uma [atração](#atracao). |
+| Os ingressos arrecadam dinheiro do público para obtenção de lucro. |
+| Os estabelecimentos que oferecem atrações produzem e comercializam ingressos. |
+| O valor pago por um ingresso pode ser integral ou meia entrada, sendo o segundo disponível para o público de estudantes. |
+| Os ingressos limitam o número de pessoas em uma [sessão](#sessao), auxiliando no controle das [salas](#sala). |
+
+| Cinéfilo <a name="cinefilo"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Pessoa que possui grande apreço por cinema, seja como arte ou forma de lazer. |
+| Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
+| **Impacto** |
+| Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
+| Nas estréias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
+
+| Estréia <a name="estreia"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Consiste na apresenção de um espetáculo pela primeira vez. |
+| Denota a primeira exibição de um filme adquirido por um cinema. |
+| **Impacto** |
+| A estréia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
+| As estréias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
+| As estréias marcam filmes que entrarão em cartaz. |
+| Quando um filme entra pra lista de estréia inicia-se a venda dos ingressos de pré-estréia. |
