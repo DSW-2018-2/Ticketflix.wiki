@@ -1,5 +1,26 @@
 ## Léxicos do Domínio da aplicação
 
+| 2D <a name="2d"></a>|
+| -- |
+| **Sinônimos** |
+| Bidimensional |
+| **Noção** |
+| É quando o [filme](#filme) não passa uma falsa noção de profundidade através do uso de tecnologias. |
+| **Impacto** |
+| Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
+
+| 3D <a name="3d"></a>|
+| -- |
+| **Sinônimos** |
+| Tridimensional |
+| **Noção** |
+| É quando o [filme](#filme) passa uma falsa noção de profundidade através do uso de tecnologias. |
+| **Impacto** |
+| Um filme em 3D costuma ter o ingresso mais caro do que sua contraparte [2D](#2d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 3D e/ou [2D](#2d) |
+| Existem diversas tecnologias possíveis para serem usadas em uma [sala](#sala) 3D, sendo relevante divulgar o nome daquela usada na sala. |
+
 | Ator <a name="ator"></a>|
 | -- |
 | **Sinônimos** |
