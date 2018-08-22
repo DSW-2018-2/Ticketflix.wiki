@@ -91,7 +91,7 @@ Os interessados desejam uma solução que permita a compra de seus ingressos de 
 Espera-se que a plataforma seja autossuficiente, centralizando nela, todo o processo de escolha até a compra do ingresso. Utilizando ferramentas de terceiros somente na etapa de pagamento, como as plataformas de pagamento PayPal e PagSeguro. Pelo lado do estabelecimento, é esperado que a plataforma realize um controle das vendas, não permitindo que sejam vendidos mais ingressos que a capacidade do local. 
 
 ## 5. Recursos do Produto	
-Na plataforma será exibido as atrações que estam ou estarão com a compra de ingressos disponíveis. Assim o usuário final(cliente do estabelecimento), poderá selecionar qual das atrações ele deseja comprar ingresso(s), para realizar a compra ele precisa está logado na plataforma.  
+Na plataforma será exibido as atrações que estão ou estarão com a compra de ingressos disponíveis. Assim o usuário final(cliente do estabelecimento), poderá selecionar qual das atrações ele deseja comprar ingresso(s), para realizar a compra ele precisa está logado na plataforma.  
 Para o administrador da plataforma(funcionário do estabelecimento), o sistema irá possibilitar o cadastro e gerenciamento das atrações oferecidas na plataforma.  
 Durante o processo de compra o usuário passará por algumas etapas que podem variar de acordo com o tipo de atração, como escolha de assentos, no caso de cinemas e teatros, ou escolha do tipo de ingresso (vip, camarote, etc), no caso de shows. Cada etapa dessa será mapeada e deverá mostrar ao usuário quais etapas concluídas e quais ainda faltam, a fim de tornar o processo mais claro e prevísivel.  
 
