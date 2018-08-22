@@ -1,25 +1,14 @@
 ## Léxicos do Domínio da aplicação
 
-| 2D <a name="2d"></a>|
+| Assento <a name="assento"></a> |
 | -- |
 | **Sinônimos** |
-| Bidimensional |
+| Poltrona, cadeira |
 | **Noção** |
-| É quando o [filme](#filme) não passa uma falsa noção de profundidade através do uso de tecnologias. |
+| Local onde o espectador senta para assistir uma [atração](#atracao). |
 | **Impacto** |
-| Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
-| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
-
-| 3D <a name="3d"></a>|
-| -- |
-| **Sinônimos** |
-| Tridimensional |
-| **Noção** |
-| É quando o [filme](#filme) passa uma falsa noção de profundidade através do uso de tecnologias. |
-| **Impacto** |
-| Um filme em 3D costuma ter o ingresso mais caro do que sua contraparte [2D](#2d). |
-| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 3D e/ou [2D](#2d) |
-| Existem diversas tecnologias possíveis para serem usadas em uma [sala](#sala) 3D, sendo relevante divulgar o nome daquela usada na sala. |
+| Deve-se ter tanto a quantidade total de assentos do local onde a [atração](#atracao) será apresentada quanto a quantidade (e se possível quais) ainda estão disponíveis. |
+| Caso os assentos sejam numerados, é necessário que o [cliente](#cliente) possa escolher sua poltrona, entre as ainda disponíveis, durante a compra do [ingresso](#ingresso). |
 
 | Ator <a name="ator"></a>|
 | -- |
@@ -30,16 +19,6 @@
 | **Impacto** |
 | Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
 | Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
-
-| Assento <a name="assento"></a> |
-| -- |
-| **Sinônimos** |
-| Poltrona, cadeira |
-| **Noção** |
-| Local onde o espectador senta para assistir uma [atração](#atracao). |
-| **Impacto** |
-| Deve-se ter tanto a quantidade total de assentos do local onde a [atração](#atracao) será apresentada quanto a quantidade (e se possível quais) ainda estão disponíveis. |
-| Caso os assentos sejam numerados, é necessário que o [cliente](#cliente) possa escolher sua poltrona, entre as ainda disponíveis, durante a compra do [ingresso](#ingresso). |
 
 | Atração <a name="atracao"></a>|
 | -- |
@@ -52,6 +31,67 @@
 | Uma atração é divulgada por cinemas, teatros e casas de show. |
 | Uma atração cativa um público específico. |
 | A atração faz parte da programação de um estabelecimento. |
+
+| Bilheteria <a name="bilheteria"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local físico (balcão, orifício na parede, janela ou portão) onde é possível obter [ingressos](#ingresso) para assistir à uma [atração](#atracao). |
+| Responsável por possibilitar a compra presencial de [ingressos](#ingresso). |
+| **Impacto** |
+| Os ingressos e combos são ofertados por meio da bilheteria em cinemas. |
+| A bilheteria solicita identidade estudantil como comprovante de meia entrada. |
+| Problemas relacionados à compra de ingressos podem ser resolvidos na bilheteria. |
+
+| Bomboniere <a name="bomboniere"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local no cinema ou outro estabelecimento onde são vendidos alimentos : Doces, balas, chicletes, chocolates, refrigerantes, etc. |
+| Responsável por comercializar também artigos temáticos dos filmes, como copos ou baldes. |
+| **Impacto** |
+| A bomboniere garante que o espectador possa se alimentar durante a [sessão](#sessao) de um filme. |
+| A bomboniere movimenta dinheiro no cinema. |
+| A venda de [ingressos](#ingresso) para os filmes [em cartaz](#emCartaz) aumenta as vendas na bomboniere. |
+
+| Combo <a name="combo"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Combinação de produtos. |
+| Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
+| **Impacto** |
+| A venda de combos arrecada dinheiro para o cinema. |
+| O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
+| O combo atrai alguns clientes por apresentar aspecto temático. |
+| O combo é ofertado no momento da compra de ingressos no cinema. |
+
+| Carrinho <a name="carrinho"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local no design de um site que representa as compras que estão sendo realizadas. |
+| Reponsável por manter os rastros dos objetos que estão sendo adquiridos, sejam eles ingressos de [atrações](#atracao) ou combos comercializados por cinemas. |
+| **Impacto** |
+| O carrinho comporta todos os itens selecionados em uma compra de ingressos. |
+| Ao colocar um item no carrinho, é feita uma reserva do mesmo. |
+| Se um item é retirado do carrinho, pressupõe-se que não será adquirido. |
+| A partir do carrinho, é possível finalizar a compra, realizando o pagamento. |
+
+| Cinéfilo <a name="cinefilo"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Pessoa que possui grande apreço por cinema, seja como arte ou forma de lazer. |
+| Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
+| **Impacto** |
+| Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
+| Nas estreias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
 
 | Classificação Etária <a name="classificacaoEtaria"></a>|
 | -- |
@@ -89,30 +129,51 @@
 | O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
 | O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
 
-| Sessão <a name="sessão"></a>|
+| 2D <a name="doisD"></a>|
 | -- |
 | **Sinônimos** |
-| Apresentação, espetáculo, exibição. |
+| Bidimensional |
 | **Noção** |
-| É um espaço de tempo de um espetáculo de cinema, teatro, etc. |
-| Compreende o tempo de execução de uma [atração](#atracao) em um estabelecimento para um público |
+| É quando o [filme](#filme) não passa uma falsa noção de profundidade através do uso de tecnologias. |
 | **Impacto** |
-| Uma sessão é contemplada por um público. |
-| A sessão identifica a exibição de uma [atração](#atracao). |
-| Uma sessão, quando criada, passa a fazer parte da programação de um estabelecimento (cinema, teatro, etc). |
-| O lançamento de um espetáculo necessita da criação de uma sessão. |
+| Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
 
-| Sala <a name="sala"></a>|
+| Em breve <a name="emBreve"></a>|
 | -- |
 | **Sinônimos** |
-| anfiteatro |
+|  |
 | **Noção** |
-| Espaço físico onde uma [sessão](#sessão) é alocada. |
-| Compreende o local em que ocorre a exibição de um filme, concerto ou apresentação teatral. |
+| Filme ou [atração](#atracao) possui data futura para ser exibido por um estabelecimento. |
+| Ocorre quando se inicia a divulgação do cartaz de um filme que será lançado. |
 | **Impacto** |
-| Uma sala comporta o público de uma [sessão](#sessao). |
-| Para executar uma exibição é preciso reservar uma sala. |
-| Um estabelecimento (cinema, teatro, etc) deve possuir uma quantidade de salas suficiente para atender à sua programação e público estimado. |
+| Um filme que será lançado em breve possui data fixa para [estreia](#estreia) nos cinemas. |
+| Se um filme possui status "Em breve", não é possível ainda adquirir [ingresso](#ingresso), pois o mesmo não está [em cartaz](emCartaz). |
+
+| Em cartaz <a name="emCartaz"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Filme está sendo exibido no cinema. |
+| Ocorre quando um filme sai do status de estreia e adquire horários de exibição. |
+| **Impacto** |
+| Quando um filme entra em cartaz passam a ser vendidos ingressos de acordo com a sua programação. |
+| Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
+| Um filme entra em cartaz após a estreia. |
+
+| Estreia <a name="estreia"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Consiste na apresenção de um espetáculo pela primeira vez. |
+| Denota a primeira exibição de um filme adquirido por um cinema. |
+| **Impacto** |
+| A estreia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
+| As estreias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
+| As estreias marcam filmes que entrarão em cartaz. |
+| Quando um filme entra pra lista de estreia inicia-se a venda dos ingressos de pré-estreia. |
 
 | Filme <a name="filme"></a>|
 | -- |
@@ -143,53 +204,6 @@
 | O valor pago por um ingresso pode ser integral ou meia entrada, sendo o segundo disponível para o público de estudantes. |
 | Os ingressos limitam o número de pessoas em uma [sessão](#sessao), auxiliando no controle das [salas](#sala). |
 
-| Cinéfilo <a name="cinefilo"></a>|
-| -- |
-| **Sinônimos** |
-|  |
-| **Noção** |
-| Pessoa que possui grande apreço por cinema, seja como arte ou forma de lazer. |
-| Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
-| **Impacto** |
-| Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
-| Nas estreias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
-
-| estreia <a name="estreia"></a>|
-| -- |
-| **Sinônimos** |
-|  |
-| **Noção** |
-| Consiste na apresenção de um espetáculo pela primeira vez. |
-| Denota a primeira exibição de um filme adquirido por um cinema. |
-| **Impacto** |
-| A estreia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
-| As estreias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
-| As estreias marcam filmes que entrarão em cartaz. |
-| Quando um filme entra pra lista de estreia inicia-se a venda dos ingressos de pré-estreia. |
-
-| Em cartaz <a name="emCartaz"></a>|
-| -- |
-| **Sinônimos** |
-|  |
-| **Noção** |
-| Filme está sendo exibido no cinema. |
-| Ocorre quando um filme sai do status de estreia e adquire horários de exibição. |
-| **Impacto** |
-| Quando um filme entra em cartaz passam a ser vendidos ingressos de acordo com a sua programação. |
-| Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
-| Um filme entra em cartaz após a estreia. |
-
-| Em breve <a name="emBreve"></a>|
-| -- |
-| **Sinônimos** |
-|  |
-| **Noção** |
-| Filme ou [atração](#atracao) possui data futura para ser exibido por um estabelecimento. |
-| Ocorre quando se inicia a divulgação do cartaz de um filme que será lançado. |
-| **Impacto** |
-| Um filme que será lançado em breve possui data fixa para [estreia](#estreia) nos cinemas. |
-| Se um filme possui status "Em breve", não é possível ainda adquirir [ingresso](#ingresso), pois o mesmo não está [em cartaz](emCartaz). |
-
 | Lançamento <a name="lancamento"></a>|
 | -- |
 | **Sinônimos** |
@@ -216,52 +230,38 @@
 | A pré-estreia caracteriza o início da venda de [ingressos](#ingresso) para um filme [lançamento](#lancamento). |
 | O público presente na pré-estreia auxilia o cinema no gerenciamento de [salas](#sala) e na montagem da programação. |
 
-| Combo <a name="combo"></a>|
+| Sala <a name="sala"></a>|
 | -- |
 | **Sinônimos** |
-|  |
+| anfiteatro |
 | **Noção** |
-| Combinação de produtos. |
-| Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
+| Espaço físico onde uma [sessão](#sessão) é alocada. |
+| Compreende o local em que ocorre a exibição de um filme, concerto ou apresentação teatral. |
 | **Impacto** |
-| A venda de combos arrecada dinheiro para o cinema. |
-| O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
-| O combo atrai alguns clientes por apresentar aspecto temático. |
-| O combo é ofertado no momento da compra de ingressos no cinema. |
+| Uma sala comporta o público de uma [sessão](#sessao). |
+| Para executar uma exibição é preciso reservar uma sala. |
+| Um estabelecimento (cinema, teatro, etc) deve possuir uma quantidade de salas suficiente para atender à sua programação e público estimado. |
 
-| Bomboniere <a name="bomboniere"></a>|
+| Sessão <a name="sessão"></a>|
 | -- |
 | **Sinônimos** |
-|  |
+| Apresentação, espetáculo, exibição. |
 | **Noção** |
-| Local no cinema ou outro estabelecimento onde são vendidos alimentos : Doces, balas, chicletes, chocolates, refrigerantes, etc. |
-| Responsável por comercializar também artigos temáticos dos filmes, como copos ou baldes. |
+| É um espaço de tempo de um espetáculo de cinema, teatro, etc. |
+| Compreende o tempo de execução de uma [atração](#atracao) em um estabelecimento para um público |
 | **Impacto** |
-| A bomboniere garante que o espectador possa se alimentar durante a [sessão](#sessao) de um filme. |
-| A bomboniere movimenta dinheiro no cinema. |
-| A venda de [ingressos](#ingresso) para os filmes [em cartaz](#emCartaz) aumenta as vendas na bomboniere. |
+| Uma sessão é contemplada por um público. |
+| A sessão identifica a exibição de uma [atração](#atracao). |
+| Uma sessão, quando criada, passa a fazer parte da programação de um estabelecimento (cinema, teatro, etc). |
+| O lançamento de um espetáculo necessita da criação de uma sessão. |
 
-| Bilheteria <a name="bilheteria"></a>|
+| 3D <a name="tresD"></a>|
 | -- |
 | **Sinônimos** |
-|  |
+| Tridimensional |
 | **Noção** |
-| Local físico (balcão, orifício na parede, janela ou portão) onde é possível obter [ingressos](#ingresso) para assistir à uma [atração](#atracao). |
-| Responsável por possibilitar a compra presencial de [ingressos](#ingresso). |
+| É quando o [filme](#filme) passa uma falsa noção de profundidade através do uso de tecnologias. |
 | **Impacto** |
-| Os ingressos e combos são ofertados por meio da bilheteria em cinemas. |
-| A bilheteria solicita identidade estudantil como comprovante de meia entrada. |
-| Problemas relacionados à compra de ingressos podem ser resolvidos na bilheteria. |
-
-| Carrinho <a name="carrinho"></a>|
-| -- |
-| **Sinônimos** |
-|  |
-| **Noção** |
-| Local no design de um site que representa as compras que estão sendo realizadas. |
-| Reponsável por manter os rastros dos objetos que estão sendo adquiridos, sejam eles ingressos de [atrações](#atracao) ou combos comercializados por cinemas. |
-| **Impacto** |
-| O carrinho comporta todos os itens selecionados em uma compra de ingressos. |
-| Ao colocar um item no carrinho, é feita uma reserva do mesmo. |
-| Se um item é retirado do carrinho, pressupõe-se que não será adquirido. |
-| A partir do carrinho, é possível finalizar a compra, realizando o pagamento. |
+| Um filme em 3D costuma ter o ingresso mais caro do que sua contraparte [2D](#2d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 3D e/ou [2D](#2d) |
+| Existem diversas tecnologias possíveis para serem usadas em uma [sala](#sala) 3D, sendo relevante divulgar o nome daquela usada na sala. |
