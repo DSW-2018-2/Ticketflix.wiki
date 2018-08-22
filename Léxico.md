@@ -88,3 +88,16 @@
 | **Impacto** |
 | Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
 | Nas estréias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
+
+| Estréia <a name="estreia"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Consiste na apresenção de um espetáculo pela primeira vez. |
+| Denota a primeira exibição de um filme adquirido por um cinema. |
+| **Impacto** |
+| A estréia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
+| As estréias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
+| As estréias marcam filmes que entrarão em cartaz. |
+| Quando um filme entra pra lista de estréia inicia-se a venda dos ingressos de pré-estréia. |
