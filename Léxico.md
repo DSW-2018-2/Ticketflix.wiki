@@ -212,6 +212,19 @@
 | Filme ou [atração](#atracao) tem exibição prévia para avaliar a audiência. |
 | Ocorre antes da estreia oficial. |
 | **Impacto** |
-| A pré-estreia é muito presenciada pelo público que já aguardava por um filme ou atração. |
+| A pré-estreia é presenciada, geralmente, em grande parte pelo público que já aguardava por um filme ou atração. |
 | A pré-estreia caracteriza o início da venda de [ingressos](#ingresso) para um filme [lançamento](#lancamento). |
 | O público presente na pré-estreia auxilia o cinema no gerenciamento de [salas](#sala) e na montagem da programação. |
+
+| Combo <a name="combo"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Combinação de produtos. |
+| Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
+| **Impacto** |
+| A venda de combos arrecada dinheiro para o cinema. |
+| O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
+| O combo atrai alguns clientes por apresentar aspecto temático. |
+| O combo é ofertado no momento da compra de ingressos no cinema. | 
