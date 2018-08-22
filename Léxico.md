@@ -240,3 +240,15 @@
 | A bomboniere garante que o espectador possa se alimentar durante a [sessão](#sessao) de um filme. |
 | A bomboniere movimenta dinheiro no cinema. |
 | A venda de [ingressos](#ingresso) para os filmes [em cartaz](#emCartaz) aumenta as vendas na bomboniere. |
+
+| Bilheteria <a name="bilheteria"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local físico (balcão, orifício na parede, janela ou portão) onde é possível obter [ingressos](#ingresso) para assistir à uma [atração](#atracao). |
+| Responsável por possibilitar a compra presencial de [ingressos](#ingresso). |
+| **Impacto** |
+| Os ingressos e combos são ofertados por meio da bilheteria em cinemas. |
+| A bilheteria solicita identidade estudantil como comprovante de meia entrada. |
+| Problemas relacionados à compra de ingressos podem ser resolvidos na bilheteria. |
