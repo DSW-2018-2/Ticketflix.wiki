@@ -6,6 +6,7 @@
 |Andrew Lucas|20/08/2018|Criação e iniciação do documento|0.0.1|
 |João Pedro Pereira|21/08/2018|Complementação do documento|0.0.2|
 |Andrew Lucas|21/08/2018|Recursos do produto|0.0.3|
+|Andrew Lucas|22/08/2018|Visão Geral e outros requisitos do produto|0.0.4|
 
 1. [Introdução](#1-introdução)  
 1.1 [Referências](#11-referências)	  
@@ -19,7 +20,6 @@
 3.4 [Alternativas e Concorrência](#34-alternativas-e-concorrência)	  
 4. [Visão Geral do Produto](#4-visão-geral-do-produto)	  
 4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)  
-4.2 [Suposições e Dependências](#42-suposições-e-dependências)  
 5. [Recursos do Produto](#5-recursos-do-produto)  
 6. [Outros Requisitos do Produto](#6-outros-requisitos-do-produto)  
 
@@ -88,9 +88,8 @@ Os interessados desejam uma solução que permita a compra de seus ingressos de 
 ## 4. Visão Geral do Produto	
 
 ### 4.1 Perspectiva do Produto
-*Se o produto for independente e totalmente auto-suficiente, exponha isso aqui. Se o produto for um componente de um sistema maior, esta subseção deverá relacionar como esses sistemas interagem e identificar as interfaces relevantes entre os sistemas.*
-### 4.2 Suposições e Dependências
-*Liste cada fator que afeta os recursos especificados no documento Visão. Liste as suposições que, se forem mudadas, alterarão o documento de Visão.*
+Espera-se que a plataforma seja autossuficiente, centralizando nela, todo o processo de escolha até a compra do ingresso. Utilizando ferramentas de terceiros somente na etapa de pagamento, como as plataformas de pagamento PayPal e PagSeguro. Pelo lado do estabelecimento, é esperado que a plataforma realize um controle das vendas, não permitindo que sejam vendidos mais ingressos que a capacidade do local. 
+
 ## 5. Recursos do Produto	
 Na plataforma será exibido as atrações que estam ou estarão com a compra de ingressos disponíveis. Assim o usuário final(cliente do estabelecimento), poderá selecionar qual das atrações ele deseja comprar ingresso(s), para realizar a compra ele precisa está logado na plataforma.  
 Para o administrador da plataforma(funcionário do estabelecimento), o sistema irá possibilitar o cadastro e gerenciamento das atrações oferecidas na plataforma.  
@@ -98,3 +97,6 @@ Durante o processo de compra o usuário passará por algumas etapas que podem va
 
 
 ## 6. Outros Requisitos do Produto
+Dentro da plataforma além de realizar o cadastro de atrações, o estabelecimento, poderá cadastrar as informações dos espaços físicos(capacidade, endereços, identificação, etc). Para empresas que possuem filias, a plataforma oferecerá suporte ao gerenciamente das atrações dessas filiais.  
+Junto com ingressos, os estabelecimentos poderão oferecer combos, onde o cliente poderá comprar itens de consumo(itens de bomboniere), além de itens promocionais (copos, camisas, etc).  
+A plataforma deve visar a acessibilidade em suas páginas, e a transparência em seus processos, exibindo as informações de forma clara.  
