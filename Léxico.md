@@ -152,9 +152,9 @@
 | Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
 | **Impacto** |
 | Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
-| Nas estréias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
+| Nas estreias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
 
-| Estréia <a name="estreia"></a>|
+| estreia <a name="estreia"></a>|
 | -- |
 | **Sinônimos** |
 |  |
@@ -162,10 +162,10 @@
 | Consiste na apresenção de um espetáculo pela primeira vez. |
 | Denota a primeira exibição de um filme adquirido por um cinema. |
 | **Impacto** |
-| A estréia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
-| As estréias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
-| As estréias marcam filmes que entrarão em cartaz. |
-| Quando um filme entra pra lista de estréia inicia-se a venda dos ingressos de pré-estréia. |
+| A estreia produz uma venda de [ingressos](#ingresso) cujo público principal é de [cinéfilos](#cinefilo)  |
+| As estreias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
+| As estreias marcam filmes que entrarão em cartaz. |
+| Quando um filme entra pra lista de estreia inicia-se a venda dos ingressos de pré-estreia. |
 
 | Em cartaz <a name="emCartaz"></a>|
 | -- |
@@ -177,7 +177,7 @@
 | **Impacto** |
 | Quando um filme entra em cartaz passam a ser vendidos ingressos de acordo com a sua programação. |
 | Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
-| Um filme entra em cartaz após a estréia. |
+| Um filme entra em cartaz após a estreia. |
 
 | Em breve <a name="emBreve"></a>|
 | -- |
@@ -187,5 +187,19 @@
 | Filme ou [atração](#atracao) possui data futura para ser exibido por um estabelecimento. |
 | Ocorre quando se inicia a divulgação do cartaz de um filme que será lançado. |
 | **Impacto** |
-| Um filme que será lançado em breve possui data fixa para [estréia](#estreia) nos cinemas. |
+| Um filme que será lançado em breve possui data fixa para [estreia](#estreia) nos cinemas. |
 | Se um filme possui status "Em breve", não é possível ainda adquirir [ingresso](#ingresso), pois o mesmo não está [em cartaz](emCartaz). |
+
+| Lançamento <a name="lancamento"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| [Filme](#filme) ou outra [atração](#atracao) recebe ação publicitária para que seja conhecido pelo público. |
+| Ocorre quando o filme é finalizado e se inicia a campanha publicitária. |
+| Ocorre quando o público toma conhecimento de uma nova produção. |
+| **Impacto** |
+| Quando um filme Lançamento é reproduzido pela primeira vez, recebe status de [estreia]](#estreia). |
+| Um filme lançamento aumenta o público para a estreia. |
+| Os cinéfilos esperam o Lançamento de filmes que gostam. |
+| O lançamento de um filme movimenta a bilheteria com a venda de [ingressos](#ingresso) para a pré-estreia. |
