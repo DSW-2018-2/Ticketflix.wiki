@@ -178,3 +178,14 @@
 | Quando um filme entra em cartaz passam a ser vendidos ingressos de acordo com a sua programação. |
 | Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
 | Um filme entra em cartaz após a estréia. |
+
+| Em breve <a name="emBreve"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Filme ou [atração](#atracao) possui data futura para ser exibido por um estabelecimento. |
+| Ocorre quando se inicia a divulgação do cartaz de um filme que será lançado. |
+| **Impacto** |
+| Um filme que será lançado em breve possui data fixa para [estréia](#estreia) nos cinemas. |
+| Se um filme possui status "Em breve", não é possível ainda adquirir [ingresso](#ingresso), pois o mesmo não está [em cartaz](emCartaz). |
