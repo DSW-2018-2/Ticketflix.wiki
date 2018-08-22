@@ -125,3 +125,15 @@
 | As estréias exigem horários específicos da programação do cinema, em sua maioria próximo à 00:00 h. |
 | As estréias marcam filmes que entrarão em cartaz. |
 | Quando um filme entra pra lista de estréia inicia-se a venda dos ingressos de pré-estréia. |
+
+| Em cartaz <a name="emCartaz"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Filme está sendo exibido no cinema. |
+| Ocorre quando um filme sai do status de estreia e adquire horários de exibição. |
+| **Impacto** |
+| Quando um filme entra em cartaz passam a ser vendidos ingressos de acordo com a sua programação. |
+| Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
+| Um filme entra em cartaz após a estréia. |
