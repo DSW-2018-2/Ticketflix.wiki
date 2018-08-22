@@ -199,7 +199,19 @@
 | Ocorre quando o filme é finalizado e se inicia a campanha publicitária. |
 | Ocorre quando o público toma conhecimento de uma nova produção. |
 | **Impacto** |
-| Quando um filme Lançamento é reproduzido pela primeira vez, recebe status de [estreia]](#estreia). |
-| Um filme lançamento aumenta o público para a estreia. |
-| Os cinéfilos esperam o Lançamento de filmes que gostam. |
+| Quando um filme lançamento é reproduzido pela primeira vez, recebe status de [estreia]](#estreia). |
+| Um filme, ao receber status de lançamento, aumenta o interesse do público. |
+| Os cinéfilos esperam o lançamento de filmes que gostam. |
 | O lançamento de um filme movimenta a bilheteria com a venda de [ingressos](#ingresso) para a pré-estreia. |
+
+| Pré-estreia <a name="preEstreia"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Filme ou [atração](#atracao) tem exibição prévia para avaliar a audiência. |
+| Ocorre antes da estreia oficial. |
+| **Impacto** |
+| A pré-estreia é muito presenciada pelo público que já aguardava por um filme ou atração. |
+| A pré-estreia caracteriza o início da venda de [ingressos](#ingresso) para um filme [lançamento](#lancamento). |
+| O público presente na pré-estreia auxilia o cinema no gerenciamento de [salas](#sala) e na montagem da programação. |
