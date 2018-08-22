@@ -1,5 +1,15 @@
 ## Léxicos do Domínio da aplicação
 
+| Ator <a name="ator"></a>|
+| -- |
+| **Sinônimos** |
+| Artista |
+| **Noção** |
+| É a pessoa que representa em um [filme](#filme) ou [peça de teatro](#peca-de-teatro) |
+| **Impacto** |
+| Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
+| Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
+
 | Atração <a name="atracao"></a>|
 | -- |
 | **Sinônimos** |
@@ -23,6 +33,20 @@
 | Um público só poderá assistir a uma [atração](#atracao) se tiver idade de acordo à faixa etária estabelecida. |
 | Um estabelecimento que exibe obras audiovisuais deve divulgar a faixa etária permitida. |
 | Uma [atração](#atracao) recebe classificação etária de acordo com as situações apresentadas (nudez, sexo, violência, etc) |
+
+| Cliente <a name="cliente"></a>|
+| -- |
+| **Sinônimos** |
+| Usuário |
+| **Noção** |
+| Pessoa cadastrada no site. |
+| Pessoa que realiza a compra de algum dos produtos e/ou serviços disponíveis no site. |
+| **Impacto** |
+| Um cliente deve ter como se cadastrar no site para usá-lo. |
+| Um cliente precisa de um sistema de pagamentos para realizar suas compras. |
+| Um cliente necessita ter informações sobre o local no qual a [atração](#atracao) será exibida (como [localização](#localizacao) e [horário de funcionamento](#horario-de-funcionamento)) assim como da própria atração (como [preço](#preco) e [classificação etária](#classificacao-etaria)). |
+| Um cliente deve ser auxiliado a usar o site com êxito. |
+| Um cliente deve ter como checar seu histórico de compras e o estado dessas. |
 
 | Sessão <a name="sessão"></a>|
 | -- |
@@ -63,4 +87,4 @@
 | Um filme faz parte da programação de um cinema. |
 | Um filme pode ser apresentado em versão 2D ou 3D. |
 | Um [cinéfilo](cinefilo) assiste filmes recorrentemente. |
-| Os filmes possuem uma [classificação etária](#classificacaoEtaria). |  
+| Os filmes possuem uma [classificação etária](#classificacaoEtaria). |
