@@ -227,4 +227,16 @@
 | A venda de combos arrecada dinheiro para o cinema. |
 | O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
 | O combo atrai alguns clientes por apresentar aspecto temático. |
-| O combo é ofertado no momento da compra de ingressos no cinema. | 
+| O combo é ofertado no momento da compra de ingressos no cinema. |
+
+| Bomboniere <a name="bomboniere"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local no cinema ou outro estabelecimento onde são vendidos alimentos : Doces, balas, chicletes, chocolates, refrigerantes, etc. |
+| Responsável por comercializar também artigos temáticos dos filmes, como copos ou baldes. |
+| **Impacto** |
+| A bomboniere garante que o espectador possa se alimentar durante a [sessão](#sessao) de um filme. |
+| A bomboniere movimenta dinheiro no cinema. |
+| A venda de [ingressos](#ingresso) para os filmes [em cartaz](#emCartaz) aumenta as vendas na bomboniere. |
