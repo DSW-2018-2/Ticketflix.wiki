@@ -252,3 +252,16 @@
 | Os ingressos e combos são ofertados por meio da bilheteria em cinemas. |
 | A bilheteria solicita identidade estudantil como comprovante de meia entrada. |
 | Problemas relacionados à compra de ingressos podem ser resolvidos na bilheteria. |
+
+| Carrinho <a name="carrinho"></a>|
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Local no design de um site que representa as compras que estão sendo realizadas. |
+| Reponsável por manter os rastros dos objetos que estão sendo adquiridos, sejam eles ingressos de [atrações](#atracao) ou combos comercializados por cinemas. |
+| **Impacto** |
+| O carrinho comporta todos os itens selecionados em uma compra de ingressos. |
+| Ao colocar um item no carrinho, é feita uma reserva do mesmo. |
+| Se um item é retirado do carrinho, pressupõe-se que não será adquirido. |
+| A partir do carrinho, é possível finalizar a compra, realizando o pagamento. |
