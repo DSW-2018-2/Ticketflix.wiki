@@ -2,12 +2,12 @@
 
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo .|0.0.1| 
-|Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2| 
+|Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo .|0.0.1|
+|Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2|
 
-### Índice 
+### Índice
 
-<a name="letras"></a> [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
+<a name="letras"></a> [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z) [0-9](#0-9)
 
 ### [A](#letras)
 
@@ -146,16 +146,6 @@
 | O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
 | O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
 
-| 2D <a name="doisD"></a>|
-| -- |
-| **Sinônimos** |
-| Bidimensional |
-| **Noção** |
-| É quando o [filme](#filme) não passa uma falsa noção de profundidade através do uso de tecnologias. |
-| **Impacto** |
-| Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
-| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
-
 ### [E](#letras)
 
 | Em breve <a name="emBreve"></a>|
@@ -213,6 +203,15 @@
 | Os filmes possuem uma [classificação etária](#classificacaoEtaria). |
 
 ### [G](#letras)
+| Gênero <a name="genero"></a>|
+| -- |
+| **Sinônimos** |
+| Categoria |
+| **Noção** |
+| Categoria de classificação da [atração](#atracao), de acordo com vários critérios. Ex.: comédia, romance, suspense e documentário. |
+| **Impacto** |
+| O gênero da [atração](#atracao) deve estar na divulgação dela. |
+| O gênero exerce influência na chance do [cliente](#cliente) comprar ou não [ingresso](#ingresso) para a [atração](#atracao). |
 
 ### [H](#letras)
 
@@ -304,16 +303,15 @@
 
 ### [T](#letras)
 
-| 3D <a name="tresD"></a>|
+| Totem <a name="totem"></a>|
 | -- |
 | **Sinônimos** |
-| Tridimensional |
+| Autoatendimento |
 | **Noção** |
-| É quando o [filme](#filme) passa uma falsa noção de profundidade através do uso de tecnologias. |
+| Máquina disponível no local onde a [atração](#atracao) está sendo exibida onde o [cliente](#cliente) pode comprar ou retirar o [ingresso](#ingresso). |
 | **Impacto** |
-| Um filme em 3D costuma ter o ingresso mais caro do que sua contraparte [2D](#2d). |
-| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 3D e/ou [2D](#2d) |
-| Existem diversas tecnologias possíveis para serem usadas em uma [sala](#sala) 3D, sendo relevante divulgar o nome daquela usada na sala. |
+| Será possível dar a opção do [cliente](#cliente) retirar o [ingresso](#ingresso) em totens, caso esses existam no local onde a [atração](#atracao) será exibida. |
+| Terá que ser feita a integração entre a aplicação e os totens que terão suporte a ela. |
 
 ### [U](#letras)
 
@@ -326,3 +324,26 @@
 ### [Y](#letras)
 
 ### [Z](#letras)
+
+### [0-9](#letras)
+
+| 2D <a name="2D"></a>|
+| -- |
+| **Sinônimos** |
+| Bidimensional |
+| **Noção** |
+| É quando o [filme](#filme) não passa uma falsa noção de profundidade através do uso de tecnologias. |
+| **Impacto** |
+| Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
+
+| 3D <a name="3D"></a>|
+| -- |
+| **Sinônimos** |
+| Tridimensional |
+| **Noção** |
+| É quando o [filme](#filme) passa uma falsa noção de profundidade através do uso de tecnologias. |
+| **Impacto** |
+| Um filme em 3D costuma ter o ingresso mais caro do que sua contraparte [2D](#2d). |
+| Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 3D e/ou [2D](#2d) |
+| Existem diversas tecnologias possíveis para serem usadas em uma [sala](#sala) 3D, sendo relevante divulgar o nome daquela usada na sala. |
