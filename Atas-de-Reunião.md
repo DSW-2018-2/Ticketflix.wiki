@@ -1,13 +1,13 @@
 ## Atas de Reunião
 
-### Segunda, 20 de agosto de 2018
-
-#### Reuniões
+### Reuniões
 
 Terça ou Quinta: 21h/21h30
 Sábados: 16h
 
-#### Divisão de Tarefas
+#### Segunda, 20 de agosto de 2018
+
+##### Divisão de Tarefas
 
 - Documento de Visão (Andrew e João);
 - Léxico (Diego e Adrianne);
