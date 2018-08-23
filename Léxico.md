@@ -1,4 +1,13 @@
- <a name="letras"></a> [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
+### Histórico de Revisões
+
+|Autores|Data|Descrição|Versão|
+|---|---|---|---|
+|Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo .|0.0.1| 
+|Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2| 
+
+### Índice 
+
+<a name="letras"></a> [A](#a) [B](#b) [C](#c) [D](#d) [E](#e) [F](#f) [G](#g) [H](#h) [I](#i) [J](#j) [K](#k) [L](#l) [M](#m) [N](#n) [O](#o) [P](#p) [Q](#q) [R](#r) [S](#s) [T](#t) [U](#u) [V](#v) [W](#w) [X](#x) [Y](#y) [Z](#z)
 
 ### [A](#letras)
 
