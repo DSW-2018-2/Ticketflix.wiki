@@ -1,4 +1,4 @@
-# Backlog Cineminha
+# Backlog do Ticketflix
 
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
