@@ -5,7 +5,7 @@
 Terça ou Quinta: 21h/21h30
 Sábados: 16h
 
-#### Segunda, 20 de agosto de 2018
+## Segunda, 20 de agosto de 2018
 
 ##### Divisão de Tarefas
 
@@ -16,7 +16,7 @@ Sábados: 16h
 - Git Community e definições (Sconetto e Mari).
 
 
-#### Quinta, 23 de agosto de 2018
+## Quinta, 23 de agosto de 2018
 
 ### Pauta da reunião
 - Apresentação sobre o RUP
