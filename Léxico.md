@@ -49,7 +49,7 @@
 | Bilheteria <a name="bilheteria"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Local físico (balcão, orifício na parede, janela ou portão) onde é possível obter [ingressos](#ingresso) para assistir à uma [atração](#atracao). |
 | Responsável por possibilitar a compra presencial de [ingressos](#ingresso). |
@@ -61,7 +61,7 @@
 | Bomboniere <a name="bomboniere"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Local no cinema ou outro estabelecimento onde são vendidos alimentos : Doces, balas, chicletes, chocolates, refrigerantes, etc. |
 | Responsável por comercializar também artigos temáticos dos filmes, como copos ou baldes. |
@@ -75,7 +75,7 @@
 | Combo <a name="combo"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Combinação de produtos. |
 | Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
@@ -88,7 +88,7 @@
 | Carrinho <a name="carrinho"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Local no design de um site que representa as compras que estão sendo realizadas. |
 | Reponsável por manter os rastros dos objetos que estão sendo adquiridos, sejam eles ingressos de [atrações](#atracao) ou combos comercializados por cinemas. |
@@ -101,7 +101,7 @@
 | Cinéfilo <a name="cinefilo"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Pessoa que possui grande apreço por cinema, seja como arte ou forma de lazer. |
 | Geralmente é o tipo de pessoa que  frequenta o cinema com maior recorrência e se mantém atualizado a respeito das novidades desse domínio. |
@@ -137,6 +137,16 @@
 
 ### [D](#letras)
 
+| Direito autoral <a name="diretor"></a> |
+| -- |
+| **Sinônimos** |
+| - |
+| **Noção** |
+| Leis que garantem aos autores da obra artística o direito sobre ela. |
+| **Impacto** |
+| É necessário pagar uma porcentagem do [preço](#preco) do [ingresso](#ingresso) para os detentores do direito autoral sobre a obra. |
+| A aplicação deve seguir as leis de direitos autorais vigentes, no que for aplicável ao contexto do software. |
+
 | Diretor <a name="diretor"></a> |
 | -- |
 | **Sinônimos** |
@@ -150,7 +160,7 @@
 | Duração <a name="duracao"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Tempo estimado de duração da [atração](#atracao). |
 | **Impacto** |
@@ -162,7 +172,7 @@
 | Em breve <a name="emBreve"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Filme ou [atração](#atracao) possui data futura para ser exibido por um estabelecimento. |
 | Ocorre quando se inicia a divulgação do cartaz de um filme que será lançado. |
@@ -173,7 +183,7 @@
 | Em cartaz <a name="emCartaz"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Filme está sendo exibido no cinema. |
 | Ocorre quando um filme sai do status de estreia e adquire horários de exibição. |
@@ -185,7 +195,7 @@
 | Estreia <a name="estreia"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Consiste na apresenção de um espetáculo pela primeira vez. |
 | Denota a primeira exibição de um filme adquirido por um cinema. |
@@ -200,7 +210,7 @@
 | Filme <a name="filme"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Produto audiovisual originado em estúdio e exibido no cinema, televisão ou outro veículo. |
 | Obra de arte proveniente de um conjunto de atores, equipe técnica, diretor, entre outros que, munidos de um roteiro, geram um produto audiovisual. |
@@ -212,6 +222,17 @@
 | Um filme pode ser apresentado em versão 2D ou 3D. |
 | Um [cinéfilo](cinefilo) assiste filmes recorrentemente. |
 | Os filmes possuem uma [classificação etária](#classificacaoEtaria). |
+
+| Formas de pagamento <a name="formas-de-pagamento"></a> |
+| -- |
+| **Sinônimos** |
+| - |
+| **Noção** |
+| Opções disponíveis para o [cliente](#cliente) fazer o pagamento do [ingresso](#ingresso). |
+| **Impacto** |
+| Cada diferente forma de pagamento aumenta a complexidade do software. |
+| No caso do software sendo desenvolvido, as formas de pagamento terão que ser remotas. |
+| É necessário garantir a segurança tanto das informações dos dados de pagamento do [cliente](#cliente) quanto da própria transação. |
 
 ### [G](#letras)
 | Gênero <a name="genero"></a> |
@@ -250,7 +271,7 @@
 | Lançamento <a name="lancamento"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | [Filme](#filme) ou outra [atração](#atracao) recebe ação publicitária para que seja conhecido pelo público. |
 | Ocorre quando o filme é finalizado e se inicia a campanha publicitária. |
@@ -283,7 +304,7 @@
 | Pré-estreia <a name="preEstreia"></a> |
 | -- |
 | **Sinônimos** |
-|  |
+| - |
 | **Noção** |
 | Filme ou [atração](#atracao) tem exibição prévia para avaliar a audiência. |
 | Ocorre antes da estreia oficial. |
