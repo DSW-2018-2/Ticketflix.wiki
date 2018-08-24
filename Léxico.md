@@ -2,7 +2,7 @@
 
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo .|0.0.1|
+|Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo  .|0.0.1|
 |Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2|
 
 ### Índice
@@ -30,7 +30,7 @@
 | É a pessoa que representa em um [filme](#filme) ou [peça de teatro](#peca-de-teatro). |
 | **Impacto** |
 | Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
-| Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
+| Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao). |
 
 | Atração <a name="atracao"></a> |
 | -- |
@@ -145,7 +145,7 @@
 | Pessoa que dirige o [filme](#filme) ou a [peça de teatro](#peca-de-teatro). |
 | **Impacto** |
 | O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
-| O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
+| O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao). |
 
 | Duração <a name="duracao"></a> |
 | -- |
@@ -261,6 +261,17 @@
 | Os cinéfilos esperam o lançamento de filmes que gostam. |
 | O lançamento de um filme movimenta a bilheteria com a venda de [ingressos](#ingresso) para a pré-estreia. |
 
+| Localização <a name="localizacao"></a>|
+| -- |
+| **Sinônimos** |
+| Endereço |
+| **Noção** |
+| Endereço do local no qual a [atração](#atracao) será exibida/realizada. |
+| **Impacto** |
+| A localização do local no qual a [atração](#atracao) será exibida/realizada deverá estar claro para o [cliente](#cliente). |
+| Um mesmo local não pode ter mais do que uma localização para não confundir o [cliente](#cliente). |
+| Deve-se ter certeza que a localização exibida existe e é a correta. |
+
 ### [M](#letras)
 
 ### [N](#letras)
@@ -280,6 +291,16 @@
 | A pré-estreia é presenciada, geralmente, em grande parte pelo público que já aguardava por um filme ou atração. |
 | A pré-estreia caracteriza o início da venda de [ingressos](#ingresso) para um filme [lançamento](#lancamento). |
 | O público presente na pré-estreia auxilia o cinema no gerenciamento de [salas](#sala) e na montagem da programação. |
+
+| Preço <a name="preco"></a>|
+| -- |
+| **Sinônimos** |
+| Valor da entrada |
+| **Noção** |
+| Valor que deverá ser pago caso o [cliente](#cliente) deseje comprar o [ingresso](#ingresso). |
+| **Impacto** |
+| Deve-se ter certeza de que o preço da [atração](#atracao) em um determinado local está sendo divulgado e está correto. |
+| O preço pode variar para uma mesma [atração](#atracao) em um mesmo local, por causa de coisas como ser um [filme](#filme) [2D](#2d) ou [3D](#3d). |
 
 | Programação <a name="programacao"></a> |
 | -- |
