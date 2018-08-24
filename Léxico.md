@@ -4,6 +4,7 @@
 |---|---|---|---|
 |Adrianne Alves|21/08/2018| Adição dos Léxicos : Classificação Etária, sessão, sala, filme, ingresso, cinéfilo  .|0.0.1|
 |Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2|
+|Diego França|24/08/2018| Adição dos Léxicos : Cliente, totem, gênero, duração, ator, diretor, assento, programação, 2D, 3D, localização, preço, direito autoral, formas de pagamento, data de lançamento, cinema. |0.0.3|
 
 ### Índice
 
@@ -27,9 +28,9 @@
 | **Sinônimos** |
 | Artista |
 | **Noção** |
-| É a pessoa que representa em um [filme](#filme) ou [peça de teatro](#peca-de-teatro). |
+| É a pessoa que representa em um [filme](#filme) ou peça de teatro. |
 | **Impacto** |
-| Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
+| Os principais atores de um [filme](#filme) ou peça de teatro devem ser divulgados junto com esses. |
 | Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao). |
 
 | Atração <a name="atracao"></a> |
@@ -72,19 +73,6 @@
 
 ### [C](#letras)
 
-| Combo <a name="combo"></a> |
-| -- |
-| **Sinônimos** |
-| - |
-| **Noção** |
-| Combinação de produtos. |
-| Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
-| **Impacto** |
-| A venda de combos arrecada dinheiro para o cinema. |
-| O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
-| O combo atrai alguns clientes por apresentar aspecto temático. |
-| O combo é ofertado no momento da compra de ingressos no cinema. |
-
 | Carrinho <a name="carrinho"></a> |
 | -- |
 | **Sinônimos** |
@@ -108,6 +96,17 @@
 | **Impacto** |
 | Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
 | Nas estreias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
+
+| Cinema <a name="combo"></a> |
+| -- |
+| **Sinônimos** |
+| Cine |
+| **Noção** |
+| Local que possui ao menos uma [sala](#sala) para a projeção de filmes e é dedicado à exibição de obras cinematográficas. |
+| **Impacto** |
+| O cinema é necessário caso a [atração](#atracao) seja uma obra cinematográfica. |
+| Para cada cinema é necessário saber tanto a quantidade de [salas](#sala) que ele e também a [programação](programacao) delas. |
+| É necessário divulgar qual a [localização](#localizacao) do cinema para o [cliente](#cliente). |
 
 | Classificação Etária <a name="classificacaoEtaria"></a> |
 | -- |
@@ -135,7 +134,30 @@
 | Um cliente deve ser auxiliado a usar o site com êxito. |
 | Um cliente deve ter como checar seu histórico de compras e o estado dessas. |
 
+| Combo <a name="combo"></a> |
+| -- |
+| **Sinônimos** |
+| - |
+| **Noção** |
+| Combinação de produtos. |
+| Representa a combinação de produtos da bomboniere do cinema ou copos e outros artigos temáticos (de acordo com os filmes [em cartaz](#emCartaz)). |
+| **Impacto** |
+| A venda de combos arrecada dinheiro para o cinema. |
+| O combo pode possuir valor mais baixo que a compra isolada de produtos da bomboniere. |
+| O combo atrai alguns clientes por apresentar aspecto temático. |
+| O combo é ofertado no momento da compra de ingressos no cinema. |
+
 ### [D](#letras)
+
+| Data de lançamento <a name="data-de-lancamento"></a> |
+| -- |
+| **Sinônimos** |
+| Data de estréia |
+| **Noção** |
+| Data na qual a [atração](#atracao) está prevista para ser lançada. |
+| **Impacto** |
+| Uma [atração](#atracao) a ser lançada deve ter clara na divulgação qual a data do lançamento. |
+| Uma [atração](#atracao) aguardada pode  |
 
 | Direito autoral <a name="diretor"></a> |
 | -- |
@@ -152,9 +174,9 @@
 | **Sinônimos** |
 | Cineasta |
 | **Noção** |
-| Pessoa que dirige o [filme](#filme) ou a [peça de teatro](#peca-de-teatro). |
+| Pessoa que dirige o [filme](#filme) ou a peça de teatro. |
 | **Impacto** |
-| O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
+| O diretor de um [filme](#filme) ou peça de teatro deve ser divulgado junto com esses. |
 | O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao). |
 
 | Duração <a name="duracao"></a> |
