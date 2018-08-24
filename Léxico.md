@@ -20,8 +20,9 @@
 | **Impacto** |
 | Deve-se ter tanto a quantidade total de assentos do local onde a [atração](#atracao) será apresentada quanto a quantidade (e se possível quais) ainda estão disponíveis. |
 | Caso os assentos sejam numerados, é necessário que o [cliente](#cliente) possa escolher sua poltrona, entre as ainda disponíveis, durante a compra do [ingresso](#ingresso). |
+| Não deve ser possível que um [cliente](#cliente) compre um ingresso de uma poltrona que outro já comprou. |
 
-| Ator <a name="ator"></a>|
+| Ator <a name="ator"></a> |
 | -- |
 | **Sinônimos** |
 | Artista |
@@ -31,7 +32,7 @@
 | Os principais atores de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) devem ser divulgados junto com esses. |
 | Os atores podem aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
 
-| Atração <a name="atracao"></a>|
+| Atração <a name="atracao"></a> |
 | -- |
 | **Sinônimos** |
 |  Espetáculo, show, sessão, exibição, apresentação |
@@ -45,7 +46,7 @@
 
 ### [B](#letras)
 
-| Bilheteria <a name="bilheteria"></a>|
+| Bilheteria <a name="bilheteria"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -57,7 +58,7 @@
 | A bilheteria solicita identidade estudantil como comprovante de meia entrada. |
 | Problemas relacionados à compra de ingressos podem ser resolvidos na bilheteria. |
 
-| Bomboniere <a name="bomboniere"></a>|
+| Bomboniere <a name="bomboniere"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -71,7 +72,7 @@
 
 ### [C](#letras)
 
-| Combo <a name="combo"></a>|
+| Combo <a name="combo"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -84,7 +85,7 @@
 | O combo atrai alguns clientes por apresentar aspecto temático. |
 | O combo é ofertado no momento da compra de ingressos no cinema. |
 
-| Carrinho <a name="carrinho"></a>|
+| Carrinho <a name="carrinho"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -97,7 +98,7 @@
 | Se um item é retirado do carrinho, pressupõe-se que não será adquirido. |
 | A partir do carrinho, é possível finalizar a compra, realizando o pagamento. |
 
-| Cinéfilo <a name="cinefilo"></a>|
+| Cinéfilo <a name="cinefilo"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -108,7 +109,7 @@
 | Os cinéfilos fazem parte do público que frequenta assiduamente o cinema. |
 | Nas estreias há uma maior venda de [ingressos](#ingresso) para os cinéfilos. |
 
-| Classificação Etária <a name="classificacaoEtaria"></a>|
+| Classificação Etária <a name="classificacaoEtaria"></a> |
 | -- |
 | **Sinônimos** |
 | Classificação Indicativa |
@@ -120,7 +121,7 @@
 | Um estabelecimento que exibe obras audiovisuais deve divulgar a faixa etária permitida. |
 | Uma [atração](#atracao) recebe classificação etária de acordo com as situações apresentadas (nudez, sexo, violência, etc) |
 
-| Cliente <a name="cliente"></a>|
+| Cliente <a name="cliente"></a> |
 | -- |
 | **Sinônimos** |
 | Usuário |
@@ -136,7 +137,7 @@
 
 ### [D](#letras)
 
-| Diretor <a name="diretor"></a>|
+| Diretor <a name="diretor"></a> |
 | -- |
 | **Sinônimos** |
 | Cineasta |
@@ -146,9 +147,19 @@
 | O diretor de um [filme](#filme) ou [peça de teatro](#peca-de-teatro) deve ser divulgado junto com esses. |
 | O diretor pode aumentar o interesse do [cliente](#cliente) em comprar o [ingresso](#ingresso) de uma [atração](#atracao).|
 
+| Duração <a name="duracao"></a> |
+| -- |
+| **Sinônimos** |
+|  |
+| **Noção** |
+| Tempo estimado de duração da [atração](#atracao). |
+| **Impacto** |
+| A duração deve estar na divulgação da [atração](#atracao), se esta a possuir. |
+| Para uma mesma [sala](#sala) ou local de exibição, a [programação](programação) das exibições devem obedecer a duração de cada [atração](#atracao). |
+
 ### [E](#letras)
 
-| Em breve <a name="emBreve"></a>|
+| Em breve <a name="emBreve"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -159,7 +170,7 @@
 | Um filme que será lançado em breve possui data fixa para [estreia](#estreia) nos cinemas. |
 | Se um filme possui status "Em breve", não é possível ainda adquirir [ingresso](#ingresso), pois o mesmo não está [em cartaz](emCartaz). |
 
-| Em cartaz <a name="emCartaz"></a>|
+| Em cartaz <a name="emCartaz"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -171,7 +182,7 @@
 | Se um filme deixar de estar em cartaz, não é possível assistí-lo. |
 | Um filme entra em cartaz após a estreia. |
 
-| Estreia <a name="estreia"></a>|
+| Estreia <a name="estreia"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -186,7 +197,7 @@
 
 ### [F](#letras)
 
-| Filme <a name="filme"></a>|
+| Filme <a name="filme"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -203,7 +214,7 @@
 | Os filmes possuem uma [classificação etária](#classificacaoEtaria). |
 
 ### [G](#letras)
-| Gênero <a name="genero"></a>|
+| Gênero <a name="genero"></a> |
 | -- |
 | **Sinônimos** |
 | Categoria |
@@ -217,7 +228,7 @@
 
 ### [I](#letras)
 
-| Ingresso <a name="ingresso"></a>|
+| Ingresso <a name="ingresso"></a> |
 | -- |
 | **Sinônimos** |
 |  Bilhete, entrada, convite |
@@ -236,7 +247,7 @@
 
 ### [L](#letras)
 
-| Lançamento <a name="lancamento"></a>|
+| Lançamento <a name="lancamento"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -258,7 +269,7 @@
 
 ### [P](#letras)
 
-| Pré-estreia <a name="preEstreia"></a>|
+| Pré-estreia <a name="preEstreia"></a> |
 | -- |
 | **Sinônimos** |
 |  |
@@ -270,13 +281,24 @@
 | A pré-estreia caracteriza o início da venda de [ingressos](#ingresso) para um filme [lançamento](#lancamento). |
 | O público presente na pré-estreia auxilia o cinema no gerenciamento de [salas](#sala) e na montagem da programação. |
 
+| Programação <a name="programacao"></a> |
+| -- |
+| **Sinônimos** |
+| Programa |
+| **Noção** |
+| Lista com cada [atração](#atracao) que será exibida em um local em um determinado intervalo de tempo. |
+| **Impacto** |
+| A programação de cada local deve ser acessível ao [cliente](#cliente). |
+| A programação da aplicação deve estar sempre atualizada com a do local no qual a [atração](#atracao) será exibida. |
+| O horário exibido para uma determinada [atração](#atracao) deve estar de acordo com a programação exibida para aquele local. |
+
 ### [Q](#letras)
 
 ### [R](#letras)
 
 ### [S](#letras)
 
-| Sala <a name="sala"></a>|
+| Sala <a name="sala"></a> |
 | -- |
 | **Sinônimos** |
 | anfiteatro |
@@ -288,7 +310,7 @@
 | Para executar uma exibição é preciso reservar uma sala. |
 | Um estabelecimento (cinema, teatro, etc) deve possuir uma quantidade de salas suficiente para atender à sua programação e público estimado. |
 
-| Sessão <a name="sessão"></a>|
+| Sessão <a name="sessão"></a> |
 | -- |
 | **Sinônimos** |
 | Apresentação, espetáculo, exibição. |
@@ -303,7 +325,7 @@
 
 ### [T](#letras)
 
-| Totem <a name="totem"></a>|
+| Totem <a name="totem"></a> |
 | -- |
 | **Sinônimos** |
 | Autoatendimento |
@@ -327,7 +349,7 @@
 
 ### [0-9](#letras)
 
-| 2D <a name="2D"></a>|
+| 2D <a name="2D"></a> |
 | -- |
 | **Sinônimos** |
 | Bidimensional |
@@ -337,7 +359,7 @@
 | Um filme em 2D costuma ter o ingresso mais barato do que sua contraparte [3D](#3d). |
 | Na divulgação e no ato de compra de [ingresso](#ingresso) da [atração](#atracao), deve ser especificado se ela é 2D e/ou [3D](#3d) |
 
-| 3D <a name="3D"></a>|
+| 3D <a name="3D"></a> |
 | -- |
 | **Sinônimos** |
 | Tridimensional |
