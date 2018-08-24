@@ -33,6 +33,6 @@ Sábados: 16h
     - Fases do RUP (Maria Luiza)
     - Estudo de Caso (Natália, Mariana e João Pedro)
 
-## Realizado
+### Realizado
 Confecção dos slides acerca do seminário para apresentação em aula sobre o RUP (Rational Unified Process)
 
