@@ -25,13 +25,13 @@
 6. [Outros Requisitos do Produto](#6-outros-requisitos-do-produto)  
 
 ## 1. Introdução
-Este documento tem como finalidade definir quais são as necessidades e os recursos dos envolvidos no Projeto, preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.
+<div align="justify">Este documento tem como finalidade definir quais são as necessidades e os recursos dos envolvidos no Projeto, preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.</div>
 
 ### 1.1 Referências	
 
 ## 2. Posicionamento	
 ### 2.1 Descrição do Problema
-A tabela abaixo descreve qual o problema a ser solucionado, quem ele afeta, qual o impacto causado por ele e qual seria a solução para ele:
+<div align="justify">A tabela abaixo descreve qual o problema a ser solucionado, quem ele afeta, qual o impacto causado por ele e qual seria a solução para ele:</div>
 
 |||
 |--|--|
@@ -68,13 +68,13 @@ A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido e qu
 
 ### 3.3 Principais Necessidades dos Usuários ou dos Envolvidos	
 ##### Quais são as causas do problema?
-A causa para o problema é que a maioria dos clientes dos estabelecimentos chegam para comprar seus ingressos próximo ao horário das sessões que desejam assistir, gerando filas nos canais de atendimento convencionais do estabelecimento.
+<div align="justify">A causa para o problema é que a maioria dos clientes dos estabelecimentos chegam para comprar seus ingressos próximo ao horário das sessões que desejam assistir, gerando filas nos canais de atendimento convencionais do estabelecimento.</div>
 
 ##### Como ele está sendo resolvido agora?
-A maioria dos estabelecimentos disponibilizam terminais de auto-atendimento para que os clientes realizem a compra no ato ou retirar os ingressos comprados previamente pela internet. Além disso, os estabelecimentos tem distribuído brindes dos filmes para quem compra o ingresso antecipado para as sessões do final de semana de estreia dos filmes, período de maior demanda pelos ingressos dos filmes.
+<div align="justify">A maioria dos estabelecimentos disponibilizam terminais de auto-atendimento para que os clientes realizem a compra no ato ou retirar os ingressos comprados previamente pela internet. Além disso, os estabelecimentos tem distribuído brindes dos filmes para quem compra o ingresso antecipado para as sessões do final de semana de estreia dos filmes, período de maior demanda pelos ingressos dos filmes.</div>
 
 ##### Que soluções os interessados desejam?
-Os interessados desejam uma solução que permita a compra de seus ingressos de forma rápida e segura, ganhando tempo e comodidade. 
+<div align="justify">Os interessados desejam uma solução que permita a compra de seus ingressos de forma rápida e segura, ganhando tempo e comodidade.</div>
 
 ### 3.4 Alternativas e Concorrência	
 |Concorrente|Pontos Fortes|Pontos Fracos|
@@ -88,15 +88,15 @@ Os interessados desejam uma solução que permita a compra de seus ingressos de 
 ## 4. Visão Geral do Produto	
 
 ### 4.1 Perspectiva do Produto
-Espera-se que a plataforma seja autossuficiente, centralizando nela todo o processo da escolha até a compra do ingresso, utilizando ferramentas de terceiros, como, por exemplo, as plataformas PayPal e PagSeguro, somente na etapa de pagamento. Pelo lado do estabelecimento, espera-se que a plataforma realize um controle completo das vendas, não permitindo que sejam vendidos mais ingressos que a capacidade do local ou o mesmo assento para mais de um cliente.
+<div align="justify">Espera-se que a plataforma seja autossuficiente, centralizando nela todo o processo da escolha até a compra do ingresso, utilizando ferramentas de terceiros, como, por exemplo, as plataformas PayPal e PagSeguro, somente na etapa de pagamento. Pelo lado do estabelecimento, espera-se que a plataforma realize um controle completo das vendas, não permitindo que sejam vendidos mais ingressos que a capacidade do local ou o mesmo assento para mais de um cliente.</div>
 
 ## 5. Recursos do Produto	
-Na plataforma serão exibidas atrações que estão ou estarão com a compra de ingressos disponíveis. Assim o usuário final, cliente do estabelecimento, poderá selecionar as atrações Que ele deseja comprar ingresso(s), sendo necessária  a sua autenticação apenas no ato de pagamento.  
+<div align="justify">Na plataforma serão exibidas atrações que estão ou estarão com a compra de ingressos disponíveis. Assim o usuário final, cliente do estabelecimento, poderá selecionar as atrações Que ele deseja comprar ingresso(s), sendo necessária  a sua autenticação apenas no ato de pagamento.  
 Para o administrador da plataforma (funcionário do estabelecimento), o sistema possibilitará o cadastro e gerenciamento das atrações oferecidas na plataforma.  
-Durante o processo de compra, o usuário passará por algumas etapas que podem variar de acordo com o tipo de atração, como escolha de assentos no caso de cinemas e teatros, ou escolha do tipo de ingresso (vip, camarote, pista) no caso de shows. Cóstuma etapa dessas será mapeada e a plataforma mostrará ao usuário as etapas já concluídas e quais deles ainda restam, a fim de tornar o processo mais transparente para o cliente.  
+Durante o processo de compra, o usuário passará por algumas etapas que podem variar de acordo com o tipo de atração, como escolha de assentos no caso de cinemas e teatros, ou escolha do tipo de ingresso (vip, camarote, pista) no caso de shows. Cóstuma etapa dessas será mapeada e a plataforma mostrará ao usuário as etapas já concluídas e quais deles ainda restam, a fim de tornar o processo mais transparente para o cliente.</div>
 
 
 ## 6. Outros Requisitos do Produto
-Dentro da plataforma, além de realizar o cadastro de atrações, o estabelecimento poderá cadastrar as informações dos espaços físicos (capacidade, endereços, identificação, etc). Para empresas que possuem filiais, a plataforma oferecerá suporte ao gerenciamente das atrações de cada uma dessas filiais.  
+<div align="justify">Dentro da plataforma, além de realizar o cadastro de atrações, o estabelecimento poderá cadastrar as informações dos espaços físicos (capacidade, endereços, identificação, etc). Para empresas que possuem filiais, a plataforma oferecerá suporte ao gerenciamente das atrações de cada uma dessas filiais.  
 Junto com ingressos, os estabelecimentos poderão oferecer a compra antecipada de itens da bomboniere do estabelecimento, tais como pipoca, bebidas, doces, etc ou itens colecionáveis  como copos, baldes de pipoca, camisetas, etc.  
-A plataforma deve primar pela acessibilidade em suas páginas, pela transparência em seus processos e pela clareza nas suas informações.
+A plataforma deve primar pela acessibilidade em suas páginas, pela transparência em seus processos e pela clareza nas suas informações.</div>

@@ -6,6 +6,7 @@
 - [Documento de Visão](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Documento-de-Visão)
 - [Léxico](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/L%C3%A9xico)
 - [Brainstorming](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Brainstorming)
+- [Protótipo](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Protótipo)
 ### Dinâmica II
 ### Dinâmica III
 ### Dinâmica IV
