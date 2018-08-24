@@ -15,7 +15,7 @@
 
 ### Colaboradores 
 
-Apenas a professora participará do projeto como consultora, que terá como papel avaliar os artefatos criados, bem como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.
+<div align="justify">Apenas a professora participará do projeto como consultora, que terá como papel avaliar os artefatos criados, bem como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</div>
 
 |Nome|E-mail|Git|
 |---|--|--|
