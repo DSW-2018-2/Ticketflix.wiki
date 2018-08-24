@@ -7,7 +7,7 @@ Sábados: 16h
 
 ## Segunda, 20 de agosto de 2018
 
-##### Divisão de Tarefas
+#### Divisão de Tarefas
 
 - Documento de Visão (Andrew e João);
 - Léxico (Diego e Adrianne);
@@ -18,21 +18,21 @@ Sábados: 16h
 
 ## Quinta, 23 de agosto de 2018
 
-### Pauta da reunião
+#### Pauta da reunião
 - Apresentação sobre o RUP
 - Retrospectiva das atividades
 
-### Discussões
+#### Discussões
 - Como será feita a apresentação sobre RUP
 - Discussão de horários para reuniões nos fins de semana
 
-### Decisões
+#### Decisões
 - Divisão para a apresentação sobre o RUP
     - Introdução da apresentação de RUP (Adriane e Andrew)
     - Disciplinas do RUP (Diego e João Sconetto)
     - Fases do RUP (Maria Luiza)
     - Estudo de Caso (Natália, Mariana e João Pedro)
 
-### Realizado
+#### Realizado
 Confecção dos slides acerca do seminário para apresentação em aula sobre o RUP (Rational Unified Process)
 
