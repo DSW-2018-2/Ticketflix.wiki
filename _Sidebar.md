@@ -8,7 +8,7 @@
 - [Brainstorming](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Brainstorming)
 - [Protótipo](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Protótipo)
 ### Dinâmica II
--[Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
+- [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
 ### Dinâmica III
 ### Dinâmica IV
 ### Dinâmica V
