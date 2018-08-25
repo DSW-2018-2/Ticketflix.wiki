@@ -56,7 +56,10 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 ### 3.2. Recursos Incorporados
 * To Do
 * Doing
-* Testing, sendo este uma adaptaçãopara o projeto
+* Testing, sendo este uma adaptação para o projeto
 * Done
 
-### 3.
+### 3.3 Justificativa
+* Fornece uma visão ampla do projeto do que tem para ser feito, em que etapa se encontra, etc, trazendo certa previsibilidade;
+* Permite a gerência do fluxo de trabalho de forma mais eficaz;
+* Facilita a recepção e fornecimento de feedbacks;
