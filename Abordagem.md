@@ -1,7 +1,7 @@
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa Scrum|0.0.1|
+|Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa do Scrum e Introdução|0.0.1|
 
 
 ## Sumário
@@ -12,6 +12,7 @@
 2.3. [Justificativa](#23-justificativa)<br />
 
 ## 1. Introdução
+<p align="justify">Este documento tem o propósito de explorar as metodologias utilizados para a criação da abordagem que será utilizada neste projeto. Assim como destacar a definição de cada metodologia, bem como os recursos incorporados no projeto e sua justificativa. A fim de construir um processo de desenvolvimento do projeto.</p>
 
 ## 2. Scrum
 ### 2.1. Definição
