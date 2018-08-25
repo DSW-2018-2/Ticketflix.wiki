@@ -3,7 +3,7 @@
 |---|---|---|---|
 |Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa do Scrum e Introdução|0.0.1|
 |Adrianne Alves|25/08/2018|Revisão de escrita e adição de um tópico de justificativa|0.0.2|
-|João Pedro Sconetto|25/08/2018|Adição e definição do componente relacionado ao kanban|0.0.3|
+|João Pedro Sconetto|25/08/2018|Adição e definição do componente relacionado ao kanban, e confecção dos tópicos de XP|0.0.3|
 
 
 ## Sumário
@@ -16,6 +16,10 @@
 3.1. [Definição](#21-definição)<br />
 3.2. [Recursos Incorporados](#22-recursos-incorporados)<br />
 3.3. [Justificativa](#23-justificativa)<br />
+4. [EXtreme Programming](#4-extreme-programming)<br />
+4.1. [Definição](#41-definição)<br />
+4.2. [Recursos Incorporados](#42-recursos-incorporados)<br />
+4.3. [Justificativa](#43-justificativa)<br />
 
 ## 1. Introdução
 <p align="justify">Este documento tem o propósito de explorar as metodologias selecionadas para compor a abordagem que será utilizada neste projeto. Assim, serão relacionadas as definições de cada uma delas, destacando os recursos incorporados ao projeto e a justificativa dessa escolha. A fim de definir um processo de desenvolvimento para o projeto.</p>
@@ -51,7 +55,13 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 
 ## 3. Kanban
 ### 3.1. Definição
-<p align="justify">O Kanban é um artefato que ajuda a controlar e assimilar o progresso de tarefas de forma visual. É baseado em no conceito de Pull System, ou seja, sistema de produção puxado, que se caracteriza por iniciar a produção quando um item é vendido. Dessa forma, ao término de uma "etapa" a tarefa é "puxada" para a próxima. Normalmente, essas tarefas podem ter três estados: To Do, Doing e Done, podendo adaptar de acordo com a necessidade do projeto.
+<p align="justify">(do inglês eXtreme Programming), ou simplesmente XP, é uma metodologia ágil para equipes pequenas e médias e que irão desenvolver software com requisitos vagos e em constante mudança. Para isso, adota a estratégia de constante acompanhamento e realização de vários pequenos ajustes durante o desenvolvimento de software.
+
+Os cinco valores fundamentais da metodologia XP são: comunicação, simplicidade, feedback, coragem e respeito. A partir desses valores, possui como princípios básicos: feedback rápido, presumir simplicidade, mudanças incrementais, abraçar mudanças e trabalho de qualidade.
+
+Dentre as variáveis de controle em projetos (custo, tempo, qualidade e escopo), há um foco explícito em escopo. Para isso, recomenda-se a priorização de funcionalidades que representem maior valor possível para o negócio. Desta forma, caso seja necessário a diminuição de escopo, as funcionalidades menos valiosas serão adiadas ou canceladas.
+
+A XP incentiva o controle da qualidade como variável do projeto, pois o pequeno ganho de curto prazo na produtividade, ao diminuir qualidade, não é compensado por perdas (ou até impedimentos) a médio e longo prazo.
 </p>
 
 ### 3.2. Recursos Incorporados
@@ -61,8 +71,31 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 * Testing e Q&A (sendo este uma adaptação para o projeto)
 * Done
 
-### 3.3 Justificativa
+### 3.3. Justificativa
 * Fornece uma visão ampla do projeto do que tem para ser feito, em que etapa se encontra, etc, trazendo certa previsibilidade;
 * Permite a gerência do fluxo de trabalho de forma mais eficaz;
 * Facilita a recepção e fornecimento de feedbacks;
 * Colabora para a elaboração do fluxo de execução de tarefas de forma transparente e simples;
+
+## 4. Extreme Programming (XP)
+### 4.1. Definição
+<p align="justify">Programação Extrema (do inglês eXtreme Programming), ou simplesmente XP, é uma metodologia ágil para equipes pequenas e médias e que irão desenvolver software com requisitos vagos e em constante mudança. Para isso, adota a estratégia de constante acompanhamento e realização de vários pequenos ajustes durante o desenvolvimento de software.
+
+Os cinco valores fundamentais da metodologia XP são: comunicação, simplicidade, feedback, coragem e respeito. A partir desses valores, possui como princípios básicos: feedback rápido, presumir simplicidade, mudanças incrementais, abraçar mudanças e trabalho de qualidade.
+
+Dentre as variáveis de controle em projetos (custo, tempo, qualidade e escopo), há um foco explícito em escopo. Para isso, recomenda-se a priorização de funcionalidades que representem maior valor possível para o negócio. Desta forma, caso seja necessário a diminuição de escopo, as funcionalidades menos valiosas serão adiadas ou canceladas.
+
+A XP incentiva o controle da qualidade como variável do projeto, pois o pequeno ganho de curto prazo na produtividade, ao diminuir qualidade, não é compensado por perdas (ou até impedimentos) a médio e longo prazo.
+</p>
+
+### 4.2. Recursos Incorporados
+* Planning Game - Definição das _user stories_ e estimar o tempo ideal necessário para execução das estórias definidas
+* Small Releases - Conforme as interações são concluídas, o cliente recebe pequenas versões/releases do sistema, visando com que seja colocado em prática e validado aquilo que está sendo implementado.
+* Pair Programming - Todo código de produção é desenvolvido por duas pessoas trabalhando em conjuntos, e às vezes com o mesmo teclado, o mesmo mouse e o mesmo monitor, somando forças para a implementação do código.
+* Coding Standards - Todo código é desenvolvido seguindo um padrão, mas toda equipe deve seguir o mesmo padrão. Dessa forma, todos da equipe terão a mesma visão do código.
+
+### 4.3. Justificativa
+* O conhecimento técnico é uniformemente distribuído entre a equipe;
+* As _user stories_ planejadas são acordadas entre cliente e equipe, e consequentemente, são mais concretas e fáceis de serem rastreadas e gerenciadas;
+* O código segue um padrão único e uma arquitetura definida, facilitando no processo de refatoração e manutenção;
+* Versões do sistemas são lançadas a cada iteração, provindo ao cliente _features_ num processo mais curto e ágil.
