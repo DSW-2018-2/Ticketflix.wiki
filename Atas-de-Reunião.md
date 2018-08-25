@@ -1,5 +1,3 @@
-## Atas de Reunião
-
 ### Dias e Horários das Reuniões
 
 Terça ou Quinta: 21h/21h30
