@@ -11,6 +11,10 @@
 2.1. [Definição](#21-definição)<br />
 2.2. [Recursos Incorporados](#22-recursos-incorporados)<br />
 2.3. [Justificativa](#23-justificativa)<br />
+3. [Kanban]<br /> 
+3.1. [Definição](#21-definição)<br />
+3.2. [Recursos Incorporados](#22-recursos-incorporados)<br />
+3.3. [Justificativa](#23-justificativa)<br />
 
 ## 1. Introdução
 <p align="justify">Este documento tem o propósito de explorar as metodologias selecionadas para compor a abordagem que será utilizada neste projeto. Assim, serão relacionadas as definições de cada uma delas, destacando os recursos incorporados ao projeto e a justificativa dessa escolha. A fim de definir um processo de desenvolvimento para o projeto.</p>
@@ -43,3 +47,13 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 * Compartilhamento de conhecimento, devido à Sprint Retrospective e Sprint Review Meeting;
 * Aumento da produtividade e;
 * Ser adaptável ao projeto e a outras metodologias.
+
+## 3. Kaban
+### 3.1. Definição
+<p align="justify">O Kanban é um artefato que ajuda a controlar e assimilar o progresso de tarefas de forma visual. É baseado em no conceito de Pull System, ou seja, sistema de produção puxados, que se caracteriza por iniciar a produção quando um item é vendido. Normalmente, essas tarefas podem ter três estados: To Do, Doing e Done, podendo adaptar de acordo com a necessidade do projeto. </p>
+
+### 3.2. Recursos Incorporados
+
+
+
+### 3.
