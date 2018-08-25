@@ -1,5 +1,9 @@
 ## Segunda, 20 de agosto de 2018
 
+#### Pauta da Reunião 
+
+- Dividir as tarefas para a primeira dinâmica.
+
 #### Divisão de Tarefas
 
 - Documento de Visão (Andrew e João);
