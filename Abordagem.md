@@ -3,7 +3,7 @@
 |---|---|---|---|
 |Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa do Scrum e Introdução|0.0.1|
 |Adrianne Alves|25/08/2018|Revisão de escrita e adição de um tópico de justificativa|0.0.2|
-|João Pedro Sconetto|Adição e definição do componente relacionado ao kanban|0.0.3|
+|João Pedro Sconetto|25/08/2018|Adição e definição do componente relacionado ao kanban|0.0.3|
 
 
 ## Sumário
