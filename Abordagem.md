@@ -2,6 +2,7 @@
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
 |Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa do Scrum e Introdução|0.0.1|
+|Adrianne Alves|25/08/2018| Revisão de escrita e adição de um tópico de justificativa |0.0.2|
 
 
 ## Sumário
@@ -37,6 +38,7 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 ### 2.3. Justificativa
 * O Scrum é uma metodologia que preza por entregas contínuas que agregam valor ao produto;
 * Diminuição de risco no projeto, pois o desenvolvimento é dividido em ciclos curtos com  a colaboração entre a equipe;
+* Resposta rápida a mudanças de planejamento, devido a adoção dos rituais de revisão e constante acompanhamento da evolução do software;
 * Entregas incrementais, o que visa a maior qualidade do produto;
 * Compartilhamento de conhecimento, devido à Sprint Retrospective e Sprint Review Meeting;
 * Aumento da produtividade e;
