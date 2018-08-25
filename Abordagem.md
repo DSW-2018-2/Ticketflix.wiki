@@ -48,7 +48,7 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 * Aumento da produtividade e;
 * Ser adaptável ao projeto e a outras metodologias.
 
-## 3. Kaban
+## 3. Kanban
 ### 3.1. Definição
 <p align="justify"> </p>
 
