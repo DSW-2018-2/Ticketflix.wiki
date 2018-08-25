@@ -11,7 +11,7 @@
 2.1. [Definição](#21-definição)<br />
 2.2. [Recursos Incorporados](#22-recursos-incorporados)<br />
 2.3. [Justificativa](#23-justificativa)<br />
-3. [Kanban]<br /> 
+3. [Kanban](#3-kanban)<br /> 
 3.1. [Definição](#21-definição)<br />
 3.2. [Recursos Incorporados](#22-recursos-incorporados)<br />
 3.3. [Justificativa](#23-justificativa)<br />
