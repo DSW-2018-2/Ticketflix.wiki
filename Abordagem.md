@@ -20,6 +20,10 @@
 4.1. [Definição](#41-definição)<br />
 4.2. [Recursos Incorporados](#42-recursos-incorporados)<br />
 4.3. [Justificativa](#43-justificativa)<br />
+5. [RUP](#4-rup)<br />
+5.1. [Definição](#51-definição)<br />
+5.2. [Recursos Incorporado](#52-recursos-incorporados)<br />
+5.3. [Justificativa](#53-justificativa)<br />
 
 ## 1. Introdução
 <p align="justify">Este documento tem o propósito de explorar as metodologias selecionadas para compor a abordagem que será utilizada neste projeto. Assim, serão relacionadas as definições de cada uma delas, destacando os recursos incorporados ao projeto e a justificativa dessa escolha. A fim de definir um processo de desenvolvimento para o projeto.</p>
@@ -99,3 +103,21 @@ A XP incentiva o controle da qualidade como variável do projeto, pois o pequeno
 * As _user stories_ planejadas são acordadas entre cliente e equipe, e consequentemente, são mais concretas e fáceis de serem rastreadas e gerenciadas;
 * O código segue um padrão único e uma arquitetura definida, facilitando no processo de refatoração e manutenção;
 * Versões do sistemas são lançadas a cada iteração, provindo ao cliente _features_ num processo mais curto e ágil.
+
+
+## 5. Rational Unified Process (RUP)
+### 5.1. Definição
+O RUP, de propriedade da IBM, é um framework de processo da engenharia de software que fornece práticas testadas na indústria de software e gerência de projetos. Por ser um framework de processo, pode ser customizado conforme as necessidades organizacionais e do projeto, dessa forma, pode-se trabalhar um RUP mais “leve e ágil” ou “mais pesado”.
+
+O RUP permite que a equipe do projeto escolha as atividades e os artefatos para serem produzidos, reduzindo assim, o excesso de documentação para torná-lo mais ágil. Outra característica interessante dele é a aplicação do modelo de ciclo de vida iterativo e incremental. Na metodologia iterativa, em cada iteração, parte do software é desenvolvida, sendo os artefatos da nova iteração superior à iteração anterior. O desenvolvimento iterativo e incremental permite aos desenvolvedores o aprendizado em relação ao software, possibilitando assim, a localização de futuros problemas em fases iniciais.
+
+O RUP é descrito a partir de três perspectivas. Na perspectiva dinâmica, o RUP identifica o ciclo de desenvolvimento do projeto em quatro fases sequenciais sendo, cada fase, finalizada por um marco principal. As fases do RUP são iniciação, elaboração, construção e transição. A Figura 1 apresenta as fases do RUP.
+
+### 5.2. Recursos Incorporados 
+* Documento de visão: O objetivo do documento de visão é definir todos os requisitos e o escopo inicial do projeto, selecionando os pontos principais que deverão ser abordados durante sua primeira parte. Este documento define as necessidades dos usuários, do projeto e da equipe, especificando a importância do projeto para as partes envolvidas e também pontuando suas restrições e dificuldades.
+* Documento de arquitetura: O objetivo do documento de arquitetura é apresentar uma visão geral da arquitetura do software a ser desenvolvido neste projeto. A finalidade é expôr as decisões arquiteturais tomadas em relação ao software, tais como características da organização do sistema, da portabilidade, da confiabilidade e o desenho relacionado, guiando os desenvolvedores na construção da aplicação.
+
+### 5.3. Justificativa 
+* Para melhor entendimento da equipe de desenvolvimento e o cliente;
+* Tanto o documento de visão quanto o de arquitetura procuram estabilizar o projeto/produto;
+* Design de software com artefatos mais estáveis e de fácil entedimento ao cliente;
