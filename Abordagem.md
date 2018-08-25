@@ -2,7 +2,8 @@
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
 |Maria Luiza|25/08/2018|Definição, Recursos incorporados e Justificativa do Scrum e Introdução|0.0.1|
-|Adrianne Alves|25/08/2018| Revisão de escrita e adição de um tópico de justificativa |0.0.2|
+|Adrianne Alves|25/08/2018|Revisão de escrita e adição de um tópico de justificativa|0.0.2|
+|João Pedro Sconetto|Adição e definição do componente relacionado ao kanban|0.0.3|
 
 
 ## Sumário
@@ -54,12 +55,14 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 </p>
 
 ### 3.2. Recursos Incorporados
+* Backlog
 * To Do
 * Doing
-* Testing, sendo este uma adaptação para o projeto
+* Testing e Q&A (sendo este uma adaptação para o projeto)
 * Done
 
 ### 3.3 Justificativa
 * Fornece uma visão ampla do projeto do que tem para ser feito, em que etapa se encontra, etc, trazendo certa previsibilidade;
 * Permite a gerência do fluxo de trabalho de forma mais eficaz;
 * Facilita a recepção e fornecimento de feedbacks;
+* Colabora para a elaboração do fluxo de execução de tarefas de forma transparente e simples;
