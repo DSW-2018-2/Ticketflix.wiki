@@ -50,7 +50,7 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 
 ## 3. Kaban
 ### 3.1. Definição
-<p align="justify">O Kanban é um artefato que ajuda a controlar e assimilar o progresso de tarefas de forma visual. É baseado em no conceito de Pull System, ou seja, sistema de produção puxados, que se caracteriza por iniciar a produção quando um item é vendido. Normalmente, essas tarefas podem ter três estados: To Do, Doing e Done, podendo adaptar de acordo com a necessidade do projeto. </p>
+<p align="justify"> </p>
 
 ### 3.2. Recursos Incorporados
 
