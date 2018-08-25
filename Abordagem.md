@@ -54,7 +54,9 @@ O Scrum ainda emprega algumas práticas de reuniões como a **Sprint Planning Me
 </p>
 
 ### 3.2. Recursos Incorporados
-
-
+* To Do
+* Doing
+* Testing, sendo este uma adaptaçãopara o projeto
+* Done
 
 ### 3.
