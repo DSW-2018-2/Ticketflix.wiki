@@ -41,14 +41,14 @@ Seu gerenciamento é incremental, com ciclos semanais chamados de **Sprint** que
 Durante a Sprint são feitas reuniões diárias, chamadas de **Daily Scrum** ou **Daily Meeting**, para que a equipe esteja alinhada quanto ao que está ocorrendo em cada tarefa. Todas as funcionalidades e tarefas que a equipe deve realizar durante a Sprint devem estar no **Product Backlog**, no formato de uma "lista". Dessa, são escolhidas tarefas a serem realizadas na Sprint, compondo o **Sprint Backlog**.
 
 A metodologia define três papéis:
-* ***Scrum Master:** exerce a liderança do processo, através da solução de impedimentos e garantindo que os ritos ágeis do processo seguido pela equipe estejam sendo entendidos e seguidos;
-* ***Product Owner:** é o responsável por gerenciar o Product Backlog e maximizar o valor do produto sendo desenvolvido, podendo ser o cliente ou um representante que conheça bem o domínio e requisitos do projeto;
-* ***Development Team:** são os responsáveis por desenvolverem o produto, sendo todo o time de desenvolvimento.
+* **Scrum Master:** exerce a liderança do processo, através da solução de impedimentos e garantindo que os ritos ágeis do processo seguido pela equipe estejam sendo entendidos e seguidos;
+* **Product Owner:** é o responsável por gerenciar o Product Backlog e maximizar o valor do produto sendo desenvolvido, podendo ser o cliente ou um representante que conheça bem o domínio e requisitos do projeto;
+* **Development Team:** são os responsáveis por desenvolverem o produto, sendo todo o time de desenvolvimento.
 
 O Scrum ainda emprega algumas práticas de planejamento e avaliação da Sprint:
-* ***Sprint Planning:** consiste em reuniões de planejamento entre o Product Owner e o Development Team, para determinar quais itens do Product Backlog irão para o Sprint Backlog e a pontuação das estórias de usuário da Sprint. Nesta reunião, os requisitos das estórias são levantados e esclarecidos na medida do necessário para o Development Team;
-* ***Sprint Review:**, correspondente à revisão da Sprint com todo o time, tendo como objetivo mostrar o que foi produzido na Sprint;
-* ***Sprint Retrospective:** ou restrospectiva da Sprint, fornece a oportunidade ao time de destacar os pontos fortes e fracos daquela Sprint.</p>
+* **Sprint Planning:** consiste em reuniões de planejamento entre o Product Owner e o Development Team, para determinar quais itens do Product Backlog irão para o Sprint Backlog e a pontuação das estórias de usuário da Sprint. Nesta reunião, os requisitos das estórias são levantados e esclarecidos na medida do necessário para o Development Team;
+* **Sprint Review:** correspondente à revisão da Sprint com todo o time, tendo como objetivo mostrar o que foi produzido na Sprint;
+* **Sprint Retrospective:** ou restrospectiva da Sprint, fornece a oportunidade ao time de destacar os pontos fortes e fracos daquela Sprint.</p>
 
 ### 2.2. Recursos Incorporados
 * Scrum Master
