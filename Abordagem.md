@@ -57,6 +57,7 @@ O Scrum ainda emprega algumas práticas de planejamento e avaliação da Sprint:
 * Sprint
 * Sprint Retrospective
 * Sprint Review Meeting
+* Resultados da Sprint
 
 ### 2.3. Justificativa
 * É uma metodologia que preza por entregas contínuas e incrementais que agregam valor e qualidade ao produto e aumentam a produtividade do Development Team;
