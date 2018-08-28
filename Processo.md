@@ -10,6 +10,8 @@
 
 ## 1. Introdução
 
+Este documento tem como finalidade a aprensentação do processo desenhado para representar as atividades a serem executadas no de desenvolvimento do projeto em questão. Aqui estarão colocadas todas as versões do processo, tendo em vista possíveis adaptações que o mesmo pode sofrer, em decorrência das decisões que podem ser tomadas pela equipe ao longo do tempo.
+
 ## 2. Processo
 
 ### 2.1. Versão 0.0.1
