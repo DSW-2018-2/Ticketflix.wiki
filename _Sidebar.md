@@ -9,7 +9,7 @@
 - [Protótipo](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Protótipo)
 ### Dinâmica II
 - [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
-- [Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Processo)
+- [Modelagem de Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Modelagem-de-Processo)
 ### Dinâmica III
 ### Dinâmica IV
 ### Dinâmica V
