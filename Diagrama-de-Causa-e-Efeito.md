@@ -6,3 +6,6 @@
 ### Versão 1 
 
 ![](https://image.ibb.co/b3ay2e/diagrama_Causa_Efeito_1.png)
+
+### Versão 2
+![](https://i.imgur.com/RPrsZ7g.png)
