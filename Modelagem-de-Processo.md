@@ -1,14 +1,18 @@
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Natália Rodrigues, Adrianne Alves, Diego França, Andrew Lucas|25/08/2018|Desenho da primeira versão do processo|0.0.1|
-|João Pedro Sconetto, Mariana Mendes|28/08/2018|Redesenho do processo|0.0.2|
+|Natália Rodrigues, Adrianne Alves, Diego França, Andrew Lucas|25/08/2018|Desenho da primeira versão do processo (v0.0.1)|0.0.1|
+|João Pedro Sconetto, Mariana Mendes|28/08/2018|Revisão do processo (v0.0.2)|0.0.2|
+|Andrew Lucas|29/08/2018|Revisão do processo (v0.0.3)|0.0.3|
+|Andrew Lucas, Maria Luiza, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.4)|0.0.4|
 
 ## Sumário
 1. [Introdução](#1-introdução)
 2. [Modelagem de Processo](#2-modelagem-de-processo)<br>
 2.1 [Versão 0.0.1](#21-versão-001)<br>
-2.2 [Versão 0.0.2](#22-versão-002)
+2.2 [Versão 0.0.2](#22-versão-002)<br>
+2.3 [Versão 0.0.3](#23-versão-003)<br>
+2.4 [Versão 0.0.4](#24-versão-004)
 
 ## 1. Introdução
 
@@ -35,3 +39,23 @@ Este documento tem como finalidade a aprensentação do processo desenhado para 
 #### Subprocesso Sprint Planning
 
 [![](http://uploaddeimagens.com.br/images/001/585/342/original/sprint-planning.png?1535559392)](http://uploaddeimagens.com.br/images/001/585/342/original/sprint-planning.png?1535559392)
+
+### 2.3. Versão 0.0.3
+
+#### Processo
+
+[![](http://uploaddeimagens.com.br/images/001/590/480/original/processo-metodologia-v2.png?1535765174)](http://uploaddeimagens.com.br/images/001/590/480/original/processo-metodologia-v2.png?1535765174)
+
+#### Subprocesso Sprint Planning
+
+[![](http://uploaddeimagens.com.br/images/001/590/482/original/sprint-planning-v2.png?1535765217)](http://uploaddeimagens.com.br/images/001/590/482/original/sprint-planning-v2.png?1535765217)
+
+### 2.4. Versão 0.0.4
+
+#### Processo
+
+[![](http://uploaddeimagens.com.br/images/001/590/484/original/processo-metodologia-v3.png?1535765279)](http://uploaddeimagens.com.br/images/001/590/484/original/processo-metodologia-v3.png?1535765279)
+
+#### Subprocesso Sprint Planning
+
+[![](http://uploaddeimagens.com.br/images/001/590/486/original/sprint-planning-v3.png?1535765318)](http://uploaddeimagens.com.br/images/001/590/486/original/sprint-planning-v3.png?1535765318)
