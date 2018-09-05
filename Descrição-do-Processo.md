@@ -65,9 +65,11 @@ Daily Meeting é um dos rituais mais importantes do scrum pois permite a rápida
 
 ### 2.12. Revisão de Sprint
 
-Essa atividade consiste em realizar um balanço geral das estórias que haviam sido alocadas para uma sprint e as que foram de fato concluídas, demonstrando a existência de possíveis dívidas. Além disso, será possível visualizar de maneira mais pontual a atuação de problemas que tenham acontecido por meio das  estórias não concluídas, estas voltarão para o product backlog . Como o esperado, o insumo desse exercício é o backlog do produto.
+Essa atividade consiste em realizar um balanço geral das estórias que haviam sido alocadas para uma sprint e as que foram de fato concluídas, demonstrando a existência de possíveis dívidas. Além disso, será possível visualizar de maneira mais pontual a atuação de problemas que tenham acontecido por meio das  estórias não concluídas, estas voltarão para o product backlog . Como o esperado, o insumo desse exercício é o backlog do produto e o resultado dessa atividade, em conjunto com a Retrospectiva é um documento de resultados da sprint.
 
 ### 2.13. Retrospectiva da Sprint
+
+A etapa de restrospectiva da Sprint, na metodologia empregada, também é oriunda do scrum e configura uma atividade muito importante pois permite à equipe visualizar brechas para aumento da produtividade. Dessa maneira, nessa atividade os membros se reunirão por meio de hangouts e discutirão os aspectos positivos e negativos da sprint, procurando levantar formas de melhorá-los. Dessa forma, a equipe utilizará da métrica de burndown para acompanhar o desempenho ao longo das sprints.
 
 ### 2.14. Execução do pipeline de entrega
 
