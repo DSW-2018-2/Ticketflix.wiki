@@ -11,6 +11,7 @@
 - [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
 - [Modelagem de Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Modelagem-de-Processo)
 ### Dinâmica III
+- [Documento de Arquitetura](https://github.com/DSW-2018-2/Ticketflix/wiki/Documento-de-Arquitetura)
 ### Dinâmica IV
 ### Dinâmica V
 ### Extras
