@@ -61,6 +61,8 @@ A garantia da qualidade é uma atividade concomitante ao desenvolvimento e à re
 
 ### 2.11. Realização de Daily Meeting
 
+Daily Meeting é um dos rituais mais importantes do scrum pois permite a rápida reação à mudanças e empecilhos que possam surgir durante uma sprint. No que diz respeito ao processo modelado pela equipe, o Daily meeting será realizado de fato diariamente, mas não presencial, devido às limitações de disponibilidade dos membros, mas contará com o apoio de um bot integrado ao slack. As perguntas feitas pelo bot serão: O que você fez no dia anterior? O que fará hoje? Existe alguma dificuldade ou empecilho? 
+
 ### 2.12. Revisão de Sprint
 
 ### 2.13. Retrospectiva da Sprint
