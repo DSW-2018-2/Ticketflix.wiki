@@ -12,8 +12,18 @@
 2.4. [Definição de features](#23-definição-de-features)<br/>
 2.5. [Elaboração do Design/Arquitetura do Sistema](#25-elaboração-do-design-arquitetura-do-sistema)<br/>
 2.6. [Definição do Product Backlog](#26-definição-do-product-backlog)<br />
-
-
+2.7. [Planejamento da Release](#27-planejamento-da-realease) <br/>
+2.8. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
+2.9. [Desenvolvimento](#29-desenvolvimento) <br/>
+2.10 [Garantia da Qualidade](#210-garantia-da-qualidade)<br/>
+2.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
+2.12 [Revisão de Sprint](#212-revisão-de-sprint)<br/>
+2.13 [Restrospectiva da Sprint](#213-retrospectiva-da-sprint)<br/>
+2.14 [Execução do pipeline de entrega](#214-execução-do-pipeline-de-entrega)<br/>
+2.15 [Correção de Erros](#215-correção-de-erros)<br/>
+2.16 [Publicação da Release](#216-publicação-da-release)<br/>
+2.17 [Execução das Tarefas de Integridade](#127-execução-das-tarefas-de-integridade])<br/>
+2.18 [Disponibilização da Nova Versão Para o Usuário](#218-disponibilização-da-nova-versão-para-o-usuário)<br/>
 
 ## 1. Introdução
 
@@ -37,7 +47,26 @@ O artefato gerado com essa tarefa é o Documento de Arquitetura.
 ### 2.6. Definição do Product Backlog
 Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante o desenvolimento, no formato de uma "lista", que é o artefato gerado nessa tarefa. O Product Backlog auxilia no Planejamento da Sprint e na Revisão da Sprint.
 
+### 2.7. Planejamento da Release
 
+### 2.8. Planejamento da Sprint
 
+### 2.9. Desenvolvimento
 
+### 2.10. Garantia da Qualidade
 
+### 2.11. Realização de Daily Meeting
+
+### 2.12. Revisão de Sprint
+
+### 2.13. Restrospectiva da Sprint]
+
+### 2.14. Execução do pipeline de entrega
+
+### 2.15. Correção de Erros
+
+### 2.16. Publicação da Release
+
+### 2.17. Execução das Tarefas de Integridade
+
+### 2.18. Disponibilização da Nova Versão Para o Usuário
