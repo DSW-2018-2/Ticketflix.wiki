@@ -1,7 +1,8 @@
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Maria Luiza|05/09/2018|Iniciando descrição dos processos iniciais|0.0.1|
+|Maria Luiza |05/09/2018|Iniciando descrição dos processos (2.1 ao 2.6)|0.0.1|
+|Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -73,7 +74,11 @@ A etapa de restrospectiva da Sprint, na metodologia empregada, também é oriund
 
 ### 2.14. Execução do pipeline de entrega
 
+
+
 ### 2.15. Correção de Erros
+
+Atividade que ocorre após a execução do pipeline de entrega, caso tenham se manifestado erros. É uma etapa iterativa que serve de apoio à execução com sucesso do pipeline de entrega, de maneira que quando deixa de ser requisitado, possibilita a publicação da release.
 
 ### 2.16. Publicação da Release
 
