@@ -35,7 +35,7 @@ Esta tarefa define a arquitetura e o design do sistema como um todo, a fim de es
 O artefato gerado com essa tarefa é o Documento de Arquitetura.
 
 ### 2.6. Definição do Product Backlog
-Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante o desenvolimento, no formato de uma "lista", que é o artefato gerado nessa tarefa.
+Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante o desenvolimento, no formato de uma "lista", que é o artefato gerado nessa tarefa. O Product Backlog auxilia no Planejamento da Sprint e na Revisão da Sprint.
 
 
 
