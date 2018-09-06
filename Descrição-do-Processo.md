@@ -59,7 +59,7 @@ Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades
 
 ### 2.12. Revisão de Sprint
 
-### 2.13. Restrospectiva da Sprint]
+### 2.13. Restrospectiva da Sprint
 
 ### 2.14. Execução do pipeline de entrega
 
