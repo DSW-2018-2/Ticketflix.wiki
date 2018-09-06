@@ -3,7 +3,7 @@
 |---|---|---|---|
 |Maria Luiza |05/09/2018|Iniciando descrição dos processos (2.1 ao 2.6)|0.0.1|
 |Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
-|Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.09 |0.0.3|
+|Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.9 |0.0.3|
 |Adrianne Alves |06/09/2018| Descrição dos processos 2.14 ao 2.18 |0.0.4|
 
 ## Sumário
@@ -59,14 +59,17 @@ Esta tarefa planeja a Release, onde ocorre o lançamento de uma nova versão do 
 
 ### 2.8. Planejamento da Sprint
 #### 2.8.1. Definição do Sprint Backlog
+Esta tarefa define o Sprint Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante a Sprint, priorizando as histórias do Product Backlog. 
 
 #### 2.8.2. Pontuação das histórias do usuário
+Esta tarefa pontua as histórias de usuário que serão inseridas na Sprint, onde a equipe pontua com os números de Fibonnacci de acordo com a dificuldade da história e o tempo que será gasto para executá-la.
 
 #### 2.8.3. Definição de critérios de aceitação
 
 #### 2.8.4. Definição de pares de execução
 
 ### 2.9. Desenvolvimento
+Esta tarefa desenvolve de fato das histórias planejadas para a Sprint, o qual as funcionalidades serão implementadas, via código.
 
 ### 2.10. Garantia da Qualidade
 
