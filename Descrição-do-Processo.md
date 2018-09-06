@@ -99,4 +99,6 @@ Nessa etapa será gerada a tag da release, versionando a entrega de parte do sof
 
 ### 2.17. Execução das Tarefas de Integridade
 
+Etapa subsequente a publicação da release que consiste na execução de tarefas que checam a integridade da aplicação, considerando a tecnologia Django que será utilizada. Assim, serão realizadas traduções, migrações e verificações de serviços como logs e caches.
+
 ### 2.18. Disponibilização da Nova Versão Para o Usuário
