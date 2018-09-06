@@ -16,7 +16,10 @@
 2.6. [Definição do Product Backlog](#26-definição-do-product-backlog)<br />
 2.7. [Planejamento da Release](#27-planejamento-da-realease) <br/>
 2.8. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
-2.8.1. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
+2.8.1. [Definição do Sprint Backlog](#281-definição-do-sprint-backlog) <br/>
+2.8.2. [Pontuação das histórias do usuário](#282-pontuação-das-histórias-do-usuário) <br/>
+2.8.3. [Definição de critérios de aceitação](#283-definição-de-critérios-de-aceitação) <br/>
+2.8.4. [Definição de pares de execução](#284-definição-de-pares-de-execução) <br/>
 2.9. [Desenvolvimento](#29-desenvolvimento) <br/>
 2.10 [Garantia da Qualidade](#210-garantia-da-qualidade)<br/>
 2.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
@@ -54,6 +57,13 @@ Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades
 Esta tarefa planeja a Release, onde ocorre o lançamento de uma nova versão do Software, neste planejamento são priorizadas as Features que serão lançadas em cada Release, além da definição das datas que cada Release será lançada. 
 
 ### 2.8. Planejamento da Sprint
+#### 2.8.1. Definição do Sprint Backlog
+
+#### 2.8.2. Pontuação das histórias do usuário
+
+#### 2.8.3. Definição de critérios de aceitação
+
+#### 2.8.4. Definição de pares de execução
 
 ### 2.9. Desenvolvimento
 
