@@ -3,6 +3,7 @@
 |---|---|---|---|
 |Maria Luiza |05/09/2018|Iniciando descrição dos processos (2.1 ao 2.6)|0.0.1|
 |Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
+|Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.09 |0.0.3|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -15,6 +16,7 @@
 2.6. [Definição do Product Backlog](#26-definição-do-product-backlog)<br />
 2.7. [Planejamento da Release](#27-planejamento-da-realease) <br/>
 2.8. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
+2.8.1. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
 2.9. [Desenvolvimento](#29-desenvolvimento) <br/>
 2.10 [Garantia da Qualidade](#210-garantia-da-qualidade)<br/>
 2.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
@@ -30,13 +32,13 @@
 
 ## 2. Tarefas do processo
 ### 2.1. Definição do escopo
-Esta tarefa define qual o escopo do projeto, o qual é definido o tema que será feito no projeto, bem como a plataforma que será desenvolvida, seja Web ou Mobile. O artefato gerado por esta tarefa é o Documento de Visão, o qual auxilia na Elicitação de Requisitos
+Esta tarefa define o escopo do projeto, o qual é definido o tema que será feito no projeto, bem como a plataforma que será desenvolvida, seja Web ou Mobile. O artefato gerado por esta tarefa é o Documento de Visão, o qual auxilia na Elicitação de Requisitos.
 
 ### 2.2. Definição das tecnologias do projeto
 Esta tarefa define qual a tecnologia que será utilizada no projeto.
 
 ### 2.3. Elicitação de requisitos
-Esta tarefa elicita os requisitos do projeto, por meio de técnicas de elicitação de requisitos. Os artefatos gerados nessa tarefa foram Léxico, 5W2H, RichPicture e Protótipo. Estes artefatos auxiliam na Elicitação de Features.
+Esta tarefa elicita os requisitos do projeto, por meio de técnicas de elicitação de requisitos. Os artefatos gerados nessa tarefa são Léxico, 5W2H, RichPicture e Protótipo. Estes artefatos auxiliam na Elicitação de Features.
 
 ### 2.4. Definição de features
 Esta tarefa define as features, que são funcionalidades, a fim de mapeá-las em alto nível do projeto, gerando um artefato de Features.
@@ -49,6 +51,7 @@ O artefato gerado com essa tarefa é o Documento de Arquitetura.
 Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante o desenvolimento, no formato de uma "lista", que é o artefato gerado nessa tarefa. O Product Backlog auxilia no Planejamento da Sprint e na Revisão da Sprint.
 
 ### 2.7. Planejamento da Release
+Esta tarefa planeja a Release, onde ocorre o lançamento de uma nova versão do Software, neste planejamento são priorizadas as Features que serão lançadas em cada Release, além da definição das datas que cada Release será lançada. 
 
 ### 2.8. Planejamento da Sprint
 
