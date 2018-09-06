@@ -5,7 +5,7 @@
 
 | Data | Versão | Descrição | Autores |
 | ---  |  ---   |  ---  |  ---  |
-
+|05/09/2018|0.0.1|Criação do documento|Mariana|
 ## 1: Introdução
 
 ### 1.1	Finalidade
