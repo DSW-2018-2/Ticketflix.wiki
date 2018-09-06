@@ -66,7 +66,11 @@ Esta tarefa pontua as histórias de usuário que serão inseridas na Sprint, ond
 
 #### 2.8.3. Definição de critérios de aceitação
 
+Essa atividade refere-se às condições utilizadas pela equipe para checar se uma estória pode ser considerada como concluída ou não. Será elaborado um template com os critérios para serem checados a cada pull request enviado. Esses critérios considerarão aspectos de integridade e padronização dos pull requests.
+
 #### 2.8.4. Definição de pares de execução
+
+A definição dos pares se dará por meio da observação das habilidades de cada indivíduo, de modo a montar duplas homogêneas para a passagem de conhecimento. A partir de então serão alocadas as estórias para cada par.
 
 ### 2.9. Desenvolvimento
 Esta tarefa desenvolve de fato das histórias planejadas para a Sprint, o qual as funcionalidades serão implementadas, via código.
