@@ -102,3 +102,5 @@ Nessa etapa será gerada a tag da release, versionando a entrega de parte do sof
 Etapa subsequente a publicação da release que consiste na execução de tarefas que checam a integridade da aplicação, considerando a tecnologia Django que será utilizada. Assim, serão realizadas traduções, migrações e verificações de serviços como logs e caches.
 
 ### 2.18. Disponibilização da Nova Versão Para o Usuário
+
+A etapa final de todo o processo pressupõe a entrega ou disponibilização de uma nova versão do software para o usuário final. Assim, a atividade seria uma versão oficial para a utilização do software atualizado.
