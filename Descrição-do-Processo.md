@@ -83,11 +83,11 @@ Essa atividade consiste em realizar um balanço geral das estórias que haviam s
 
 ### 2.13. Retrospectiva da Sprint
 
-A etapa de restrospectiva da Sprint, na metodologia empregada, também é oriunda do scrum e configura uma atividade muito importante pois permite à equipe visualizar brechas para aumento da produtividade. Dessa maneira, nessa atividade os membros se reunirão por meio de hangouts e discutirão os aspectos positivos e negativos da sprint, procurando levantar formas de melhorá-los. Dessa forma, a equipe utilizará da métrica de burndown para acompanhar o desempenho ao longo das sprints.
+A etapa de restrospectiva da Sprint, na metodologia empregada, também é oriunda do scrum e configura uma atividade muito importante pois permite à equipe visualizar brechas para aumento da produtividade. Dessa maneira, nessa atividade os membros se reunirão por meio de hangouts e discutirão os aspectos positivos e negativos da sprint, procurando levantar formas de melhorá-los. Assim, a equipe utilizará da métrica de burndown para acompanhar o desempenho ao longo das sprints.
 
 ### 2.14. Execução do pipeline de entrega
 
-
+Essa atividade englobará o processo de integração de todo o código desenvolvido, a fim de sondar se está ocorrendo sem problemas. A priori, a equipe utilizará o travis para automatizar a execução. De maneira geral, nesse passo é que será estabelecido se os objetivos para publicação da release foram cumpridos, ou seja, se as funcionalidades separadas para a release estão adequadamente integradas e em funcionamento.
 
 ### 2.15. Correção de Erros
 
