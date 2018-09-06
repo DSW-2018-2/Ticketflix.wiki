@@ -22,7 +22,7 @@
 2.14 [Execução do pipeline de entrega](#214-execução-do-pipeline-de-entrega)<br/>
 2.15 [Correção de Erros](#215-correção-de-erros)<br/>
 2.16 [Publicação da Release](#216-publicação-da-release)<br/>
-2.17 [Execução das Tarefas de Integridade](#127-execução-das-tarefas-de-integridade)<br/>
+2.17 [Execução das Tarefas de Integridade](#227-execução-das-tarefas-de-integridade)<br/>
 2.18 [Disponibilização da Nova Versão Para o Usuário](#218-disponibilização-da-nova-versão-para-o-usuário)<br/>
 
 ## 1. Introdução
