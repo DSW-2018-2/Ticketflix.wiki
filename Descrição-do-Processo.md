@@ -54,7 +54,7 @@ O artefato gerado com essa tarefa é o Documento de Arquitetura.
 Esta tarefa define o Product Backlog, onde se encontram todas as funcionalidades e tarefas que a equipe deve realizar durante o desenvolimento, no formato de uma "lista", que é o artefato gerado nessa tarefa. O Product Backlog auxilia no Planejamento da Sprint e na Revisão da Sprint.
 
 ### 2.7. Planejamento da Release
-Esta tarefa planeja a Release, onde ocorre o lançamento de uma nova versão do Software, neste planejamento são priorizadas as Features que serão lançadas em cada Release, além da definição das datas que cada Release será lançada. 
+Esta tarefa planeja a Release, onde ocorre o lançamento de uma nova versão do Software, neste planejamento são priorizadas as Features que serão lançadas em cada Release, além da definição das datas que cada Release será lançada.
 
 ### 2.8. Planejamento da Sprint
 #### 2.8.1. Definição do Sprint Backlog
@@ -94,6 +94,8 @@ Essa atividade englobará o processo de integração de todo o código desenvolv
 Atividade que ocorre após a execução do pipeline de entrega, caso tenham se manifestado erros. É uma etapa iterativa que serve de apoio à execução com sucesso do pipeline de entrega, de maneira que quando deixa de ser requisitado, possibilita a publicação da release.
 
 ### 2.16. Publicação da Release
+
+Nessa etapa será gerada a tag da release, versionando a entrega de parte do software, como o planejado. Estar nessa atividade pressupõe que não há erros na aplicação, nem na integração entre as funcionalidades. Assim, é gerado um incremento do software como saída desse processo.
 
 ### 2.17. Execução das Tarefas de Integridade
 
