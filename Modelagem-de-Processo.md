@@ -5,7 +5,7 @@
 |João Pedro Sconetto, Mariana Mendes|28/08/2018|Revisão do processo (v0.0.2)|0.0.2|
 |Andrew Lucas|29/08/2018|Revisão do processo (v0.0.3)|0.0.3|
 |Andrew Lucas, Maria Luiza, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.4)|0.0.4|
-|Adrianne Alves, Diego França, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.5)|0.0.5|
+|Adrianne Alves, Diego França, Natália Rodrigues|31/08/2018|Revisão do Processo (v0.0.5)|0.0.5|
 |João Pedro Pereira, Natália Rodrigues|09/09/2018|Revisão do Processo (v0.0.6)|0.0.6|
 
 ## Sumário
