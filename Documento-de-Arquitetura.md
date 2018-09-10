@@ -36,14 +36,9 @@ Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem 
 | Requisito | Ferramenta/Solução |
 |---|---|
 
-### 4.2 Docker e Compose
-
-| Nome | Versão |
-|---|---|
-
 ## 5:	Visão Lógica
 
-### 5.1	Visão Geral: Pacotes e Camadas
+### 5.1	Visão Geral: 
 
 ## 6:	Visão de Implementação
 
