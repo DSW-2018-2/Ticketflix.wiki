@@ -5,7 +5,7 @@
 |Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
 |Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.9 |0.0.3|
 |Adrianne Alves |06/09/2018| Descrição dos processos 2.14 ao 2.18 |0.0.4|
-|João Pedro Pereira |09/09/2018| Inclusão da nova atividade 2.14 e renumeração dos posteriores a ele |0.0.5|
+|João Pedro Pereira |09/09/2018| Inclusão da nova atividade 2.14 e renumeração das posteriores a ela |0.0.5|
 
 ## Sumário
 1. [Introdução](#1-introdução)
