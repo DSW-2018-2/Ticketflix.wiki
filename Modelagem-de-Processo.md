@@ -1,10 +1,12 @@
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Natália Rodrigues, Adrianne Alves, Diego França, Andrew Lucas|25/08/2018|Desenho da primeira versão do processo (v0.0.1)|0.0.1|
+|Adrianne Alves, Andrew Lucas, Diego França, Natália Rodrigues|25/08/2018|Desenho da primeira versão do processo (v0.0.1)|0.0.1|
 |João Pedro Sconetto, Mariana Mendes|28/08/2018|Revisão do processo (v0.0.2)|0.0.2|
 |Andrew Lucas|29/08/2018|Revisão do processo (v0.0.3)|0.0.3|
 |Andrew Lucas, Maria Luiza, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.4)|0.0.4|
+|Adrianne Alves, Diego França, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.5)|0.0.5|
+|João Pedro Pereira, Natália Rodrigues|09/09/2018|Revisão do Processo (v0.0.6)|0.0.6|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -12,7 +14,9 @@
 2.1 [Versão 0.0.1](#21-versão-001)<br>
 2.2 [Versão 0.0.2](#22-versão-002)<br>
 2.3 [Versão 0.0.3](#23-versão-003)<br>
-2.4 [Versão 0.0.4](#24-versão-004)
+2.4 [Versão 0.0.4](#24-versão-004)<br>
+2.5 [Versão 0.0.5](#25-versão-005)<br>
+2.6 [Versão 0.0.6](#26-versão-006)
 
 ## 1. Introdução
 
@@ -59,3 +63,23 @@ Este documento tem como finalidade a aprensentação do processo desenhado para 
 #### Subprocesso Sprint Planning
 
 [![](http://uploaddeimagens.com.br/images/001/590/486/original/sprint-planning-v3.png?1535765318)](http://uploaddeimagens.com.br/images/001/590/486/original/sprint-planning-v3.png?1535765318)
+
+### 2.5. Versão 0.0.5
+
+#### Processo
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v5/processo-metodologia-v5.png)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v5/processo-metodologia-v5.png)
+
+#### Subprocesso Sprint Planning
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v5/sprint-planning-v5.png)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v5/sprint-planning-v5.png)
+
+### 2.6. Versão 0.0.6
+
+#### Processo
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/processo-metodologia-v6.png)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/processo-metodologia-v6.png)
+
+#### Subprocesso Sprint Planning
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/sprint-planning-v6.png)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/sprint-planning-v6.png)
