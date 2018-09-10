@@ -5,6 +5,7 @@
 |Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
 |Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.9 |0.0.3|
 |Adrianne Alves |06/09/2018| Descrição dos processos 2.14 ao 2.18 |0.0.4|
+|João Pedro Pereira |09/09/2018| Inclusão da nova atividade 2.14 e renumeração dos posteriores a ele |0.0.5|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -26,11 +27,12 @@
 2.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
 2.12 [Revisão de Sprint](#212-revisão-de-sprint)<br/>
 2.13 [Retrospectiva da Sprint](#213-retrospectiva-da-sprint)<br/>
-2.14 [Execução do pipeline de entrega](#214-execução-do-pipeline-de-entrega)<br/>
-2.15 [Correção de Erros](#215-correção-de-erros)<br/>
-2.16 [Publicação da Release](#216-publicação-da-release)<br/>
-2.17 [Execução das Tarefas de Integridade](#217-execução-das-tarefas-de-integridade)<br/>
-2.18 [Disponibilização da Nova Versão Para o Usuário](#218-disponibilização-da-nova-versão-para-o-usuário)<br/>
+2.14 [Gerenciamento de Mudança de Requisitos](#214-gerenciamento-de-mudança-de-requisitos)<br/>
+2.15 [Execução do pipeline de entrega](#215-execução-do-pipeline-de-entrega)<br/>
+2.16 [Correção de Erros](#216-correção-de-erros)<br/>
+2.17 [Publicação da Release](#217-publicação-da-release)<br/>
+2.18 [Execução das Tarefas de Integridade](#218-execução-das-tarefas-de-integridade)<br/>
+2.19 [Disponibilização da Nova Versão Para o Usuário](#219-disponibilização-da-nova-versão-para-o-usuário)<br/>
 
 ## 1. Introdução
 
@@ -93,22 +95,26 @@ Essa atividade consiste em realizar um balanço geral das estórias que haviam s
 
 A etapa de restrospectiva da Sprint, na metodologia empregada, também é oriunda do scrum e configura uma atividade muito importante pois permite à equipe visualizar brechas para aumento da produtividade. Dessa maneira, nessa atividade os membros se reunirão por meio de hangouts e discutirão os aspectos positivos e negativos da sprint, procurando levantar formas de melhorá-los. Assim, a equipe utilizará da métrica de burndown para acompanhar o desempenho ao longo das sprints.
 
-### 2.14. Execução do pipeline de entrega
+### 2.14. Gerenciamento de Mudança de Requisitos
+
+A atividade será realizada com a finalidade de verificar a necessidade de inclusão de novos requisitos ou mudança dos requisitos elicitados anteriormente. 
+
+### 2.15. Execução do pipeline de entrega
 
 Essa atividade englobará o processo de integração de todo o código desenvolvido, a fim de sondar se está ocorrendo sem problemas. A priori, a equipe utilizará o travis para automatizar a execução. De maneira geral, nesse passo é que será estabelecido se os objetivos para publicação da release foram cumpridos, ou seja, se as funcionalidades separadas para a release estão adequadamente integradas e em funcionamento.
 
-### 2.15. Correção de Erros
+### 2.16. Correção de Erros
 
 Atividade que ocorre após a execução do pipeline de entrega, caso tenham se manifestado erros. É uma etapa iterativa que serve de apoio à execução com sucesso do pipeline de entrega, de maneira que quando deixa de ser requisitado, possibilita a publicação da release.
 
-### 2.16. Publicação da Release
+### 2.17. Publicação da Release
 
 Nessa etapa será gerada a tag da release, versionando a entrega de parte do software, como o planejado. Estar nessa atividade pressupõe que não há erros na aplicação, nem na integração entre as funcionalidades. Assim, é gerado um incremento do software como saída desse processo.
 
-### 2.17. Execução das Tarefas de Integridade
+### 2.18. Execução das Tarefas de Integridade
 
 Etapa subsequente a publicação da release que consiste na execução de tarefas que checam a integridade da aplicação, considerando a tecnologia Django que será utilizada. Assim, serão realizadas traduções, migrações e verificações de serviços como logs e caches.
 
-### 2.18. Disponibilização da Nova Versão Para o Usuário
+### 2.19. Disponibilização da Nova Versão Para o Usuário
 
 A etapa final de todo o processo pressupõe a entrega ou disponibilização de uma nova versão do software para o usuário final. Assim, a atividade seria uma versão oficial para a utilização do software atualizado.
