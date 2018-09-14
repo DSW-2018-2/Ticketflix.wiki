@@ -8,6 +8,7 @@
 |05/09/2018|0.0.1|Criação do documento|Mariana Mendes|
 |07/09/2018|0.0.2|Adição de tópicos iniciais|João Sconetto e Mariana Mendes|
 |13/09/2018|0.0.3|Tópico visão geral: Diagrama de pacotes|João Sconetto e Mariana Mendes|
+|14/09/2018 | 0.0.4 | Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
 
 ## 1: Introdução
 
@@ -93,6 +94,10 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 - **utility** : arquivos para o auxílio na instalação do software.
 
 - **requirements** : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos.
+
+### 5.2	Visão Geral:  Classes 
+
+![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-de-classe.png)
 
 ## 6:	Visão de Implementação
 
