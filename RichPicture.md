@@ -8,7 +8,7 @@
 ## Sumário
 1. [RichPicture Inicial (Cinéfilo)](#1-richpicture-inicial-cinéfilo)
 2. [RichPicture Geral](#2-richpicture-geral)<br/>
-3. [Resultados](#2-resultados)<br/>
+3. [Resultados](#3-resultados)<br/>
 
 ## 1. RichPicture Inicial (Cinéfilo)
 
