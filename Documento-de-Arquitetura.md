@@ -102,7 +102,7 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 
 ### 5.3	Visão Geral:  Requisitos não-funcionais
 
-![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-NFR.png)
+![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
 
 ## 6:	Visão de Implementação
 
