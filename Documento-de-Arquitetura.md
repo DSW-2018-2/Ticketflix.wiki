@@ -9,6 +9,7 @@
 |07/09/2018|0.0.2|Adição de tópicos iniciais|João Sconetto e Mariana Mendes|
 |13/09/2018|0.0.3|Tópico visão geral: Diagrama de pacotes|João Sconetto e Mariana Mendes|
 |14/09/2018 | 0.0.4 | Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
+|15/09/2018 | 0.0.5 | Adição do diagrama NFR | Diego Barbosa e João Pereira |
 
 ## 1: Introdução
 
@@ -98,6 +99,10 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 ### 5.2	Visão Geral:  Classes 
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-de-classe.png)
+
+### 5.3	Visão Geral:  Requisitos não-funcionais
+
+![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-NFR.png)
 
 ## 6:	Visão de Implementação
 
