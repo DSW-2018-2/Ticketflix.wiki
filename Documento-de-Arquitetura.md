@@ -137,20 +137,23 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 - **Relações**
 
-**Establishment promotes Attraction**. Determina que um estabelecimento pode promover várias atrações e cada atração pode ser promovida por mais que um estabelecimento.
+  - **Establishment promotes Attraction**. Determina que um estabelecimento pode promover várias atrações e cada atração pode ser promovida por mais que um estabelecimento.
 
-**Administrator register Attraction**. Determina que um administrador pode registrar várias atrações, mas cada atração só pode ser registrada por um administrador.
+  - **Administrator register Attraction**. Determina que um administrador pode registrar várias atrações, mas cada atração só pode ser registrada por um administrador.
 
-**Customer makes Purchase**: Define que um cliente pode realizar várias compras no site e uma compra só pode pertencer à um cliente.
+  - **Customer makes Purchase**: Define que um cliente pode realizar várias compras no site e uma compra só pode pertencer à um cliente.
 
-**Purchase é composta por Cart**: Relação de dependência entre a compra e o carrinho.
+  - **Purchase é composta por Cart**: Relação de dependência entre a compra e o carrinho.
 
-**BomboniereProduct agrega Cart**: É uma agregação ao carrinho, tal que um carrinho pode ter vários produtos da bomboniere, mas um produto da bomboniere só pode fazer parte de um carrinho.
+  - **BomboniereProduct agrega Cart**: É uma agregação ao carrinho, tal que um carrinho pode ter vários produtos da bomboniere, mas um produto da bomboniere só pode fazer parte de um carrinho.
 
-**Cart é composto por Ticket**: Define que não há um carrinho sem ticket, e ainda que cada carrinho pode ter um ou vários tickets, mas um ticket só pode pertencer a um carrinho.
-** Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
-**Attraction é composta por Session**: Define que não há atração se não houver sessão. Além disso, cada atração pode ter várias sessões, mas uma sessão só pode ser de uma atração.
-**Purchase é composta por Payment**: Para cada compra deve existir um pagamento.
+  - **Cart é composto por Ticket**: Define que não há um carrinho sem ticket, e ainda que cada carrinho pode ter um ou vários tickets, mas um ticket só pode pertencer a um carrinho.
+
+  - ** Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
+
+  - **Attraction é composta por Session**: Define que não há atração se não houver sessão. Além disso, cada atração pode ter várias sessões, mas uma sessão só pode ser de uma atração.
+
+  - **Purchase é composta por Payment**: Para cada compra deve existir um pagamento.
 
 ### 5.3	Visão Geral:  Requisitos não-funcionais
 
