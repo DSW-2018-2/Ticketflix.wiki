@@ -11,6 +11,7 @@
 |14/09/2018 | 0.0.4 | Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
 |15/09/2018 | 0.0.5 | Adição do diagrama NFR | Diego Barbosa e João Pereira |
 |18/09/2018 | 0.0.6 | Adição do tópico 4 | Mariana de Souza Mendes |
+|18/09/2018 | 0.0.7 | Descrição do diagrama de classes | Adrianne Alves |
 
 ## 1: Introdução
 
@@ -104,6 +105,10 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 - **requirements** : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos.
 
 ### 5.2	Visão Geral:  Classes 
+
+O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema.Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language)para documentação das classes codificadas ou que serão codificadas em uma aplicação. 
+
+O diagrama abaixo representa a arquitetura geral do Ticketflix : 
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-de-classe.png)
 
