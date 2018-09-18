@@ -159,6 +159,4 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
 
-## 6:	Visão de Implementação
-
 ## Referências
