@@ -10,6 +10,7 @@
 |13/09/2018|0.0.3|Tópico visão geral: Diagrama de pacotes|João Sconetto e Mariana Mendes|
 |14/09/2018 | 0.0.4 | Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
 |15/09/2018 | 0.0.5 | Adição do diagrama NFR | Diego Barbosa e João Pereira |
+|18/09/2018 | 0.0.6 | Adição do tópico 4 | Mariana de Souza Mendes |
 
 ## 1: Introdução
 
@@ -34,10 +35,16 @@ Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem 
 
 ## 4:  Requisitos e Restrições Arquiteturais
 
-### 4.1 
+### 4.1 Ticketflix
 
 | Requisito | Ferramenta/Solução |
 |---|---|
+|Linguagem| Python 3.6.4 |
+|Framework| Django 2.0.3 |
+|Plataforma| Web - Navegadores Google Chrome, Safari e Firefox |
+|Segurança | O sistema terá informações pessoais dos pacientes que só poderão ser vistas pelo mesmo ou pelo(s) seu(s) respectivo(s) médico(s). Outros dados pessoais só poderão ser vistos pelo próprio usuário.
+|Internacionalização (i18n)|	A aplicação terá suporte aos idiomas: Inglês e Português do Brasil (sendo esta a linguagem padrão).
+
 
 ## 5:	Visão Lógica
 
