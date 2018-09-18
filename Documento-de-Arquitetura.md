@@ -104,13 +104,53 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 
 - **requirements** : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos.
 
-### 5.2	Visão Geral:  Classes 
+### 5.2	Visão Geral:  Classes
 
-O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema.Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language)para documentação das classes codificadas ou que serão codificadas em uma aplicação. 
+O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema.Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language)para documentação das classes codificadas ou que serão codificadas em uma aplicação.
 
-O diagrama abaixo representa a arquitetura geral do Ticketflix : 
+O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-de-classe.png)
+
+** Modelagem do Sistema **
+-**
+
+- **Classes**
+
+  - **Establishment**: Classe destinada aos estabelecimentos. Possui endereço, nome, cep e telefone.
+
+  - **Play**: Classe destinada às peças. É parte de uma especialização total de atração. Contém como atributos a Sinopse, diretor e elenco.
+
+  - **Show**: Especialização de atração, contém atributo específico de show, a banda.
+  - **Administrator**: Classe que define o administrador. É uma especialização de usuário que possui um atributo de permissão booleano que registra a sua permissão para tarefas de administrador.
+  - **Customer**: Classe definida para o cliente, que contém como atributo a lista de compras já feitas no site. É uma especialização de usuário.
+  - **Purchase**: Classe definida para a compra, possui um cliente, o preço total da compra, um carrinho e um status para definir a sua situação.
+  - **Authentication**: Interface que padroniza o processo de autenticação para os cliente e gerente.
+  - **Cart**: Classe destinada ao carrinho mantido por um cliente. Possui os atributos preço parcial, lista de tickets e lista de atributos da bomboniere.
+  - **bomboniereProduct**: Classe para os produtos de bomboniere dos estabelecimentos. Possui o preço do produto, o tipo, descrição e a que estabelecimento pertence.
+  - **Ticket**: Classe definida para o ticket de uma atração. Possui atributos básicos como sessão a que esse ticket pertence, o tipo de ticket, correspondente à inteira ou meia entrada e o preço do mesmo. Essa classe compõe a classe Card.
+  - **Session**: Classe que define as sessões de uma atração. Possui atributos como a que atração pertence, a data , o tempo de execução, a localização e o número de entradas disponíveis. É composta por tickets e compõe uma sessão.
+  - **User**: Classe que determina o usuário do sistema, com atributos como nome, login, senha e email. É especializada em administrador e cliente.
+  - **Payment**: Classe destinada ao pagamento que tem como principal atributo o preço total da compra. É especializada em cartão de crédito e boleto. Compõe uma compra.
+  - **CreditCard**: Classe que define um cartão de crédito. Possui atributos como nome do proprietário, número do cartão, código de segurança. É uma especialização de pagamento.
+  - **PaymentSlip**: Classe definida para boleto, contendo como atributos o nome do proprietário, seu cpf, data de vencimento e cnpj da empresa. É uma das especializações de pagamento.
+
+- **Relações**
+
+**Establishment promotes Attraction**. Determina que um estabelecimento pode promover várias atrações e cada atração pode ser promovida por mais que um estabelecimento.
+
+**Administrator register Attraction**. Determina que um administrador pode registrar várias atrações, mas cada atração só pode ser registrada por um administrador.
+
+**Customer makes Purchase**: Define que um cliente pode realizar várias compras no site e uma compra só pode pertencer à um cliente.
+
+**Purchase é composta por Cart**: Relação de dependência entre a compra e o carrinho.
+
+**BomboniereProduct agrega Cart**: É uma agregação ao carrinho, tal que um carrinho pode ter vários produtos da bomboniere, mas um produto da bomboniere só pode fazer parte de um carrinho.
+
+**Cart é composto por Ticket**: Define que não há um carrinho sem ticket, e ainda que cada carrinho pode ter um ou vários tickets, mas um ticket só pode pertencer a um carrinho.
+** Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
+**Attraction é composta por Session**: Define que não há atração se não houver sessão. Além disso, cada atração pode ter várias sessões, mas uma sessão só pode ser de uma atração.
+**Purchase é composta por Payment**: Para cada compra deve existir um pagamento.
 
 ### 5.3	Visão Geral:  Requisitos não-funcionais
 
@@ -119,4 +159,3 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 ## 6:	Visão de Implementação
 
 ## Referências
-
