@@ -12,6 +12,7 @@
 |15/09/2018 | 0.0.5 | Adição do diagrama NFR | Diego Barbosa e João Pereira |
 |18/09/2018 | 0.0.6 | Adição do tópico 4 | Mariana de Souza Mendes |
 |18/09/2018 | 0.0.7 | Descrição do diagrama de classes | Adrianne Alves |
+|19/09/2018 | 0.0.8 | Descrição do NFR Framework | João Pereira |
 
 ## 1: Introdução
 
@@ -106,7 +107,7 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 
 ### 5.2	Visão Geral:  Classes
 
-O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema.Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language)para documentação das classes codificadas ou que serão codificadas em uma aplicação.
+O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema. Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language) para documentação das classes codificadas ou que serão codificadas em uma aplicação.
 
 O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
@@ -156,6 +157,27 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 ### 5.3	Visão Geral:  Requisitos não-funcionais
 
+<div align="justify">O NFR Framework utiliza requisitos não-funcionais tais como segurança, precisão, performance e custo para guiar o processo geral de desenho. Ele oferece uma estrutura para representar e registrar o desenho e o processo de raciocínio em diagramas, chamados de diagramas de interdependência de softgoal (softgoal interdependency graphs - SIGs) e tem como objetivo colocar os requisitos não-funcionais em primeiro lugar na mente do desenvolvedor. Existem vários passos importantes no processo de desenho:</div>
+
+- acessar e adquirir conhecimento sobre:
+  - o domínio particular e sobre o sistema a ser desenvolvido;
+  - requisitos funcionais sobre o sistema em particular; e
+  - tipos particulares de requisitos não-funcionais e técnicas de desenvolvimento associadas;
+- identificar os requisitos não-funcionais do domínio;
+- decompor os requisitos não-funcionais;
+- identificar as "operacionalizações" (possíveis alternativas de desenho para viabilizar os requisitos não-funcionais no sistema desejado);
+- lidar com:
+  - ambiguidades;
+  - trocas e prioridades; e
+  - interdependências entre requisitos não-funcionais e operacionalizações;
+- selecionar operacionalizações;
+- apoiar as decisões com o Design Rationale; e
+- avaliar os impactos das decisões.
+
+O diagrama de interdependência abaixo representa os requisitos não-funcionais do Ticketflix:
+
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
 
 ## Referências
+
+CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
