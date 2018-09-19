@@ -149,7 +149,7 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
   - **Cart é composto por Ticket**: Define que não há um carrinho sem ticket, e ainda que cada carrinho pode ter um ou vários tickets, mas um ticket só pode pertencer a um carrinho.
 
-  - ** Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
+  - **Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
 
   - **Attraction é composta por Session**: Define que não há atração se não houver sessão. Além disso, cada atração pode ter várias sessões, mas uma sessão só pode ser de uma atração.
 
