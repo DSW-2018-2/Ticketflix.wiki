@@ -54,7 +54,9 @@ Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem 
 
 O framework Django organiza os projetos em apps, que são pastas que contêm uma funcionalidade independente do restante da aplicação. Além disso, existem arquivos de configuração e arquivos estáticos globais. A figura a seguir mostra a organização de pastas de um app.
 
+[Diagrama de Pacotes](https://uploaddeimagens.com.br/images/001/611/802/original/DiagramaPacotes.png?1536883982)
 ![Diagrama de Pacotes](https://uploaddeimagens.com.br/images/001/611/802/original/DiagramaPacotes.png?1536883982)
+
 
 * **apps**: cada app tem uma pasta com as suas models, views, formulários, testes, templates e arquivos estáticos. Além disso, também há um arquivo URLs que será incluso no URLs global.
 
