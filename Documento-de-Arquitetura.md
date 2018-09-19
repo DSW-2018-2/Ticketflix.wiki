@@ -112,7 +112,7 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 [![](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/diagrama-de-classe.png)](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/diagrama-de-classe.png)
 
-* **Modelagem do Sistema**
+#### Modelagem do Sistema
 
 - **Classes**
 
