@@ -7,6 +7,7 @@
 - [Léxico](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/L%C3%A9xico)
 - [Brainstorming](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Brainstorming)
 - [Protótipo](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Protótipo)
+- [Análise de Concorrência](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Análise-de-Concorrência)
 ### Dinâmica II
 - [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
 - [Modelagem de Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Modelagem-de-Processo)
