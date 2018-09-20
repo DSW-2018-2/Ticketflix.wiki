@@ -113,7 +113,7 @@ O diagrama de classes tem como principal propósito relacionar os tipos modelado
 
 O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
-[![](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/diagrama-de-classe.png)](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/diagrama-de-classe.png)
+[![](https://uploaddeimagens.com.br/images/001/625/593/original/Diagrama_de_classe.png?1537477443)](https://uploaddeimagens.com.br/images/001/625/593/original/Diagrama_de_classe.png?1537477443)
 
 #### Modelagem do Sistema
 
