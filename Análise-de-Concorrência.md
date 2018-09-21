@@ -6,7 +6,7 @@
 # Análise de Concorrência
 
 ## Introdução
-Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda online de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando com o levantamento de requisitos para o TicketFlix
+Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda online de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando com o levantamento de requisitos para o TicketFlix.
 
 ## Principais concorrentes:
 
@@ -15,7 +15,7 @@ Este documento possui como objetivo analisar um produto já estabelecido no merc
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/competition-analysis-images/ingresso.com.png)
 
 A plataforma Ingressos.com possui um foco na venda online de ingressos para sessões de diversos cinemas em diversas cidades. 
-Assim a plataforma utiliza elementos específicos para o público de cinema. No catálogo os filmes com ingressos dísponiveis são expostos como os cartazes de cinemas.
+Assim a plataforma utiliza elementos específicos para o público de cinema. No catálogo os filmes com ingressos disponíveis são expostos como os cartazes de cinemas.<br>
 Como a plataforma TicketFlix também visa atender ao público de cinema, existem elementos da plataforma Ingresso.com, os quais podem ser adaptados a plataforma TicketFlix. Como por exemplo o sistema de busca que utiliza além do termo buscado, oferece a opçãod e filtrar os resultados por categria, localização e data; A forma como as principais atrações recebem um destaque maior na página principal, facilitando para o usuário encontrar essa atração. Na compra de ingressos para sessões em alguns cinemas, é possível escolher a poltrona.
 
 ### [Bilheteria Digital](https://www.bilheteriadigital.com/)
@@ -31,7 +31,7 @@ A plataforma Bilheteria Digital, diferente da Ingresso.com, visa a venda online 
 A plataforma Sympla se destaca em relação as outras plataformas apresentadas, pois além de oferecer o que elas oferecem, traz o diferencial de gerenciamento de vendas de ingresso, com geração de relatório em tempo real, com informações sobre o público que comparecerá ao evento. Na plataforma Sympla o produtor/dono do evento pode personalizar o formulário que o comprador preencherá no momento da compra e acessar a estes dados para produzir um evento mais personalizado para o público.
 
 ### Conclusão
-As 3 plataformas analisadas, possuem funcionalidades comuns, como por exemplo em relação a transparência no processo de compra do ingresso, onde são exibidos os passos necessários para finalizar a compra, assim o cliente sabe o que vem a seguir. Outra característica em comum, é o uso de imagens(postêrs e banners) dos eventos/filmes disponíveis
+As 3 plataformas analisadas, possuem funcionalidades comuns, como por exemplo em relação a transparência no processo de compra do ingresso, onde são exibidos os passos necessários para finalizar a compra, assim o cliente sabe o que vem a seguir. Outra característica em comum, é o uso de imagens(postêrs e banners) dos eventos/filmes disponíveis.
 
 ## 7. Resultados
 <p align="justify">Com a realização da análise da concorrência, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
