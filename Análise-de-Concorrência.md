@@ -6,7 +6,7 @@
 # Análise de Concorrência
 
 ## Introdução
-Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda online de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando com o levantamento de requisitos para o TicketFlix.
+<p align="justify">Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda online de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando com o levantamento de requisitos para o TicketFlix.</p>
 
 ## Principais concorrentes:
 
@@ -14,24 +14,24 @@ Este documento possui como objetivo analisar um produto já estabelecido no merc
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/competition-analysis-images/ingresso.com.png)
 
-A plataforma Ingressos.com possui um foco na venda online de ingressos para sessões de diversos cinemas em diversas cidades. 
+<p align="justify">A plataforma Ingressos.com possui um foco na venda online de ingressos para sessões de diversos cinemas em diversas cidades. 
 Assim a plataforma utiliza elementos específicos para o público de cinema. No catálogo os filmes com ingressos disponíveis são expostos como os cartazes de cinemas.<br>
-Como a plataforma TicketFlix também visa atender ao público de cinema, existem elementos da plataforma Ingresso.com, os quais podem ser adaptados a plataforma TicketFlix. Como por exemplo o sistema de busca que utiliza além do termo buscado, oferece a opçãod e filtrar os resultados por categria, localização e data; A forma como as principais atrações recebem um destaque maior na página principal, facilitando para o usuário encontrar essa atração. Na compra de ingressos para sessões em alguns cinemas, é possível escolher a poltrona.
+Como a plataforma TicketFlix também visa atender ao público de cinema, existem elementos da plataforma Ingresso.com, os quais podem ser adaptados a plataforma TicketFlix. Como por exemplo o sistema de busca que utiliza além do termo buscado, oferece a opçãod e filtrar os resultados por categria, localização e data; A forma como as principais atrações recebem um destaque maior na página principal, facilitando para o usuário encontrar essa atração. Na compra de ingressos para sessões em alguns cinemas, é possível escolher a poltrona.</p>
 
 ### [Bilheteria Digital](https://www.bilheteriadigital.com/)
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/competition-analysis-images/bilheteriadigital.png)
 
-A plataforma Bilheteria Digital, diferente da Ingresso.com, visa a venda online de ingressos para eventos/shows. Dessa forma a plataforma usa um léxico diferente da Ingresso.com. O catálogo de atrações é exposto utilizando um formato de agenda, exibindo a data e os banners dos eventos ocorrerão naquela data. Um diferencial dessa plataforma, é que ela pode ser visualizada em Português, Inglês e Espanhol. E de forma semelhante a Ingresso.com, a Bilheteria Digital destaca as atrações que estão próximas de acontecer. A Bilheteria digital também permite ao cliente, selecionar o local que deseja sentar, ou o setor em que deseja assistir o evento, essa funcionalidade depende do local em que o evento ocorrerá.
+<p align="justify">A plataforma Bilheteria Digital, diferente da Ingresso.com, visa a venda online de ingressos para eventos/shows. Dessa forma a plataforma usa um léxico diferente da Ingresso.com. O catálogo de atrações é exposto utilizando um formato de agenda, exibindo a data e os banners dos eventos ocorrerão naquela data. Um diferencial dessa plataforma, é que ela pode ser visualizada em Português, Inglês e Espanhol. E de forma semelhante a Ingresso.com, a Bilheteria Digital destaca as atrações que estão próximas de acontecer. A Bilheteria digital também permite ao cliente, selecionar o local que deseja sentar, ou o setor em que deseja assistir o evento, essa funcionalidade depende do local em que o evento ocorrerá.</p>
 
 ### [Sympla](https://www.sympla.com.br/)
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/competition-analysis-images/sympla.png)
 
-A plataforma Sympla se destaca em relação as outras plataformas apresentadas, pois além de oferecer o que elas oferecem, traz o diferencial de gerenciamento de vendas de ingresso, com geração de relatório em tempo real, com informações sobre o público que comparecerá ao evento. Na plataforma Sympla o produtor/dono do evento pode personalizar o formulário que o comprador preencherá no momento da compra e acessar a estes dados para produzir um evento mais personalizado para o público.
+<p align="justify">A plataforma Sympla se destaca em relação as outras plataformas apresentadas, pois além de oferecer o que elas oferecem, traz o diferencial de gerenciamento de vendas de ingresso, com geração de relatório em tempo real, com informações sobre o público que comparecerá ao evento. Na plataforma Sympla o produtor/dono do evento pode personalizar o formulário que o comprador preencherá no momento da compra e acessar a estes dados para produzir um evento mais personalizado para o público.</p>
 
 ### Conclusão
-As 3 plataformas analisadas, possuem funcionalidades comuns, como por exemplo em relação a transparência no processo de compra do ingresso, onde são exibidos os passos necessários para finalizar a compra, assim o cliente sabe o que vem a seguir. Outra característica em comum, é o uso de imagens(postêrs e banners) dos eventos/filmes disponíveis.
+<p align="justify">As 3 plataformas analisadas, possuem funcionalidades comuns, como por exemplo em relação a transparência no processo de compra do ingresso, onde são exibidos os passos necessários para finalizar a compra, assim o cliente sabe o que vem a seguir. Outra característica em comum, é o uso de imagens(postêrs e banners) dos eventos/filmes disponíveis.</p>
 
 ## 7. Resultados
 <p align="justify">Com a realização da análise da concorrência, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
