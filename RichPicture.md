@@ -3,7 +3,8 @@
 |---|---|---|---|
 |Adrianne Alves e Natália Rodrigues |19/08/2018| Criação RichPicture Inicial (Cinéfilo) |0.0.1|
 |Adrianne Alves |30/08/2018| Criação RichPicture Geral |0.0.2|
-|Maria Luiza |13/09/2018| Adição dos resultos |0.0.3|
+|Maria Luiza |13/09/2018| Adição dos requisitos |0.0.3|
+|Andrew Lucas|21/09/2018| Atualização dos requisitos |0.0.4|
 
 ## Sumário
 1. [RichPicture Inicial (Cinéfilo)](#1-richpicture-inicial-cinéfilo)
