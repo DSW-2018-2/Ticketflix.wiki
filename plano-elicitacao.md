@@ -19,24 +19,13 @@ O segundo passo utilizará a observação participativa com o objetivo de obter 
 
 Tendo em vista a técnica anterior, a utilização do storytelling potencializa o resultado obtido, trazendo  uma possibilidade mais interativa de elicitação e surgindo, por meio da contagem de "histórias" a possibilidade de surgimento de novos requisitos.
 
-A quarto etapa ocorre com o uso de questionários por meio dos quais os requisitos são elicitados de maneira mais acentuada. O quinto passo a ser tomado diz respeito à [priorização](Priorização) dos requisitos obtidos anteriormente, com a aplicação da técnica [MoSCoW](MoSCoW).
+A quarto etapa ocorre com o uso de questionários por meio dos quais os requisitos são elicitados de maneira mais acentuada e ocorre a simultanea validação da ideia. O quinto passo acontece com a priorização dos requisitos obtidos anteriormente, com a aplicação da técnica MoSCoW.
 
-As categorias a serem utilizadas englobam 4 níveis de [priorização](Priorização), sendo eles: "*Must have*", "*Should have*", "*Could have*" e "*Would Have*"/"*Won’t Have for Now*". Essa etapa é essencial para fundamentar o processo de desenvolvimento do sistema, pois indica de forma direta quais requisitos devem ser desenvolvidos primeiro. De certa forma, nesse processo é que há uma maior definição do escopo do projeto.
-
-Por fim, com os requisitos em mãos o sexto e último passo engloba a [verificação](Verificação) dos artefatos produzidos e [validação](Validação) destes e dos requisitos obtidos, que no escopo da disciplina será parcial. Espera-se nessa etapa saber se os requisitos finais são consistentes e concordantes com as necessidades dos [stakeholders](https://www.significados.com.br/stakeholder/). É preciso salientar que dado a natureza cíclica desse processo, o mesmo é realizado ocultamente entre os demais e uma vez ao final.
+As categorias a serem utilizadas englobam 3 níveis de priorização sendo eles: "*Must have*","*Could have*" e "*Would Have*". Nessa etapa é que se estabelecem os requisitos a serem medidos primeiro, ou seja, o escopo do projeto se torna mais concreto e definido. Espera-se, nesse ponto, que os requisitos estejam consistentes.
 
 ### 1.1 Técnicas Utilizadas <a name="tecnicasUtilizadas"></a>
 
 * [Rich Picture](Rich-Picture)
-* [Argumentação](Argumentação)
-* [Análise de Protocolo](Análise-de-Protocolo)
 * [Storytelling](Storytelling)
-* [Entrevistas](Entrevista)
 * [Questionários](Questionário)
 * [MoSCoW](MoSCoW)
-* [Validação](Validação)
-* [Verificação](Verificação)
-
-### 1.2 Representação Esquemática <a name="esquema"></a>
-
-![](https://github.com/Requisitos-Grupo1/MatriculaWeb/blob/master/Planejamento/esquemaPlanejamento.png)
