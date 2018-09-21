@@ -3,6 +3,7 @@
 |---|---|---|---|
 |Maria Luiza|21/08/2018|Tela de cadastrar usuário, home e login|0.0.1|
 |Natália|23/08/2018|Tela de cadastrar filme, programação e compra|0.0.2|
+|Andrew Lucas|21/09/2018|Atualização dos requisitos levantados|0.0.3|
 
 ## Sumário
 1. [Home](#1-home)
@@ -37,6 +38,9 @@
 
 Requisito|Tipo
 -|-
-Cadastrar um filme|Funcional
-Adicionar imagem de um filme|Funcional
+Cadastrar uma atração|Funcional
+Cadastrar imagem da atração|Funcional
+Cadastrar informações da atração|Funcional
 Fazer login com CPF ou E-mail|Funcional
+Organizar exibição atrações em categorias/data | Não funcional
+
