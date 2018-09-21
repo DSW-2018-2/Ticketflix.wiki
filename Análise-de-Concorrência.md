@@ -47,5 +47,8 @@ Transparência do processo de venda/compra de ingresso| Não funcional
 Oferecer versão em Inglês| Não funcional
 Gerar relatório de vendas para o produtor/dono do evento | Funcional
 Permitir seleção de lugar/setor na compra do ingresso | Funcional
+Autenticar usuário para finalizar a compra | Funcional
+Adicionar ingresso ao carrinho de compra | Funcional
+
 
 
