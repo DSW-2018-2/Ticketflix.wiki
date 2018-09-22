@@ -4,7 +4,7 @@
 |Adrianne Alves |21/09/2018| Iniciação do documento |0.0.1|
 |Adrianne Alves |21/09/2018| Descrição do plano de elicitação |0.0.2|
 
-## Índice Analítico <a name = "indiceInspecao"></a>
+## Índice Analítico 
 
   * 1 [Plano de Elicitação de Requisitos](#planoElicitacaoRequisitos)
     * 1.1 [Técnicas Utilizadas](#tecnicasUtilizadas)
@@ -25,7 +25,7 @@ As categorias a serem utilizadas englobam 3 níveis de priorização sendo eles:
 
 ### 1.1 Técnicas Utilizadas <a name="tecnicasUtilizadas"></a>
 
-* [Rich Picture](Rich-Picture)
-* [Storytelling](Storytelling)
-* [Questionários](Questionário)
-* [MoSCoW](MoSCoW)
+* [Rich Picture](https://github.com/DSW-2018-2/Ticketflix/wiki/RichPicture)
+* [Storytelling](https://github.com/DSW-2018-2/Ticketflix/wiki/Storytelling)
+* [Questionários](https://github.com/DSW-2018-2/Ticketflix/wiki/Question%C3%A1rios)
+* [MoSCoW](https://github.com/DSW-2018-2/Ticketflix/wiki/Moscow)
