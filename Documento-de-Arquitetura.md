@@ -13,6 +13,7 @@
 |18/09/2018 | 0.0.6 | Adição do tópico 4 | Mariana de Souza Mendes |
 |18/09/2018 | 0.0.7 | Descrição do diagrama de classes | Adrianne Alves |
 |19/09/2018 | 0.0.8 | Descrição do NFR Framework | João Pereira |
+|25/09/2018 | 0.0.9 | Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
 
 ## 1: Introdução
 
@@ -32,6 +33,28 @@ Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem 
 |DSW|Desenho de Software|
 
 ## 2: Representação Arquitetural
+
+A arquitetura utilizada no projeto será, essencialmente, a arquitetura providenciada pelo _framework_ de desenvolvimento _web_ **Django**, construído em torno do conceito de **_MVC_** (Model View Controller).<br> 
+Com o advento da Internet, o conceito citado vem crescendo exponencialmente, isso porque tem sido visto como a melhor maneira de desenhar aplicações do tipo cliente-servidor. A grande maioria dos _frameworks_ de desenvolvimento _web_ da atualidade é baseada nele.<br>
+O Django utiliza o conceito de _MVC_ fazendo uma adaptação do mesmo e criando o que é chamado de _MTV_ (Model Template View). Tais conceitos serão apresentados nas seguintes seções.
+
+### 2.1 _MVC_
+
+O funcionamento do _MVC_ está representado na figura a seguir:
+
+[![MVC](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/mvc_representation.png)](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/mvc_representation.png)
+
+* **Model (M):** É o modelo de representação dos dados. Em outras palavras, é a maneira como os dados serão armazenados no banco. A _Model_ é a camada reponsável pela presistência de dados, na qual todas as entidades (classes) participantes do domínio da aplicação serão especificadas.
+
+* **View (V):** É a camada de apresentação, onde os dados são exibidos aos usuários finais. Nela, uma interface de interação é providenciada ao usuário, para que ele possa interagir e fazer requisições à aplicação.
+
+* **Controller (C\):** É a camada intermediária, que controla o fluxo de informações entre a View e a Model. É nela que as requisições de usuários são recebidas e tratadas para que a comunicação entre as duas camadas presentes na extremidades da aplicação seja feita de maneira correta.
+
+### 2.2 _MTV_
+
+* **Model (M):**
+* **Template (T):**
+* **View (V):**
 
 ## 3: Padrões de Desenho
 
