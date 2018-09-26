@@ -44,17 +44,20 @@ O funcionamento do _MVC_ está representado na figura a seguir:
 
 [![MVC](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/mvc_representation.png)](https://raw.githubusercontent.com/DSW-2018-2/Ticketflix/develop/docs/mvc_representation.png)
 
-* **Model (M):** É o modelo de representação dos dados. Em outras palavras, é a maneira como os dados serão armazenados no banco. A _Model_ é a camada reponsável pela presistência de dados, na qual todas as entidades (classes) participantes do domínio da aplicação serão especificadas.
+* **Model (M):** É o modelo de representação dos dados. Em outras palavras, é a maneira como os dados serão armazenados no banco. A _Model_ é a camada responsável pela persistência de dados, na qual todas as entidades (classes) participantes do domínio da aplicação serão especificadas.
 
 * **View (V):** É a camada de apresentação, onde os dados são exibidos aos usuários finais. Nela, uma interface de interação é providenciada ao usuário, para que ele possa interagir e fazer requisições à aplicação.
 
 * **Controller (C\):** É a camada intermediária, que controla o fluxo de informações entre a View e a Model. É nela que as requisições de usuários são recebidas e tratadas para que a comunicação entre as duas camadas presentes na extremidades da aplicação seja feita de maneira correta.
 
 ### 2.2 _MTV_
+O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de implementação denominada o padrão MTV (Model - Template -View), que é descrito a seguir:
 
-* **Model (M):**
-* **Template (T):**
-* **View (V):**
+[![MVC](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)
+
+* **Model (M):**  Assim como no MVC, a _Model_ é a camada de acesso a dados. Essa camada contém tudo e qualquer coisa sobre os dados: como acessá-lo, como validá-lo, quais comportamentos ele possui e as relações entre os dados.
+* **Template (T):** No MVC, a camada _Template_ é representada como a View, que é a camada de apresentação. Essa camada contém questões relacionadas à apresentação: como algo deve ser exibido em uma página da Web ou outro tipo de documento.
+* **View (V):** No MVC, a camada _View_ é a Controller, que controla o fluxo das informações. Essa camada contém a lógica que representa o intermédio entre a Model e a camada Template.
 
 ## 3: Padrões de Desenho
 
