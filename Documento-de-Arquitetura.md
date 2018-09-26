@@ -14,6 +14,7 @@
 |18/09/2018 | 0.0.7 | Descrição do diagrama de classes | Adrianne Alves |
 |19/09/2018 | 0.0.8 | Descrição do NFR Framework | João Pereira |
 |25/09/2018 | 0.0.9 | Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
+|25/09/2018 | 0.1.0 | Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
 
 ## 1: Introdução
 
