@@ -76,7 +76,7 @@ Aparece uma página para escolha de pagamento e Jorge percebe que há duas opç�
 
 A partir de então, ele insere o código de segurança de acordo ao número já recuperado. Ele visualiza o preço e por fim, confirma o pagamento, assim, seus ingressos podem ser impressos ou retirados no cinema no momento que for assistir. 
 
-#### 1.3.1 Resultado Obtido <a name="resultado1story"></a>
+#### 1.3.1 Resultado Obtido <a name="resultado2story"></a>
 
 Número | Requisito
 -- | --
@@ -86,4 +86,23 @@ Número | Requisito
 4 | O usuário deve ser capaz de comprar um ingresso
 5 | O usuário deve ser capaz de escolher sua forma de pagamento
 
+### 1.4 [Adicionar um combo](#table) <a name="storytelling03"></a>
 
+Carlos precisa comprar um ingresso para levar uma crush ao cinema, ele pretende levá-la para assistir um filme de terror, ele pensa que dessa maneira ela irá se aproximar ainda mais dele durante a sessão. Entretanto, ele está com muita preguiça de ir até o cinema próximo à casa dela para comprar. Assim, seu irmão lhe dá uma dica sobre sites para compras de ingressos e ele encontra o TicketFlix. 
+
+Entrando no site ele percebe primeiro que, ao clicar em comprar um ingresso, é preciso ter uma conta, pois é aberta uma aba para cadastro. Então ele digita as informações solicitadas e clica em "Cadastrar-se". 
+
+Na página de usuário aberta com a confirmação do cadastro, ele utiliza a lupa de pesquisa e digita "A freira" e, quando aparece o cartão clica em "Comprar ingresso", seleciona o estabelecimento próximo à casa da crush e aparece uma aba a respeito da adição de combos.
+
+Aparece pra ele o novo combo da bomboniere, que vem com um balde temático de pipoca e fini, ele decide que é uma boa ideia e clica em adicionar. Confere o preço e prossegue para o pagamento, decidindo pagar por boleto, visto que não tem cartão de crédito. 
+
+Carlos insere as informações pedidas e clica em "Gerar boleto" por meio do qual é gerado um pdf para pagamento. 
+
+#### 1.4.1 Resultado Obtido <a name="resultado3story"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de criar uma conta 
+2 | O usuário deve ser capaz de adicionar um combo ao carrinho de compras
+3 | O usuário deve ser capaz de visualizar o valor total da compra
+4 | O usuário deve ser capaz de gerar um boleto com o valor total 
