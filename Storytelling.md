@@ -142,3 +142,25 @@ Número | Requisito
 -- | --
 1 | O usuário deve ser capaz de visualizar as atrações com status de estreia
 2 | O usuário deve ser capaz de filtrar as atrações pelo tipo
+
+## 2 Resultado <a name = "resultadoStory"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar uma atração 
+2 | O usuário deve ser capaz de visualizar uma lista de atrações
+3 | O usuário deve ser capaz de visualizar informações de uma atração específica
+4 | O usuário deve ser capaz de realizar login
+5 | O usuário deve ser capaz de filtrar atração pelo tipo
+6 | O usuário deve ser capaz de visualizar atrações de um determinado estabelecimento
+7 | O usuário deve ser capaz de comprar um ingresso
+8 | O usuário deve ser capaz de escolher sua forma de pagamento
+9 | O usuário deve ser capaz de criar uma conta 
+10 | O usuário deve ser capaz de adicionar um combo ao carrinho de compras
+11 | O usuário deve ser capaz de visualizar o valor total da compra
+12 | O usuário deve ser capaz de gerar um boleto
+13 | O usuário deve ser capaz de visualizar os estabelecimentos cadastrados
+14 | O usuário deve ser capaz de filtrar os estabelecimentos pelo tipo
+15 | O usuário deve ser capaz de visualizar informações de um estabelecimento
+16 | O usuário deve ser capaz de visualizar as atrações de um estabelecimento
+17 | O usuário deve ser capaz de visualizar as atrações com status de estreia
