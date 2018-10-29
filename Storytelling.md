@@ -106,3 +106,4 @@ Número | Requisito
 2 | O usuário deve ser capaz de adicionar um combo ao carrinho de compras
 3 | O usuário deve ser capaz de visualizar o valor total da compra
 4 | O usuário deve ser capaz de gerar um boleto com o valor total 
+
