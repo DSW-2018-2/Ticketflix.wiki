@@ -20,3 +20,9 @@ Ao elaborar um questionário é necessário considerar o perfil das pessoas que 
 É possível ainda utilizar perguntas discursivas quando houver a necessidade de análise de aspectos subjetivos, entretanto, essa tarefa pode gerar um grande número de dados em texto a serem analisados. Isso por que a análise não será automatizada exigindo técnicas de análise de linguagens naturais que são complexas em sua essência.
 
 [<--](#indicequestionario)
+
+### 1.1 Metodologia <a name="metodologiaquestionario"></a>
+
+Dois dos membros da equipe ficaram responsáveis por produzir o questionário, voltado para validação da ideia a ser implementada, entretanto, os demais componentes da equipe validaram as perguntas propostas. Após esse processo, o questionário é passado para o google forms e o link é distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede do Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e Novos requisitos a serem incorporados. 
+
+[<--](#indicequestionario)
