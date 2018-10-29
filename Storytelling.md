@@ -19,3 +19,12 @@
     - 1.7 [](#storytelling06)
       - 1.7.1 [Resultado Obtido](#resultado6Story)
   - 2 [Resultado](#resultadoStory)
+
+
+## 1 Storytelling <a name = "storyTelling"></a>
+
+A técnica Storytelling se baseia no uso de histórias em grupos de pessoas, de modo que seja possível coletar informações importantes e compartilhar conhecimento entre os envolvidos. É importante que o método de contar a história inspire e motive os participantes, por meio do uso de linguagens cotidianas, criando, de certa forma, entretenimento durante o processo. Dessa maneira, os participantes são encorajados a narrar histórias relacionadas ao que se deseja elicitar. 
+
+As histórias resultantes são compartilhadas entre os envolvidos, agregando conhecimentos e fomentando o aprendizado. É importante salientar que essa técnica pode ser aplicada utilizando-se ferramentas computacionais, de maneira que não seja necessário que os participantes estejam no mesmo local ao mesmo tempo. 
+
+[<--](#indiceStorytelling)
