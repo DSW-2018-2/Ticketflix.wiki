@@ -107,3 +107,19 @@ Número | Requisito
 3 | O usuário deve ser capaz de visualizar o valor total da compra
 4 | O usuário deve ser capaz de gerar um boleto com o valor total 
 
+### 1.5 [Ver estabelecimentos cadastrados](#table) <a name="storytelling04"></a>
+
+Maria está sem ideia do que fazer no seu aniversário, mas teve a ideia de procurar alguma atração em um local bacana para curtir o seu dia. Assim, ela entra no TicketFlix, muito conhecido por reunir diversas atrações na sua cidade.
+
+Ela percebe na página principal que existe uma área escrito "Estabelecimentos cadastrados". Ao clicar abrem-se uma lista de estabelecimentos cadastrados, mas Maria percebe que quer excluir os cinemas, pois cinemas não parecem ser uma boa ideia de comemoração.
+
+Ela visualiza uma área para filtrar os estabelecimentos sobre o tipo, assim, seleciona teatros, casas de show e deixa cinemas sem seleção. Assim, ela consegue perceber visualizar a foto do local pelo card e ao clicar no card consegue ver dados dos estabelecimentos, como por exemplo, capacidade de lotação.
+
+Maria percebe clicando na casa de show e vendo os próximos eventos que existe um show no dia do seu aniversário, e a capacidade de lotação do local parece ser satisfatória (mais de 150 pessoas). Maria já pode convidar os seus amigos e pedir que reservem a data, pois conseguiu definir em que evento gostaria de comemorar o seu aniversário.
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de visualizar os estabelecimentos cadastrados
+2 | O usuário deve ser capaz de filtrar os estabelecimentos pelo tipo
+3 | O usuário deve ser capaz de visualizar informações de um estabelecimento
+4 | O usuário deve ser capaz de visualizar as atrações de um estabelecimento
