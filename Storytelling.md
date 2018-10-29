@@ -16,8 +16,6 @@
       - 1.5.1 [Resultado Obtido](#resultado4story)
     - 1.6 [Ver grandes estreias](#storytelling05)
       - 1.6.1 [Resultado Obtido](#resultado5story)
-    - 1.7 [](#storytelling06)
-      - 1.7.1 [Resultado Obtido](#resultado6Story)
   - 2 [Resultado](#resultadoStory)
 
 
@@ -28,3 +26,17 @@ A técnica Storytelling se baseia no uso de histórias em grupos de pessoas, de 
 As histórias resultantes são compartilhadas entre os envolvidos, agregando conhecimentos e fomentando o aprendizado. É importante salientar que essa técnica pode ser aplicada utilizando-se ferramentas computacionais, de maneira que não seja necessário que os participantes estejam no mesmo local ao mesmo tempo. 
 
 [<--](#indiceStorytelling)
+
+### 1.1 Metodologia <a name="metodologiaStory"></a>
+
+A metodologia adotada para aplicação dessa técnica consiste na produção individual pela aluna *Adrianne*, por meio da qual será criada uma persona característica com relação ao domínio da aplicação Ticketflix. Essa persona simulará na história situações de uso, com o objetivo de levantar requisitos que não foram acordados até o momento. Abaixo seguem os cenários escolhidos para desenvolvimento das histórias.
+
+ID | Título
+-- | --
+[ST1](#storytelling01) | Pesquisar uma atração 
+[ST2](#storytelling02) | Ver atrações de um estabelecimento 
+[ST3](#storytelling03) | Comprar um ingresso para uma atração 
+[ST4](#storytelling04) | Ver programação de um estabelecimento
+[ST5](#storytelling05) | Ver estabelecimentos cadastrados
+
+[Retornar ao Índice](#indiceStorytelling)
