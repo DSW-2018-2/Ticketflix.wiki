@@ -33,10 +33,10 @@ A metodologia adotada para aplicação dessa técnica consiste na produção ind
 
 ID | Título
 -- | --
-[ST1](#storytelling01) | Pesquisar uma atração 
-[ST2](#storytelling02) | Ver atrações de um estabelecimento 
-[ST3](#storytelling03) | Comprar um ingresso para uma atração 
-[ST4](#storytelling04) | Ver programação de um estabelecimento
-[ST5](#storytelling05) | Ver estabelecimentos cadastrados
+[ST1](#storytelling01) | Pesquisar uma atração
+[ST2](#storytelling02) | Comprar um ingresso 
+[ST3](#storytelling03) | Adicionar um combo
+[ST4](#storytelling04) | Ver estabelecimentos cadastrados
+[ST5](#storytelling05) | Ver grandes estreias
 
 [Retornar ao Índice](#indiceStorytelling)
