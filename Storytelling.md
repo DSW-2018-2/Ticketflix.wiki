@@ -40,3 +40,27 @@ ID | Título
 [ST5](#storytelling05) | Ver grandes estreias
 
 [Retornar ao Índice](#indiceStorytelling)
+
+### 1.2 [Pesquisar uma atração](#table) <a name="storytelling01"></a>
+
+Abaixo encontra-se o resultado do exercício da técnica considerando a pesquisa por uma atração.
+
+Carol é uma moça que gosta muito de sair com os amigos para qualquer tipo de programa, mas sua vida é corrida e ela não acompanha os noticiários de eventos pela tv ou filmes em cartaz nos cinemas .
+
+Carol teve a ideia de ir a algum lugar com a sua turma no final de semana, mas não se lembra muito bem de uma atração que um primo dela comentou a respeito, mas ela conhece um site, o TicketFlix, que reúne as atrações disponíveis na sua cidade. 
+
+Carol acessou a plataforma e descobriu, logo na página principal uma lupa escrito "Buscar". Ao clicar nessa opção apareceu um campo para que ela digitasse o nome da atração que estava procurando. Como ela não lembrava o nome de maneira completa, ela digitou o início do nome e deu "Enter". 
+
+Rapidamente apareceu uma página com uma lista de cards com atrações que possuíam a string digitada no meio do nome. Com a foto da atração, Carol conseguiu encontrar o show que o seu primo havia referenciado e ao clicar no card, pode ver informações como o local em que aconteceria, o tipo de atração, local, e horário. 
+
+#### 1.2.1 Resultado Obtido <a name="resultado1story"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de pesquisar uma atração 
+2 | O usuário deve ser capaz de visualizar uma lista de atrações
+3 | O usuário deve ser capaz de visualizar informações de uma atração específica
+
+
+
+
