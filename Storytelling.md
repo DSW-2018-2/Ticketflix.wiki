@@ -62,5 +62,28 @@ Número | Requisito
 3 | O usuário deve ser capaz de visualizar informações de uma atração específica
 
 
+### 1.3 [Comprar um ingresso](#table) <a name="storytelling02"></a>
+
+Carol, em um fim de semana apaixonado, decide ir ao cinema com o namorado, mas devido à correria do seu dia, não pode ir até o cinema para comprar sua entrada. O Jorge, seu namorado, trabalha até as 17:00 do sábado, mas gostaria de assistir algum filme com ela após esse horário. 
+
+Então, ele entra na TicketFlix e se recorda que já possui cadastro para comprar o ingresso na plataforma. Então, ele clica no botão "Entrar", digita seu email e senha e então é aberta uma página com todas as atrações. Ele observa que é possível filtrar as atrações de acordo com o tipo, então ela seleciona o checkbox correspondente a "Filme". 
+
+Com o checkbox "Filme" selecionado, aparecem todos os filmes em cartaz da sua cidade, independente do cinema relacionado. Sabendo do estabelecimento mais próximo da casa da Carol, Jorge seleciona o cinema e apenas atrações desse cinema são listados. 
+
+Com as imagens das atrações, Jorge seleciona um filme que parece ser bom, olha suas informações e ao fim da página, clica em "Comprar ingresso". A partir daí, abre-se uma página em que ele seleciona dois ingressos de meia entrada e as poltronas para cada.  
+
+Aparece uma página para escolha de pagamento e Jorge percebe que há duas opções : Pagamento por boleto ou cartão. Jorge se recorda que o seu cartão de crédito já está cadastrado na plataforma e seleciona o checkbox de cartão. 
+
+A partir de então, ele insere o código de segurança de acordo ao número já recuperado. Ele visualiza o preço e por fim, confirma o pagamento, assim, seus ingressos podem ser impressos ou retirados no cinema no momento que for assistir. 
+
+#### 1.3.1 Resultado Obtido <a name="resultado1story"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de realizar login
+2 | O usuário deve ser capaz de filtrar atração pelo tipo
+3 | O usuário deve ser capaz de visualizar atrações de um determinado estabelecimento
+4 | O usuário deve ser capaz de comprar um ingresso
+5 | O usuário deve ser capaz de escolher sua forma de pagamento
 
 
