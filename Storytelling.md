@@ -117,9 +117,26 @@ Ela visualiza uma área para filtrar os estabelecimentos sobre o tipo, assim, se
 
 Maria percebe clicando na casa de show e vendo os próximos eventos que existe um show no dia do seu aniversário, e a capacidade de lotação do local parece ser satisfatória (mais de 150 pessoas). Maria já pode convidar os seus amigos e pedir que reservem a data, pois conseguiu definir em que evento gostaria de comemorar o seu aniversário.
 
+#### 1.5.1 Resultado Obtido <a name="resultado4story"></a>
+
 Número | Requisito
 -- | --
 1 | O usuário deve ser capaz de visualizar os estabelecimentos cadastrados
 2 | O usuário deve ser capaz de filtrar os estabelecimentos pelo tipo
 3 | O usuário deve ser capaz de visualizar informações de um estabelecimento
 4 | O usuário deve ser capaz de visualizar as atrações de um estabelecimento
+
+### 1.6 [Ver grandes estreias](#table) <a name="storytelling05"></a>
+
+Lucas é um grande viciado no mundo cinematográfico, mas devido à universidade não tem conseguido acompanhar as grandes estreias ofertadas pelos estabelecimentos próximos. Seu amigo é fixado em procurar eventos na sua cidade e utiliza com frequência um site que concentra essas informações, pensando nisso ele recomendou o TicketFlix. 
+
+Ao entrar e navegar no TicketFlix, Lucas encontra um botão de "Estreias" que são grandes lançamentos de peças de teatro e filmes. Tendo como foco os filmes ele filtra selecionando o checkbox de "filme". 
+
+A lista de filmes estreados nos estabelecimentos cadastrados é apresentada e ele pode verificar assim, qual deles ver neste final de semana, visto que no card há informações sobre os locais em que está sendo apresentado. 
+
+#### 1.6.1 Resultado Obtido <a name="resultado5story"></a>
+
+Número | Requisito
+-- | --
+1 | O usuário deve ser capaz de visualizar as atrações com status de estreia
+2 | O usuário deve ser capaz de filtrar as atrações pelo tipo
