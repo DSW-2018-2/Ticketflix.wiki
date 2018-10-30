@@ -2,7 +2,7 @@
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Adrianne Alves | 21/09/2018 | Criação do Documento
-| Adrianne Alves | 29/10/2018 | Adição da estrutura básica
+| Adrianne Alves | 29/10/2018 | Adição da estrutura básica e priorização inicial
 
 ## Índice Analítico <a name = "indicemoscow"></a>
   - 1 [Moscow](#moscow)
@@ -30,7 +30,7 @@ A metodologia consistiu no uso de um backlog com os requisitos levantado até en
 ### 1.2 Aplicação da técnica <a name="moscow01"></a>
 
 ID | Requisito | Must Have | Should Have | Could Have | Would Have |
--- | -- | -- | -- | --
+-- | -- | -- | -- | -- | --
 1 | Oferecer suporte à acessibilidade | | X | | |
 2 | Oferecer boa navegabilidade | | X | | | 
 3 | Possuir design intuitivo | | | X | |
