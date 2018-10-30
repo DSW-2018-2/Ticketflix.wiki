@@ -29,50 +29,50 @@ A metodologia consistiu no uso de um backlog com os requisitos levantado até en
 
 ### 1.2 Aplicação da técnica <a name="moscow01"></a>
 
-Requisito | Must Have | Should Have | Could Have | Would Have |
+ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 -- | -- | -- | -- | --
-Oferecer suporte à acessibilidade | | | | |
-Oferecer boa navegabilidade | | | | | 
-Possuir design intuitivo | | | | |
-Possuir cores agradáveis | | | | |
-Fornecer variedade de estabelecimentos | | | | | 
-Fornecer variedade de atrações | | | | | 
-Ressaltar grandes estreias | | | | |
-Comprar ingresso | | | | |
-Gerenciar Ingressos (Adicionar, remover) | | | | |
-Possuir dois tipos de pagamento (cartão e dinheiro) | | | | |
-Visualizar programação | | | | |
-Exibir atrações próximas | | | | |
-Comprar combos da Bomboniere (Cinema) | | | | |
-Escolher tipo de entrada | | | | |
-Escolher assento (Cinema ou Teatro) | | | | |
-Escolher localização (Festas) | | | | |
-O usuário deve ser capaz de pesquisar uma atração | | | | | 
-O usuário deve ser capaz de visualizar uma lista de atrações | | | | |
-O usuário deve ser capaz de visualizar informações de uma atração específica | | | | |
-O usuário deve ser capaz de realizar login | | | | |
-O usuário deve ser capaz de filtrar atração pelo tipo | | | | |
-O usuário deve ser capaz de visualizar atrações de um determinado estabelecimento | | | | |
-O usuário deve ser capaz de adicionar um combo ao carrinho de compras | | | | |
-O usuário deve ser capaz de visualizar o valor total da compra | | | | |
-O usuário deve ser capaz de gerar um boleto | | | | |
-O usuário deve ser capaz de visualizar os estabelecimentos cadastrados | | | | |
-O usuário deve ser capaz de filtrar os estabelecimentos pelo tipo | | | | |
-O usuário deve ser capaz de visualizar informações de um estabelecimento | | | | |
-Gerenciar Atrações (Adicionar, remover, alterar) | | | | | 
-Gerenciar Usuários (Adicionar, remover, alterar) | | | | |
-Gerenciar *Filiais* (Adicionar, remover, alterar) | | | | | 
-Gerenciar Informações de Atração (alterar) | | | | | 
-Gerenciar Bomboniere (Adicionar, remover, alterar) | | | | |
-Gerenciar Sala de Atração  (Adicionar, remover, alterar) | | | | |
-Gerenciar Venda (Adicionar, remover, alterar) | | | | |
-Gerenciar Empresa (Adicionar, remover, alterar) | | | | | 
-Programa de Fidelidade | | | | |
-FAQ/Auxílio ao usuário | | | | |
-Destacar as atrações mais buscadas | | | | |
-Transparência do processo de venda/compra de ingresso | | | | |
-Oferecer versão em Inglês | | | | |
-Gerar relatório de vendas para o produtor/dono do evento | | | | |
-Permitir seleção de lugar/setor na compra do ingresso | | | | |
-Autenticar usuário para finalizar a compra | | | | |
-Adicionar ingresso ao carrinho de compra | | | | |
+1 | Oferecer suporte à acessibilidade | | X | | |
+2 | Oferecer boa navegabilidade | | X | | | 
+3 | Possuir design intuitivo | | | X | |
+4 | Possuir cores agradáveis | | | X | |
+5 | Fornecer variedade de estabelecimentos | | | X | | 
+6 | Fornecer variedade de atrações | | | | X | 
+7 | Ressaltar grandes estreias | | X | | |
+8 | Comprar ingresso | | | | X |
+9 | Gerenciar Ingressos (Adicionar, remover) | | | | X |
+10 | Possuir dois tipos de pagamento (cartão e dinheiro) | X | | | |
+11 | Visualizar programação | | | | X |
+12 | Exibir atrações próximas | X | | | |
+13 | Comprar combos da Bomboniere (Cinema) | | X | | |
+14 | Escolher tipo de entrada | | | | X |
+15 | Escolher assento (Cinema ou Teatro) | | | | X |
+16 | Escolher localização (Festas) | | | | X |
+17 | O usuário deve ser capaz de pesquisar uma atração | | | | X | 
+18 | O usuário deve ser capaz de visualizar uma lista de atrações | | | | X |
+19 | O usuário deve ser capaz de visualizar informações de uma atração específica | | | X | |
+20 | O usuário deve ser capaz de realizar login | | | | X |
+21 | O usuário deve ser capaz de filtrar atração pelo tipo | | | X | |
+22 | O usuário deve ser capaz de visualizar atrações de um determinado estabelecimento | | | X | |
+23 | O usuário deve ser capaz de adicionar um combo ao carrinho de compras | | | X | |
+24 | O usuário deve ser capaz de visualizar o valor total da compra | | | | X |
+25 | O usuário deve ser capaz de gerar um boleto | X | | | |
+26 | O usuário deve ser capaz de visualizar os estabelecimentos cadastrados | | X | | |
+27 | O usuário deve ser capaz de filtrar os estabelecimentos pelo tipo | | X | | |
+28 | O usuário deve ser capaz de visualizar informações de um estabelecimento | | X | | |
+29 | Gerenciar Atrações (Adicionar, remover, alterar) | | | | X | 
+30 | Gerenciar Usuários (Adicionar, remover, alterar) | | | | X |
+31 | Gerenciar *Filiais* (Adicionar, remover, alterar) | | | | X | 
+32 | Gerenciar Informações de Atração (alterar) | | | | X | 
+33 | Gerenciar Bomboniere (Adicionar, remover, alterar) | | | | X |
+34 | Gerenciar Sala de Atração  (Adicionar, remover, alterar) | | | | X |
+35 | Gerenciar Venda (Adicionar, remover, alterar) | | | | X |
+36 | Gerenciar Empresa (Adicionar, remover, alterar) | | | | X | 
+37 | Programa de Fidelidade | X | | | |
+38 | FAQ/Auxílio ao usuário | X | | | |
+39 | Destacar as atrações mais buscadas | X | | | |
+40 | Transparência do processo de venda/compra de ingresso | | X | | |
+41 | Oferecer versão em Inglês | | | | |
+42 | Gerar relatório de vendas para o produtor/dono do evento | | X | | |
+43 | Permitir seleção de lugar/setor na compra do ingresso | | | | X |
+44 | Autenticar usuário para finalizar a compra | | | | X |
+45 | Adicionar ingresso ao carrinho de compra | | | | X |
