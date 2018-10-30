@@ -2,7 +2,7 @@
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Adrianne Alves | 21/09/2018 | Criação do Documento
-| Adrianne Alves | 29/10/2018 | Adição da estrutura 
+| Adrianne Alves | 29/10/2018 | Adição da estrutura, contexto e metodologia 
 
 ## Índice Analítico <a name = "indicequestionario"></a>
   - 1 [Questionário](#questionario)
@@ -31,9 +31,11 @@ Dois dos membros da equipe ficaram responsáveis por produzir o questionário, v
 
 #### 1.2.1 Questões <a name="questoes1questionario"></a>
 
-##### 1.2.1.1 Aceitação dos Stakeholders
+#### 1.2.2 Resultado
 
-##### 1.2.1.2 Requisitos levantados
+##### 1.2.2.1 Aceitação dos Stakeholders
+
+##### 1.2.2.2 Requisitos levantados
 
 Número | Requisito
 -- | --
