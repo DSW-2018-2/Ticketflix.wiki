@@ -26,3 +26,15 @@ Ao elaborar um questionário é necessário considerar o perfil das pessoas que 
 Dois dos membros da equipe ficaram responsáveis por produzir o questionário, voltado para validação da ideia a ser implementada, entretanto, os demais componentes da equipe validaram as perguntas propostas. Após esse processo, o questionário é passado para o google forms e o link é distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede do Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e Novos requisitos a serem incorporados. 
 
 [<--](#indicequestionario)
+
+### 1.2 [Validação das funcionalidades do TicketFlix](#table) <a name="questionario01"></a>
+
+#### 1.2.1 Questões <a name="questoes1questionario"></a>
+
+##### 1.2.1.1 Aceitação dos Stakeholders
+
+##### 1.2.1.2 Requisitos levantados
+
+Número | Requisito
+-- | --
+******* | *******
