@@ -11,7 +11,7 @@
   - 2 [Objetivos](#objetivos)
   - 3 [Metodologia](#metodologia)
   - 4 [Product Backlog](#backlog)
-  - 2 [Referências](#questionarioReferencias)
+  - 5 [Referências](#questionarioReferencias)
 
 
 ## 1 Introdução <a name="introducao"></a>
@@ -32,5 +32,7 @@ Objetiva-se, por meio desse documento, utilizar a modelagem de requisitos relaci
 
 Primeiramente foi necessário recolher os requisitos obtidos a partir de todas as técnicas utilizadas, para consolidar as características que devem estar presentes no software. O resultado disso, foi uma priorização, por meio do Moscow, incluída em uma planilha. Dividiu-se então entre os componentes do grupo todas as funcionalidades relatadas, de modo que cada um tivesse como responsabilidade a elaboração dos critérios de aceitação.  
 
+## 4 Product Backlog <a name="backlog"></a>
 
+## 5 Referências <a name="questionarioReferencias"></a>
 
