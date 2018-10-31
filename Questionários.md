@@ -23,7 +23,7 @@ Ao elaborar um questionário é necessário considerar o perfil das pessoas que 
 
 ### 1.1 Metodologia <a name="metodologiaquestionario"></a>
 
-Dois dos membros da equipe ficaram responsáveis por produzir o questionário, voltado para validação da ideia a ser implementada, entretanto, os demais componentes da equipe validaram as perguntas propostas. Após esse processo, o questionário é passado para o google forms e o link é distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede do Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e Novos requisitos a serem incorporados. 
+Dois dos membros da equipe ficaram responsáveis por produzir o questionário, voltado para validação da ideia a ser implementada, entretanto, os demais componentes da equipe validaram as perguntas propostas. Após esse processo, o questionário foi passado para o google forms e o link distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede do Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e Novos requisitos a serem incorporados. 
 
 [<--](#indicequestionario)
 
