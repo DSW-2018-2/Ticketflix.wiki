@@ -3,6 +3,7 @@
 | -- | -- | -- |
 | Adrianne Alves | 21/09/2018 | Criação do Documento
 | Adrianne Alves | 29/10/2018 | Adição da estrutura básica e priorização inicial
+| João Pedro Pereira | 03/11/2018 | Inclusão do requisito 46
 
 ## Índice Analítico <a name = "indicemoscow"></a>
   - 1 [Moscow](#moscow)
@@ -76,3 +77,4 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 43 | Permitir seleção de lugar/setor na compra do ingresso | | | | X |
 44 | Autenticar usuário para finalizar a compra | | | | X |
 45 | Adicionar ingresso ao carrinho de compra | | | | X |
+46 | O usuário deve ser capaz de marcar atração como favorita e receber notificações sobre ela | | | X | |
