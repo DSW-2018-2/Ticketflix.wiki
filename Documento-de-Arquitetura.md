@@ -60,7 +60,7 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 * **Template (T):** No MVC, a camada _Template_ é representada como a View, que é a camada de apresentação. Essa camada contém questões relacionadas à apresentação: como algo deve ser exibido em uma página da Web ou outro tipo de documento.
 * **View (V):** No MVC, a camada _View_ é a Controller, que controla o fluxo das informações. Essa camada contém a lógica que representa o intermédio entre a Model e a camada Template.
 
-## 3: Padrões de Desenho
+## 3: Padrões de Projeto
 
 ## 4:  Requisitos e Restrições Arquiteturais
 
