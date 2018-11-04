@@ -4,6 +4,7 @@
 | Adrianne Alves | 21/09/2018 | Criação do Documento
 | Adrianne Alves | 29/10/2018 | Adição da estrutura básica e priorização inicial
 | João Pedro Pereira | 03/11/2018 | Inclusão do requisito 46
+| Natália Rodrigues | 03/11/2018 | Atualização da priorização de requisitos
 
 ## Índice Analítico <a name = "indicemoscow"></a>
   - 1 [Moscow](#moscow)
@@ -70,11 +71,11 @@ ID | Requisito | Must Have | Should Have | Could Have | Would Have |
 36 | Gerenciar Empresa (Adicionar, remover, alterar) | | | | X | 
 37 | Programa de Fidelidade | X | | | |
 38 | FAQ/Auxílio ao usuário | X | | | |
-39 | Destacar as atrações mais buscadas | X | | | |
+39 | Destacar as atrações mais buscadas | | | | X |
 40 | Transparência do processo de venda/compra de ingresso | | X | | |
 41 | Oferecer versão em Inglês | | | | |
-42 | Gerar relatório de vendas para o produtor/dono do evento | | X | | |
-43 | Permitir seleção de lugar/setor na compra do ingresso | | | | X |
-44 | Autenticar usuário para finalizar a compra | | | | X |
+42 | Gerar relatório de vendas para o produtor/dono do evento | | | X | |
+43 | Permitir seleção de lugar/setor na compra do ingresso | | X | | |
+44 | Autenticar usuário para finalizar a compra | X | | | |
 45 | Adicionar ingresso ao carrinho de compra | | | | X |
 46 | O usuário deve ser capaz de marcar atração como favorita e receber notificações sobre ela | | | X | |
