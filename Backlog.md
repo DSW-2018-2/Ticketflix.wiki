@@ -34,5 +34,7 @@ Primeiramente, foi necessário recolher os requisitos obtidos a partir de todas 
 
 ## 4 Product Backlog <a name="backlog"></a>
 
+O Product Backlog pode ser acessado através desse link: https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing
+
 ## 5 Referências <a name="questionarioReferencias"></a>
 
