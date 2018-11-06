@@ -2,7 +2,7 @@
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Adrianne Alves | 29/10/2018 | Criação do Documento e adição de introdução, propósito, escopo, objetivos e metodologia
-
+| Mariana Mendes | 06/11/2018 | Adição do link do backlog do produto
 
 ## Sumário <a name = "indicebacklog"></a>
   - 1 [Introdução](#introducao)
