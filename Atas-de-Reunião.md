@@ -12,3 +12,4 @@ Sábados: 16h
 [Ata da Reunião 8 (18/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-8)<br>
 [Ata da Reunião 9 (25/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-9)<br>
 [Ata da Reunião 10 (30/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10)<br>
+[Ata da Reunião 11 (06/11/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-11)<br>
