@@ -21,5 +21,7 @@
 - [Documento de Arquitetura](https://github.com/DSW-2018-2/Ticketflix/wiki/Documento-de-Arquitetura)
 ### Dinâmica IV
 ### Dinâmica V
+### Planejamento da Sprint
+### Review da Sprint
 ### Extras
 - [Atas de Reunião](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Atas-de-Reunião)
