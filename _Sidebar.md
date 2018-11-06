@@ -22,6 +22,7 @@
 ### Dinâmica IV
 ### Dinâmica V
 ### Planejamento da Sprint
-### Review da Sprint
+- [Sprint 1](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-01)
+### Resultado da Sprint
 ### Extras
 - [Atas de Reunião](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Atas-de-Reunião)
