@@ -4,9 +4,9 @@
 
 __Número da sprint__: 01
 
-__Data de início__: 06/11/2019
+__Data de início__: 06/11/2018
 
-__Data de Término__: 12/11/2019
+__Data de Término__: 12/11/2018
 
 __Duração__: 7 dias
 
