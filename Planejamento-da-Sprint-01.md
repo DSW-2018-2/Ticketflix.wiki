@@ -14,13 +14,16 @@ __Data de Término__: 12/11/2018
 
 __Duração__: 7 dias
 
-__Pontos Planejados__: x pontos
-
-__Membros presentes__: 
+__Membros presentes__: Todos
 
 ## 3. Duplas de Pareamento
 
-## 4. Planejamento da Sprint
+- Mariana Mendes e João Pedro Sconetto
+- Maria Luiza Ferreira e Andrew Lucas  CRUD Salas
+- Adrianne Alves e João Pedro Pereira
+- Natália Rodrigues e Diego França 
 
 ## 5. Backlog da Sprint
+
+[US1](https://github.com/DSW-2018-2/Ticketflix/issues/11)
 
