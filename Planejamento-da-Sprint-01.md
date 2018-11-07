@@ -19,7 +19,7 @@ __Membros presentes__: Todos
 ## 3. Duplas de Pareamento
 
 - Mariana Mendes e João Pedro Sconetto
-- Maria Luiza Ferreira e Andrew Lucas  CRUD Salas
+- Maria Luiza Ferreira e Andrew Lucas  
 - Adrianne Alves e João Pedro Pereira
 - Natália Rodrigues e Diego França 
 
