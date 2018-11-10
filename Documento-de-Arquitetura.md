@@ -64,7 +64,7 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 
 | Padrão GOFs | Forma Aplicada | Classe Aplicada 
 | ---  |  ---   |  ---  |
-| Decorator | O padrão decorator foi aplicado na model SPECTACLE onde o SPECTACLE atua como o componente base e ele pode ser decorador com as especializações de filme, peça e show. Logo em futurar evoluções do produto, basta criar uma nova classe que implemente o decorator e será possível ter uma nova decoração para espetáculo. | SPECTACLE(Como a classe concreta do componente), SPECTACLEDECORATOR(Classe abstrata para as classes decoradoras), SPECTACLECOMPONENT(Classe abstrata base para o espetáculo), SHOW, PLAY, MOVIE(Como classes decoradoras)  
+| Decorator | O padrão decorator foi aplicado na model SPECTACLE onde o mesmo atua como o componente base e ele pode ser decorador com as especializações de filme, peça e show. Logo em futurar evoluções do produto, basta criar uma nova classe que implemente o decorator e será possível ter uma nova decoração para espetáculo. | SPECTACLE(Como a classe concreta do componente), SPECTACLEDECORATOR(Classe abstrata para as classes decoradoras), SPECTACLECOMPONENT(Classe abstrata base para o espetáculo), SHOW, PLAY, MOVIE(Como classes decoradoras)  
 
 ## 4:  Requisitos e Restrições Arquiteturais
 
