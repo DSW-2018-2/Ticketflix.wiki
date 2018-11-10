@@ -1,5 +1,6 @@
-# Ticketflix
-## Desenho e Arquitetura de Software 2018-2
+## Ticketflix 🎥
+
+![img](https://preview.ibb.co/mUqGsq/figura-Ticket-Flix.png)
 
 ### Equipe
 ||Nome|Git|
@@ -20,3 +21,5 @@
 |Nome|E-mail|Git|
 |---|--|--|
 |Milene Serrano|mileneserrano@gmail.com|[@mileneserrano](https://github.com/mileneserrano)|
+
+## Desenho e Arquitetura de Software 2018-2
