@@ -26,4 +26,6 @@ __Membros presentes__: Todos
 ## 5. Backlog da Sprint
 
 [US1](https://github.com/DSW-2018-2/Ticketflix/issues/11)
+[US2](https://github.com/DSW-2018-2/Ticketflix/issues/12)
+[US3](https://github.com/DSW-2018-2/Ticketflix/issues/13)
 
