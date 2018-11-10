@@ -3,6 +3,7 @@
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Mariana Mendes | 06/11/2018 | Criação do Documento e Adição do Resumo da Sprint 
+| Mariana Mendes | 10/11/2018 | Adição da dupla de pareamento e do backlog da sprint 
 
 ## 1. Resumo da Sprint:
 
@@ -23,7 +24,7 @@ __Membros presentes__: Todos
 - Adrianne Alves e João Pedro Pereira
 - Natália Rodrigues e Diego França 
 
-## 5. Backlog da Sprint
+## 4. Backlog da Sprint
 
 * [US1](https://github.com/DSW-2018-2/Ticketflix/issues/11)
 * [US2](https://github.com/DSW-2018-2/Ticketflix/issues/12)
