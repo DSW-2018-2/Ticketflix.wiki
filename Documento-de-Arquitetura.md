@@ -62,6 +62,10 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 
 ## 3: Padrões de Projeto
 
+| Padrão GOFs | Forma Aplicada | Classe Aplicada | Explicação |
+| ---  |  ---   |  ---  |  ---  |
+| Decorator |  |  |  
+
 ## 4:  Requisitos e Restrições Arquiteturais
 
 ### 4.1 Ticketflix
