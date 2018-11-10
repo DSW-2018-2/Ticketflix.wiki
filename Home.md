@@ -2,6 +2,12 @@
 
 ![img](https://preview.ibb.co/mUqGsq/figura-Ticket-Flix.png)
 
+## Sobre o Repositório
+
+Este repositório é dedicado à disciplina **Desenho e Arquitetura de Software** (2018.2), da [Universidade de Brasília - UnB](https://www.unb.br), [Faculdade do Gama](https://fga.unb.br). Sua organização compreende o código de uma aplicação, relativo ao projeto final da disciplina, cujo objetivo principal é a utilização dos padrões de projeto abordados durante o semestre. Além disso, para o desenvolvimento da ferramenta, foram elaborados artefatos de elicitação de requisitos e planejamento da equipe.
+
+Através do uso de abas é disponibilizado, em ordem cronológica e de dinâmica, conforme solicitado pela professora, toda a documentação produzida que carrega os resultados práticos dos estudos. Tendo em vista que a equipe utilizou o drive para armazenar os produtos intermediários, para saber mais sobre as documentações, basta acessar o [drive](https://drive.google.com/open?id=1A1ypFjQIxG2CMq99iuv3xUdsmuv95N-K) da equipe.
+
 ### Equipe
 ||Nome|Git|
 |---|--|--|
@@ -21,5 +27,3 @@
 |Nome|E-mail|Git|
 |---|--|--|
 |Milene Serrano|mileneserrano@gmail.com|[@mileneserrano](https://github.com/mileneserrano)|
-
-## Desenho e Arquitetura de Software 2018-2
