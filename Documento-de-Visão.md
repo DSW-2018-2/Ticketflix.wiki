@@ -10,8 +10,9 @@
 |João Pedro Pereira|22/08/2018|Revisão Geral do documento|0.0.5|
 |Adrianne Alves| 30/08/2018 | Revisão de escrita |0.0.6|
 
-1. [Introdução](#1-introdução)  
-1.1 [Referências](#11-referências)	  
+## Índice Analítico
+
+1. [Introdução](#1-introdução)   
 2. [Posicionamento](#2-posicionamento)	  
 2.1 [Descrição do Problema](#21-descrição-do-problema)	  
 2.2 [Sentença de Posição do Produto](#22-sentença-de-posição-do-produto)	  
@@ -24,11 +25,10 @@
 4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)  
 5. [Recursos do Produto](#5-recursos-do-produto)  
 6. [Outros Requisitos do Produto](#6-outros-requisitos-do-produto)  
+7. [Referências](#7-referências)	 
 
 ## 1. Introdução
 <div align="justify">Este documento tem como finalidade definir quais são as necessidades e os recursos dos envolvidos no Projeto, preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.</div>
-
-### 1.1 Referências	
 
 ## 2. Posicionamento	
 ### 2.1 Descrição do Problema
@@ -112,3 +112,4 @@ Durante o processo de compra, o usuário passará por algumas etapas que podem v
 <div align="justify">Dentro da plataforma, além de realizar o cadastro de atrações, o estabelecimento poderá cadastrar as informações dos espaços físicos (capacidade, endereços, identificação, etc). Para empresas que possuem filiais, a plataforma oferecerá suporte ao gerenciamento das atrações de cada uma dessas filiais.  
 Junto com ingressos, os estabelecimentos poderão oferecer a compra antecipada de itens da bomboniere do estabelecimento, tais como pipoca, bebidas, doces, etc ou itens colecionáveis  como copos, baldes de pipoca, camisetas, etc.  
 A plataforma deve primar pela acessibilidade em suas páginas, pela transparência em seus processos e pela clareza nas suas informações.</div>
+
