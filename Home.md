@@ -8,6 +8,12 @@ Este repositório é dedicado à disciplina **Desenho e Arquitetura de Software*
 
 Através do uso de abas é disponibilizado, em ordem cronológica e de dinâmica, conforme solicitado pela professora, toda a documentação produzida que carrega os resultados práticos dos estudos. Tendo em vista que a equipe utilizou o drive para armazenar os produtos intermediários, para saber mais sobre as documentações, basta acessar o [drive](https://drive.google.com/open?id=1A1ypFjQIxG2CMq99iuv3xUdsmuv95N-K) da equipe.
 
+## Sobre o Projeto
+
+O projeto desenvolvido consiste em uma plataforma de venda de ingressos e visualização de atrações, no que diz respeito à três estabelecimentos base: Teatros, cinemas e casas de show. A solução foi pensada com a capacidade de expansão para outros tipos de atrações e estabelecimentos. Dessa forma, o objetivo da ferramenta consiste em prover ao usuário uma maneira confortável de adquirir entradas para os eventos na sua cidade e/ou região. Como foco da disciplina, o esforço maior se deu ao desenvolvimento e consolidação de uma baseline arquitetural, por assim dizer, mantendo a preocupação com a documentação dos padrões de projetos a serem utilizados, considerando a tecnologia escolhida para desenvolvimento. 
+
+É importante ressaltar que a equipe optou por desenvolver a aplicação em Django, dessa forma, a seleção de padrões e alguns aspectos de implementação seguem as práticas da comunidade e respeita as limitações decorrentes.
+
 ### Equipe
 ||Nome|Git|
 |---|--|--|
