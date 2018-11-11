@@ -16,6 +16,7 @@
 |25/09/2018 | 0.0.9 | Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
 |25/09/2018 | 0.1.0 | Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
 |10/11/2018 | 0.1.1 | Adicionando a justificativa dos padrões de projeto (Strategy, Template Method e Facade) utilizados | Maria Luiza |
+|11/11/2018 | 0.1.2 | Adicionando a justificativa dos padrões de projeto (Decorator e Adapter) | Mariana e João Pedro Sconetto |
 
 ## 1: Introdução
 
@@ -69,6 +70,7 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 | Strategy | O padrão Strategy foi aplicado na classe Payment onde a mesma atua como uma estratégia para o pagamento da compra, onde pode-se optar por pagamento em cartão de crédito (classe CreditCard) ou por pagamento em boleto (classe PaymentSlip). Portanto, a extensibilidade no quesito de pagamento encontra-se nas estratégias aplicadas ao pagamento. | PAYMENT (Classe representada pelo Contexto), <br/> CREDITCARD (Classe concreta da Estratégia), <br/> PAYMENTSLIP (Classe concreta da Estratégia).   
 | Template Method | O padrão Template Method foi aplicado na classe Payment onde a mesma possui uma ordem para realizar o pagamento, contendo assim um método template. | PAYMENT (Classe que contém o método template)
 | Facade | O padrão Facade foi aplicado na classe Cart onde a mesma atua como uma fachada entre os itens a serem colocados no carrinho, ou seja, as classes BomboniereProduct e Ticket, e a classe Purchase. | CART (Classe Facade), <br/> BOMBONIEREPRODUCT (Classe concreta), <br/> TICKET (Classe concreta), <br /> PURCHASE (Classe concreta).
+| Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
 
 ## 4:  Requisitos e Restrições Arquiteturais
 
