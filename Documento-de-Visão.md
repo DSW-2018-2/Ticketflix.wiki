@@ -113,3 +113,8 @@ Durante o processo de compra, o usuário passará por algumas etapas que podem v
 Junto com ingressos, os estabelecimentos poderão oferecer a compra antecipada de itens da bomboniere do estabelecimento, tais como pipoca, bebidas, doces, etc ou itens colecionáveis  como copos, baldes de pipoca, camisetas, etc.  
 A plataforma deve primar pela acessibilidade em suas páginas, pela transparência em seus processos e pela clareza nas suas informações.</div>
 
+## 7. Referências
+
+* [1] FUNPAR. [Conjunto de Artefatos de Requisitos](http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm).
+
+http://www.funpar.ufpr.br:8080/rup/webtmpl/templates/req/rup_vision_sp.htm
