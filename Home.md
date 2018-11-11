@@ -24,21 +24,23 @@ A aplicação desenvolvidao consiste em uma plataforma de venda de ingressos e v
 
 ## Equipe
 
-||Nome|Git|
+<p style="text-align: justify;">Consiste em oito alunos da disciplina de Desenho e arquitetura de Software, com diferentes perfis e posições no fluxograma do curso. É possível contatá-los através dos dados a seguir:</p>
+
+||Nome|GitHub|Email|
+|---|--|--|--|
+|![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|andrewlucasgs@gmail.com|
+|![](https://avatars2.githubusercontent.com/u/16694289?s=70&v=4)|Adrianne Alves|[@drianne](https://github.com/drianne)|driah_as@hotmail.com|
+|![](https://avatars0.githubusercontent.com/u/14080330?s=70&v=4)|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|diegobmf@gmail.com|
+|![](https://avatars1.githubusercontent.com/u/13935419?s=70&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|jplpereira@gmail.com|
+|![](https://avatars0.githubusercontent.com/u/11671985?s=70&v=4)|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|sconetto.joao@gmail.com|
+|![](https://avatars3.githubusercontent.com/u/11450196?s=70&v=4)|Mariana Mendes|[@marimendes](https://github.com/marimendes)|mare.s.mendes@gmail.com|
+|![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|mlfaa97@gmail.com|
+|![](https://avatars0.githubusercontent.com/u/26861439?s=70&v=4)|Natália Rodrigues|[@nahmrodrigues](https://github.com/nahmrodrigues)|nataliamrq@gmail.com|
+
+## Colaboradores
+
+<p style="text-align: justify;">A contento da disciplina, motivo deste projeto, a professora Milene Serrano participará como consultora/orientadora, cujo papel consiste em avaliar os artefatos criados, assim como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</p>
+
+|Nome|GitHub|E-mail|
 |---|--|--|
-|![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|
-|![](https://avatars2.githubusercontent.com/u/16694289?s=70&v=4)|Adrianne Alves|[@drianne](https://github.com/drianne)|
-|![](https://avatars0.githubusercontent.com/u/14080330?s=70&v=4)|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|
-|![](https://avatars1.githubusercontent.com/u/13935419?s=70&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|
-|![](https://avatars0.githubusercontent.com/u/11671985?s=70&v=4)|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|
-|![](https://avatars3.githubusercontent.com/u/11450196?s=70&v=4)|Mariana Mendes|[@marimendes](https://github.com/marimendes)|
-|![](https://avatars3.githubusercontent.com/u/26935097?s=70&v=4)|Maria Luiza|[@mlfaa](https://github.com/mlfaa)|
-|![](https://avatars0.githubusercontent.com/u/26861439?s=70&v=4)|Natália Rodrigues|[@nahmrodrigues](https://github.com/nahmrodrigues)|
-
-### Colaboradores 
-
-<div align="justify">Apenas a professora participará do projeto como consultora, que terá como papel avaliar os artefatos criados, bem como direcionar e orientar a equipe a tomar as decisões que levem o projeto a obter sucesso dentro das metas estabelecidas.</div>
-
-|Nome|E-mail|Git|
-|---|--|--|
-|Milene Serrano|mileneserrano@gmail.com|[@mileneserrano](https://github.com/mileneserrano)|
+|Milene Serrano|[@mileneserrano](https://github.com/mileneserrano)|mileneserrano@gmail.com|[@mileneserrano](https://github.com/mileneserrano)|
