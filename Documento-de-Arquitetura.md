@@ -85,7 +85,7 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 |---|---|
 |Linguagem| Python 3.6.4 |
 |Framework| Django 2.0.3 |
-|Plataforma| Web - Navegadores Google Chrome, Safari e Firefox |
+|Plataforma| Web - Navegadores Chrome, Safari e Firefox |
 |Segurança | O sistema terá informações pessoais dos pacientes que só poderão ser vistas pelo mesmo ou pelo(s) seu(s) respectivo(s) médico(s). Outros dados pessoais só poderão ser vistos pelo próprio usuário.
 |Internacionalização (i18n)|	A aplicação terá suporte aos idiomas: Inglês e Português do Brasil (sendo esta a linguagem padrão).
 
