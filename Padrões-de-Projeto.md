@@ -6,7 +6,7 @@
 | ---  |  ---   |  ---  |  ---  |
 |10/11/2018 | 0.1.1 | Adicionando a justificativa dos padrões de projeto (Strategy, Template Method e Facade) utilizados | Maria Luiza |
 |11/11/2018 | 0.1.2 | Adicionando a justificativa dos padrões de projeto (Decorator e Adapter) | Mariana e João Pedro Sconetto |
-|11/11/2018 | 0.1.3 | Adicionando GRAPS no tópico | Mariana e João Pedro Sconetto |
+|11/11/2018 | 0.1.3 | Adicionando GRAPS | Mariana e João Pedro Sconetto |
 
 ## 1.1 Padrões de Projeto
 
