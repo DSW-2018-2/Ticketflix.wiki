@@ -20,6 +20,7 @@
 ### Dinâmica III
 - [Documento de Arquitetura](https://github.com/DSW-2018-2/Ticketflix/wiki/Documento-de-Arquitetura)
 ### Dinâmica IV
+- [Padrão de Projeto](https://github.com/DSW-2018-2/Ticketflix/wiki/Padr%C3%B5es-de-Projeto)
 ### Dinâmica V
 ### Planejamento da Sprint
 - [Sprint 1](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-01)
