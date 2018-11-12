@@ -1,6 +1,8 @@
 ## Ticketflix 🎥
 
-![img](https://preview.ibb.co/mUqGsq/figura-Ticket-Flix.png)
+<p align="center">
+  <img src="https://fontmeme.com/permalink/181112/83d2d7b26a04d6d5c35a9e8d6b67d126.png">
+</p>
 
 ## Sobre o Repositório
 
