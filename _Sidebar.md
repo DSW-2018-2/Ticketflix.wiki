@@ -3,7 +3,7 @@
 - [5W2H](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/5W2H)
 - [Diagrama de Causa e Efeito](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Diagrama-de-Causa-e-Efeito)
 - [Documento de Visão](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Documento-de-Visão)
-- [Plano de Elicitação](https://github.com/DSW-2018-2/Ticketflix/wiki/Plano-Elicita%C3%A7%C3%A3o)
+- [Plano de Elicitação](https://github.com/DSW-2018-2/Ticketflix/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 - [RichPicture](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/RichPicture)
 - [Questionários](https://github.com/DSW-2018-2/Ticketflix/wiki/Question%C3%A1rios)
 - [Storytelling](https://github.com/DSW-2018-2/Ticketflix/wiki/Storytelling)
