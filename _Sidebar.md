@@ -24,6 +24,7 @@
 ### Dinâmica V
 ### Planejamento da Sprint
 - [Sprint 1](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-01)
+- [Sprint 2](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-02)
 ### Resultado da Sprint
 - [Sprint 1](https://github.com/DSW-2018-2/Ticketflix/wiki/Fechamento-da-Sprint-01)
 ### Extras
