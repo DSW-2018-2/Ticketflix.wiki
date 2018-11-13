@@ -6,7 +6,7 @@
 | ---  |  ---   |  ---  |  ---  |
 |10/11/2018 | 0.1.1 | Adicionando a justificativa dos padrões de projeto (Strategy, Template Method e Facade) utilizados | Maria Luiza |
 |11/11/2018 | 0.1.2 | Adicionando a justificativa dos padrões de projeto (Decorator e Adapter) | Mariana e João Pedro Sconetto |
-|11/11/2018 | 0.1.3 | Adicionando GRAPS | Mariana e João Pedro Sconetto |
+|13/11/2018 | 0.1.3 | Adicionando justificativa do padrão de projeto (composite) e identificação inicial de GRASPS | Adrianne Alves |
 
 ## 1.1 Padrões de Projeto
 
@@ -17,7 +17,14 @@
 | Template Method | O padrão Template Method foi aplicado na classe Payment onde a mesma possui uma ordem para realizar o pagamento, contendo assim um método template. | PAYMENT (Classe que contém o método template)
 | Facade | O padrão Facade foi aplicado na classe Cart onde a mesma atua como uma fachada entre os itens a serem colocados no carrinho, ou seja, as classes BomboniereProduct e Ticket, e a classe Purchase. | CART (Classe Facade), <br/> BOMBONIEREPRODUCT (Classe concreta), <br/> TICKET (Classe concreta), <br /> PURCHASE (Classe concreta).
 | Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
+| Composite | O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.| A classe PRODUCT como leaf e a classe COMBO como composite. 
 
 ## 1.2 GRASP 
 
+*Conectar com o que foi feito no projeto
 
+| GRASP|  Descrição |  
+| ---  |  ---   |
+| Polimorfismo | Uso de relações de classes pais e filhas com reaproveitamento por semelhança | 
+| Especialista | Destinar a responsabilidade de realizar alguma ação no sistema para a melhor classe voltada para isso |   
+| Alta coesão | Destinar responsabilidade única para cada classe e realizar isso de maneira satisfatória. | 
