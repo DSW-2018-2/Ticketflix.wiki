@@ -8,13 +8,14 @@
 |05/09/2018|0.0.1|Criação do documento|Mariana Mendes|
 |07/09/2018|0.0.2|Adição de tópicos iniciais|João Sconetto e Mariana Mendes|
 |13/09/2018|0.0.3|Tópico visão geral: Diagrama de pacotes|João Sconetto e Mariana Mendes|
-|14/09/2018 | 0.0.4 | Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
-|15/09/2018 | 0.0.5 | Adição do diagrama NFR | Diego Barbosa e João Pereira |
-|18/09/2018 | 0.0.6 | Adição do tópico 4 | Mariana de Souza Mendes |
-|18/09/2018 | 0.0.7 | Descrição do diagrama de classes | Adrianne Alves |
-|19/09/2018 | 0.0.8 | Descrição do NFR Framework | João Pereira |
-|25/09/2018 | 0.0.9 | Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
-|25/09/2018 | 0.1.0 | Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
+|14/09/2018|0.0.4| Adição do diagrama de classes | Adrianne Alves, Andrew Lucas, Maria Luiza e Natália |
+|15/09/2018|0.0.5| Adição do diagrama NFR | Diego Barbosa e João Pereira |
+|18/09/2018|0.0.6| Adição do tópico 4 | Mariana de Souza Mendes |
+|18/09/2018|0.0.7| Descrição do diagrama de classes | Adrianne Alves |
+|19/09/2018|0.0.8| Descrição do NFR Framework | João Pereira |
+|25/09/2018|0.0.9| Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
+|25/09/2018|0.1.0| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
+|15/11/2018|0.2.0| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
 
 
 ## 1: Introdução
@@ -83,8 +84,8 @@ Os Padrões de Projeto e os GRASPS podem ser acessados [aqui](https://github.com
 
 O framework Django organiza os projetos em apps, que são pastas que contêm uma funcionalidade independente do restante da aplicação. Além disso, existem arquivos de configuração e arquivos estáticos globais. A figura a seguir mostra a organização de pastas de um app.
 
-[Diagrama de Pacotes](https://uploaddeimagens.com.br/images/001/611/802/original/DiagramaPacotes.png?1536883982)
-![Diagrama de Pacotes](https://uploaddeimagens.com.br/images/001/611/802/original/DiagramaPacotes.png?1536883982)
+[Diagrama de Pacotes](https://i.imgur.com/kY7ndXj.png)
+![Diagrama de Pacotes](https://i.imgur.com/kY7ndXj.png)
 
 
 * **apps**: cada app tem uma pasta com as suas models, views, formulários, testes, templates e arquivos estáticos. Além disso, também há um arquivo URLs que será incluso no URLs global.
