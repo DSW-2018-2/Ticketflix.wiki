@@ -4,8 +4,14 @@ Como medida para manter a rastreabilidade da participação dos membros e da din
 
 ### Dias e Horários das Reuniões
 
+Em discussão a equipe decidiu realizar no máximo duas reuniões na semana, contando com a daily por meio de um bot agregado ao slack para acompanhamento da equipe no período livre. A priori, os horários definidos foram os seguintes: 
+
 Terça ou Quinta: 21h/21h30
 Sábados: 16h
+
+### Atas
+
+Seguem abaixo os links para as atas de cada uma das reuniões realizadas pela equipe. 
 
 [Ata da Reunião 1 (20/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1)<br>
 [Ata da Reunião 2 (23/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-2)<br>
