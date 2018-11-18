@@ -1,3 +1,7 @@
+### Sobre
+
+Como medida para manter a rastreabilidade da participação dos membros e da dinâmica de organização da equipe, decidiu-se por manter atas de reunião com a estrutura básica:  Pautas, discussões, decisões e o que foi realizado durante o período de reunião. Em geral, houve mais que um anotador das pautas, utilizando-se o [hackmd](https://hackmd.io/), uma ferramenta colaborativa para edição de markdown. Segue abaixo maiores informações sobre as reuniões da equipe.
+
 ### Dias e Horários das Reuniões
 
 Terça ou Quinta: 21h/21h30
