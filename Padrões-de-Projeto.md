@@ -31,7 +31,7 @@
 ![Facade](https://uploaddeimagens.com.br/images/001/734/860/original/Facade.png?1542642009)
 
 ## 1.1.4 Composite <a name = "composite"></a>
-![Composite ]()
+![Composite ](https://uploaddeimagens.com.br/images/001/734/873/original/composite.png?1542642307)
 
 ## 1.2 GRASP 
 
