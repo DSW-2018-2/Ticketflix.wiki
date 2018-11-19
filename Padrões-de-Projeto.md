@@ -19,6 +19,7 @@
 | Facade | O padrão Facade foi aplicado na classe Cart onde a mesma atua como uma fachada entre os itens a serem colocados no carrinho, ou seja, as classes BomboniereProduct e Ticket, e a classe Purchase. | CART (Classe Facade), <br/> BOMBONIEREPRODUCT (Classe concreta), <br/> TICKET (Classe concreta), <br /> PURCHASE (Classe concreta).
 | Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
 | Composite | O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.| A classe PRODUCT como leaf e a classe COMBO como composite. 
+| Facade | O django utiliza de roteamento de urls centralizados em uma fachada no arquivo urls.py (uma facade por app e uma geral do projeto). As requisições são centralizadas pelo servidor Django que chama a classe view mapeada para o padrão de URL. | Arquivos urls.py |
 
 ![Diagrama de Classe (Focado nos Padrões de Projeto)](https://uploaddeimagens.com.br/images/001/734/336/original/Padr%C3%B5es_Diagrama_de_classe.png?1542623161)
 
