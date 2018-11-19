@@ -24,11 +24,13 @@ __Membros presentes__: Todos
 - João Pedro Pereira e Diego França 
 
 ## 3. Backlog da Sprint
-- Compra
-- Atração (Débito Técnico da Sprint Passada)
+- [US01](https://github.com/DSW-2018-2/Ticketflix/issues/11) - Dívida Técnica da Sprint 01
+- [US06](https://github.com/DSW-2018-2/Ticketflix/issues/15) 
+- [US07](https://github.com/DSW-2018-2/Ticketflix/issues/16)
+- [US08](https://github.com/DSW-2018-2/Ticketflix/issues/17)
+- [US09](https://github.com/DSW-2018-2/Ticketflix/issues/18)
+- [US19](https://github.com/DSW-2018-2/Ticketflix/issues/19)
 - Pagamento
-- Aplicar o Materialize (FrontEnd)
-- Carrinho
 - Atualizar Documentação (Paralelo)
 
 
