@@ -19,6 +19,8 @@
 | Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
 | Composite | O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.| A classe PRODUCT como leaf e a classe COMBO como composite. 
 
+![Diagrama de Classe (Focado nos Padrões de Projeto)](https://uploaddeimagens.com.br/images/001/734/336/original/Padr%C3%B5es_Diagrama_de_classe.png?1542623161)
+
 ## 1.2 GRASP 
 
 *Conectar com o que foi feito no projeto
