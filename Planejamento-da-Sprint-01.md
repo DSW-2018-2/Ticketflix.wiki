@@ -31,7 +31,7 @@ Histórias Alocadas para a Sprint
 
 ## 4. Backlog da Sprint
 
-** Espera-se de todas as histórias o backEnd e o FrontEnd funcionais. **
+**Espera-se de todas as histórias o backEnd e o FrontEnd funcionais.**
 
 ### [US01 - CRUD Atração](https://github.com/DSW-2018-2/Ticketflix/issues/11)
 * **Responsáveis:**  Mariana Mendes e João Pedro Sconetto
