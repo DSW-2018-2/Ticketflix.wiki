@@ -21,6 +21,7 @@
 
 ![Diagrama de Classe (Focado nos Padrões de Projeto)](https://uploaddeimagens.com.br/images/001/734/336/original/Padr%C3%B5es_Diagrama_de_classe.png?1542623161)
 
+[Ampliar a imagem](https://uploaddeimagens.com.br/images/001/734/336/original/Padr%C3%B5es_Diagrama_de_classe.png?1542623161)
 ## 1.2 GRASP 
 
 *Conectar com o que foi feito no projeto
