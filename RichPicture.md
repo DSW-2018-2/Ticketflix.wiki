@@ -25,16 +25,16 @@ Esse RichPicture considera principalmente a visão cinematográfica do uso da ap
 <p align="justify">Com a realização do RichPicture, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
 
 Requisito|Tipo
--|-
-Comprar ingresso|Funcional
-Possuir dois tipos de pagamento (cartão e dinheiro)|Não funcional
-Visualizar programação|Funcional
-Exibir atrações disponíveis|Funcional
-Exibir atrações próximas|Funcional
-Comprar combos da Bomboniere (Cinema)|Funcional
-Realizar login|Funcional
-Plataforma para compra de ingresso de festas, teatro e cinema|Funcional
-Escolher tipo de entrada|Funcional
-Escolher assento (Cinema ou Teatro)|Funcional
-Escolher localização (Festas)|Funcional
+|-|-
+1 | Comprar ingresso|Funcional
+2 | Possuir dois tipos de pagamento (cartão e dinheiro)|Não funcional
+3 | Visualizar programação|Funcional
+4 | Exibir atrações disponíveis|Funcional
+5 | Exibir atrações próximas|Funcional
+6 | Comprar combos da Bomboniere (Cinema)|Funcional
+7 | Realizar login|Funcional
+8 | Plataforma para compra de ingresso de festas, teatro e cinema|Funcional
+9 | Escolher tipo de entrada|Funcional
+10 | Escolher assento (Cinema ou Teatro)|Funcional
+11 | Escolher localização (Festas)|Funcional
 
