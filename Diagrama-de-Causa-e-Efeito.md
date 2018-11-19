@@ -35,15 +35,15 @@ A metodologia adotada consistiu na observação do objetivo principal da aplica�
 Observou-se com o uso dessa técnica alguns requisitos não funcionais que não haviam sido identificados até então, assim, segue abaixo a relação dos mesmos.
 
 Requisito|Tipo
--|-
-Oferecer suporte à acessibilidade | Não funcional
-Oferecer suporte a variados tipos de pagamento |Não funcional
-Oferecer boa navegabilidade | Não funcional
-Possuir design intuitivo | Não funcional
-Possuir cores agradáveis | Não funcional
-Fornecer variedade de estabelecimentos | Não funcional
-Fornecer variedade de atrações | Não funcional
-Ressaltar grandes estreias | Não funcional
+|-|-
+1 | Oferecer suporte à acessibilidade | Não funcional
+2 | Oferecer suporte a variados tipos de pagamento |Não funcional
+3 | Oferecer boa navegabilidade | Não funcional
+4 | Possuir design intuitivo | Não funcional
+5 | Possuir cores agradáveis | Não funcional
+6 | Fornecer variedade de estabelecimentos | Não funcional
+7 | Fornecer variedade de atrações | Não funcional
+8 | Ressaltar grandes estreias | Não funcional
 
 ### 5. Referências <a name = "referencia"></a>
 
