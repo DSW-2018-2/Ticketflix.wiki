@@ -13,14 +13,16 @@ Sábados: 16h
 
 Seguem abaixo os links para as atas de cada uma das reuniões realizadas pela equipe. 
 
-[Ata da Reunião 1 (20/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1)<br>
-[Ata da Reunião 2 (23/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-2)<br>
-[Ata da Reunião 3 (25/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-3)<br>
-[Ata da Reunião 5 (31/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-5)<br>
-[Ata da Reunião 6 (04/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-6)<br>
-[Ata da Reunião 7 (11/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-7)<br>
-[Ata da Reunião 8 (18/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-8)<br>
-[Ata da Reunião 9 (25/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-9)<br>
-[Ata da Reunião 10 (30/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10)<br>
-[Ata da Reunião 11 (06/11/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-11)<br>
-[Ata da Reunião 12 (13/11/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-12)<br>
+| Reunião | Overview | Link | 
+| -- | -- | -- |
+| 1 | Divisão de atividades : documento de Visão, léxicos, protótipo, git Community. | [Ata 20/08/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1) |
+| 2 |  | [Ata da Reunião 2 (23/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-2) |
+| 3 |  | [Ata da Reunião 3 (25/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-3) |
+| 4 |  | [Ata da Reunião 5 (31/08/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-5) |
+| 5 |  | [Ata da Reunião 6 (04/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-6) |
+| 6 |  | [Ata da Reunião 7 (11/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-7) |
+| 7 |  | [Ata da Reunião 8 (18/09/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-8) |
+| 8 |  | [Ata da Reunião 9 (25/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-9) |
+| 9 |  | [Ata da Reunião 10 (30/10/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10)|
+| 10 |  | [Ata da Reunião 11 (06/11/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-11) |
+| 11 |  | [Ata da Reunião 12 (13/11/2018)](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-12) |
