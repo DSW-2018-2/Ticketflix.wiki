@@ -8,6 +8,7 @@
 |11/11/2018 | 0.1.2 | Adicionando a justificativa dos padrões de projeto (Decorator e Adapter) | Mariana e João Pedro Sconetto |
 |13/11/2018 | 0.1.3 | Adicionando justificativa do padrão de projeto (composite) e identificação inicial de GRASPS | Adrianne Alves |
 |19/11/2018 | 0.1.4 | Adicionando a imagem do diagrama de classe (focado nos projetos) | Mariana Mendes |
+|19/11/2018 | 0.1.5 | Adicionando imagens dos padrões | Maria Luiza |
 
 ## 1.1 Padrões de Projeto
 
@@ -32,6 +33,9 @@
 
 ## 1.1.4 Composite <a name = "composite"></a>
 ![Composite ](https://uploaddeimagens.com.br/images/001/734/873/original/composite.png?1542642307)
+
+## 1.1.5 Diagrama de classe
+![Diagrama](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
 
 ## 1.2 GRASP 
 
