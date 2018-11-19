@@ -7,6 +7,7 @@
 |10/11/2018 | 0.1.1 | Adicionando a justificativa dos padrões de projeto (Strategy, Template Method e Facade) utilizados | Maria Luiza |
 |11/11/2018 | 0.1.2 | Adicionando a justificativa dos padrões de projeto (Decorator e Adapter) | Mariana e João Pedro Sconetto |
 |13/11/2018 | 0.1.3 | Adicionando justificativa do padrão de projeto (composite) e identificação inicial de GRASPS | Adrianne Alves |
+|19/11/2018 | 0.1.4 | Adicionando a imagem do diagrama de classe (focado nos projetos) | Mariana Mendes |
 
 ## 1.1 Padrões de Projeto
 
