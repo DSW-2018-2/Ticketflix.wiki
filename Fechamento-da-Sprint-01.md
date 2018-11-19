@@ -1,9 +1,11 @@
-# Revisão da Sprint 01
+## Histórico de revisão
 
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Mariana Mendes | 13/11/2018 | Criação do Documento e Adição do Resumo da Sprint |
 | Adrianne Alves | 19/11/2018 | Reestruturação e adição da justificativa | 
+
+# Revisão da Sprint 01
 
 # Sumário
 
