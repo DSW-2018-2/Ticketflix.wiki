@@ -51,7 +51,7 @@ O Scrum ainda emprega algumas práticas de planejamento e avaliação da Sprint:
 * **Sprint Retrospective:** ou restrospectiva da Sprint, fornece a oportunidade ao time de destacar os pontos fortes e fracos daquela Sprint.</p>
 
 ### 2.2. Recursos Incorporados
-* Scrum Master
+* **Scrum Master**
 * Product Backlog
 * Sprint Backlog
 * Sprint
@@ -59,6 +59,8 @@ O Scrum ainda emprega algumas práticas de planejamento e avaliação da Sprint:
 * Sprint Review Meeting
 * Resultados da Sprint
 * Daily Meeting
+
+OBS: O papel de Scrum Master foi adaptado ao contexto nossa equipe e do trabalho. Ao invés de associar esse papel à apenas um membro, foi definido que todos poderiam exercer esse papel e que tudo seria conversado e definido em equipe. 
 
 ### 2.3. Justificativa
 * É uma metodologia que preza por entregas contínuas e incrementais que agregam valor e qualidade ao produto e aumentam a produtividade do Development Team;
