@@ -3,6 +3,7 @@
 |---|---|---|---|
 |Adrianne Alves |21/09/2018| Iniciação do documento |0.0.1|
 |Adrianne Alves |21/09/2018| Descrição do plano de elicitação |0.0.2|
+|Maria Luiza |20/11/2018| Acrescentando protótipo no plano |0.0.3|
 
 ## Índice Analítico 
 
@@ -29,3 +30,4 @@ As categorias a serem utilizadas englobam 3 níveis de priorização sendo eles:
 * [Storytelling](https://github.com/DSW-2018-2/Ticketflix/wiki/Storytelling)
 * [Questionários](https://github.com/DSW-2018-2/Ticketflix/wiki/Question%C3%A1rios)
 * [MoSCoW](https://github.com/DSW-2018-2/Ticketflix/wiki/Moscow)
+* [Protótipo](https://github.com/DSW-2018-2/Ticketflix/wiki/Prot%C3%B3tipo)
