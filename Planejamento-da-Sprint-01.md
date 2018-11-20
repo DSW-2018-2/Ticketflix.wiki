@@ -19,7 +19,6 @@
 ## Introdução
 Essa sprint tem como objetivo iniciar o desenvolvimento da aplicação, finalizando o backEnd dos casos de uso de histórias para que na próxima sprint seja possível desenvolver a lógica principal da aplicação, relativa à obtenção de ingressos, por exemplo. Deve-se salientar que no ponto de atraso em que se encontra o projeto, alguns rituais do scrum tem sido negligenciados por parte de alguns membros, entretanto, a prática dos pareamentos traz uma maior facilidade na passagem de conhecimento e comunicação da equipe. 
 
-Histórias Alocadas para a Sprint
 ## Overview
 
 | História | É Dívida Técnica? |
@@ -29,7 +28,7 @@ Histórias Alocadas para a Sprint
 | US03 - CRUD Sessão | :x: |
 | US04 - CRUD Bomboniere | :x: |
 
-## 4. Backlog da Sprint
+## Backlog da Sprint
 
 **Espera-se de todas as histórias o backEnd e o FrontEnd funcionais.**
 
