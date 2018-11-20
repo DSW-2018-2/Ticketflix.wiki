@@ -14,7 +14,7 @@
 
 **Duração:** 7 dias
 
-**Total de Pontos Planejados: A equipe não adotou a pontuação das histórias devido ao curto prazo de desenvolvimento, além disso, não foram designados os papéis relativos ao scrum, de modo que não existe a figura de scrum master ou P.O.**
+**Total de Pontos Planejados: A equipe não adotou a pontuação das histórias devido ao curto prazo de desenvolvimento, além disso, não foram designados os papéis relativos ao scrum, de modo que não existe a figura de scrum master ou P.O. O motivo pelo qual não há um papel definido do scrum master está explicado [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Abordagem)**
 
 ## Introdução
 Essa sprint tem como objetivo iniciar o desenvolvimento da aplicação, finalizando o backEnd dos casos de uso de histórias para que na próxima sprint seja possível desenvolver a lógica principal da aplicação, relativa à obtenção de ingressos, por exemplo. Deve-se salientar que no ponto de atraso em que se encontra o projeto, alguns rituais do scrum tem sido negligenciados por parte de alguns membros, entretanto, a prática dos pareamentos traz uma maior facilidade na passagem de conhecimento e comunicação da equipe. 
