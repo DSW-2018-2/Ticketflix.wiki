@@ -9,6 +9,7 @@
 |13/11/2018 | 0.1.3 | Adicionando justificativa do padrão de projeto (composite) e identificação inicial de GRASPS | Adrianne Alves |
 |19/11/2018 | 0.1.4 | Adicionando a imagem do diagrama de classe (focado nos projetos) | Mariana Mendes |
 |19/11/2018 | 0.1.5 | Adicionando imagens dos padrões | Maria Luiza |
+|20/11/2018 | 0.1.6 | Adicionando justificativa dos padrão de projeto (observer) | Maria Luiza |
 
 ## 1.1 Padrões de Projeto
 
@@ -21,6 +22,7 @@
 | Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
 | [Composite](#composite) | O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.| A classe PRODUCT como leaf e a classe COMBO como composite. 
 | Facade | O django utiliza de roteamento de urls centralizados em uma fachada no arquivo urls.py (uma facade por app e uma geral do projeto). As requisições são centralizadas pelo servidor Django que chama a classe view mapeada para o padrão de URL. | Arquivos urls.py |
+| Observer | O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a classe Payment é o observador, a qual notifica a classe Purchase quando há algum pagamento realizado, para que a compra seja de fato realizada.  | A classe Purchase é o Subject que atualiza o status do pagamento e a classe Payment que notifica quando um pagamento for realizado |
 
 ## 1.1.1 Decorator<a name = "decorator"></a>
 ![Decorator](https://uploaddeimagens.com.br/images/001/734/825/original/Decorator.png?1542641075)
