@@ -17,7 +17,7 @@ __Duração__: 7 dias
 
 __Membros presentes__: Todos
 
-**Total de Pontos Planejados: A equipe não adotou a pontuação das estórias devido ao curto prazo de desenvolvimento, além disso, não foram designados os papéis relativos ao scrum, de modo que não existe a figura de scrum master ou P.O.**
+**Total de Pontos Planejados: A equipe não adotou a pontuação das estórias devido ao curto prazo de desenvolvimento, além disso, não foram designados os papéis relativos ao scrum, de modo que não existe a figura de scrum master ou P.O. O motivo pelo qual não teve um papel definido do scrum master está definido [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Abordagem).**
 
 ## Introdução
 Essa sprint tem como objetivo finalizar os débitos técnicos, implementar outras estórias importantes(aqueles que possuem padrão de projeto), além de refatorar alguns documentos e documentar o framework e sua reutilização.
