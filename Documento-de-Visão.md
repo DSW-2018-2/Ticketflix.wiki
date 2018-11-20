@@ -62,7 +62,7 @@ A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido e qu
 |Nome|Descrição|Responsabilidades|
 |--|--|--|
 |Equipe de planejamento e desenvolvimento|Estudantes da disciplina de Arquitetura e Desenho de Software|- Levantar os requisitos da aplicação<br>- Realizar o planejamento do projeto<br>- Desenvolver o sistema|
-|Consultora|Professora Milene|- Avaliar o projeto e sua execução|
+|Consultora|Professora Milene|- Avaliar/guiar o projeto e sua execução|
 
 ### 3.2 Resumo dos Usuários	
 
