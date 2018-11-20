@@ -4,6 +4,7 @@
 | -- | -- | -- |
 | Mariana Mendes | 13/11/2018 | Criação do Documento e Adição do Resumo da Sprint 
 | Mariana Mendes | 20/11/2018 | Restruturação e adição de eventuais explicações 
+| Adrianne Alves | 20/11/2018 | Atualização da justificativa sobre a ausência dos pontos planejados e introdução 
 
 ## 1. Planejamento da Sprint 02
 
@@ -15,12 +16,10 @@ __Data de Término__: 20/11/2018
 
 __Duração__: 7 dias
 
-__Membros presentes__: Todos
-
-**Total de Pontos Planejados: A equipe não adotou a pontuação das estórias devido ao curto prazo de desenvolvimento, além disso, não foram designados os papéis relativos ao scrum, de modo que não existe a figura de scrum master ou P.O. O motivo pelo qual não teve um papel definido do scrum master está definido [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Abordagem).**
+**Total de Pontos Planejados: Como relatado anteriormente, a equipe prosseguiu com o desenvolvimento sem realizar a pontuação das estórias, devido ao curto prazo de desenvolvimento. Além disso, prosseguiu-se sem a adoção dos papéis relativos ao scrum, o motivo da ausência do papel de scrum master está definido [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Abordagem).**
 
 ## Introdução
-Essa sprint tem como objetivo finalizar os débitos técnicos, implementar outras estórias importantes(aqueles que possuem padrão de projeto), além de refatorar alguns documentos e documentar o framework e sua reutilização.
+Essa sprint tem como objetivo finalizar os débitos técnicos oriundos da sprint anterior, cuja justificativa encontra-se na [revisão da sprint](https://github.com/DSW-2018-2/Ticketflix/wiki/Fechamento-da-Sprint-01), implementar as estórias chave do sistema, priorizando as que possuem padrão de projeto para que seja possível praticar o conteúdo abordado na disciplina de desenho. Além disso, pretende-se realizar a refatoração dos documentos e relatar o framework e aspectos de reutilização incorporados.
 Com a experiência adquirida na sprint passada, essa deve fluir um pouco mais tranquila apesar da quantidade tarefas.
 
 ## Overview
@@ -56,7 +55,10 @@ Com a experiência adquirida na sprint passada, essa deve fluir um pouco mais tr
 * **Responsáveis:** Adrianne Alves, Andrew Lucas e Maria Luiza
 ### Pagamento
 * **Responsáveis:** Diego França e João Pedro Pereira
-### Atualizar os documentos e criar o documento de framework e reutilização
+
+## Tarefas adicionais
+
+#### Atualizar os documentos e criar o documento de framework e reutilização
 * **Responsáveis:** Todos
 
 
