@@ -23,7 +23,7 @@
 - [Padrão de Projeto](https://github.com/DSW-2018-2/Ticketflix/wiki/Padr%C3%B5es-de-Projeto)
 ### Dinâmica V
 - [Framework e Reutilização](https://github.com/DSW-2018-2/Ticketflix/wiki/Framework-e-Reutiliza%C3%A7%C3%A3o)
-- [Licença de Uso](https://github.com/DSW-2018-2/Ticketflix/blob/develop/LICENSE)
+- [Licença de Uso](https://github.com/DSW-2018-2/Ticketflix/wiki/Licen%C3%A7a-de-Uso)
 ### Planejamento da Sprint
 - [Sprint 1](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-01)
 - [Sprint 2](https://github.com/DSW-2018-2/Ticketflix/wiki/Planejamento-da-Sprint-02)
