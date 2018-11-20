@@ -3,10 +3,11 @@
 |Nome | Data | Descrição
 | -- | -- | -- |
 | Mariana Mendes | 13/11/2018 | Criação do Documento e Adição do Resumo da Sprint 
+| Mariana Mendes | 20/11/2018 | Restruturação e adição de eventuais explicações 
 
-## 1. Resumo da Sprint:
+## 1. Planejamento da Sprint 02
 
-__Número da sprint__: 01
+__Número da sprint__: 02
 
 __Data de início__: 13/11/2018
 
