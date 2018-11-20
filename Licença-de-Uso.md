@@ -13,15 +13,6 @@ O software constante nesse repositório utiliza essa licença, que pode ser cons
 | É permitido distribuir o software | |
 | É possível conceder sublicenças (modificar e distribuir o software a terceiros)| |
 
-Responsabilidades assegurada
-O software é distribuído sem garantia.
-Autor e licença não podem ser responsabilizados por possíveis perdas ou danos pelo uso do software.
-Utilização
-Devemos criar uma arquivo LICENSE e nele incluir o texto referente a licença MIT, atentando ao fato de incluir as duas informações necessárias, sendo:
-Ano
-Nome completo do titular da licença.
-
-
 #### Histórico de revisão
 
 |Nome | Data | Descrição
