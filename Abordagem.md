@@ -60,7 +60,7 @@ O Scrum ainda emprega algumas práticas de planejamento e avaliação da Sprint:
 * Resultados da Sprint
 * Daily Meeting
 
-OBS: O papel de Scrum Master foi adaptado ao contexto nossa equipe e do trabalho. Ao invés de associar esse papel à apenas um membro, foi definido que todos poderiam exercer esse papel e que tudo seria conversado e definido em equipe. 
+**OBS**: O papel de Scrum Master foi adaptado ao contexto da nossa equipe e do trabalho. Ao invés de associar esse papel à apenas um membro, foi definido que todos poderiam exercer esse papel e que tudo seria conversado e definido em equipe. 
 
 ### 2.3. Justificativa
 * É uma metodologia que preza por entregas contínuas e incrementais que agregam valor e qualidade ao produto e aumentam a produtividade do Development Team;
