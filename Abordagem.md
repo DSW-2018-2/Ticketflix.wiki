@@ -7,7 +7,7 @@
 |João Pedro Sconetto|25/08/2018|Adição e definição do componente relacionado ao kanban, e confecção dos tópicos de XP|0.0.4|
 |Mariana de Souza Mendes|25/08/2018|Adição e definição do componente relacionado ao RUP|0.0.5|
 |Diego França|25/08/2018|Revisão do texto|0.0.6|
-
+|Mariana de Souza Mendes|20/11/2018|Correção de português e adiciona uma justificativa ao papel de scrum|0.0.6|
 
 
 ## Sumário
