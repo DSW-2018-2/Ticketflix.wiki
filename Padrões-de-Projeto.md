@@ -22,7 +22,7 @@
 | Adapter | O padrão Adapter foi aplicado na classe AccountAdapter e SocialAccountAdapter para facilitar na hora de acessar o Ticketflix. O Ticketflix identifica como o usuário deseja acessar o sistema e se adapta a ele. | ACCOUNTADAPTER e SOCIALACCOUNTADAPTER
 | [Composite](#composite) | O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.| A classe PRODUCT como leaf e a classe COMBO como composite. | Foi realizado uma adaptação no Composite, devido a limitação da tecnologia utilizada que não aceita um relacionamento com a classe abstrata, então a composição foi realizada com a própria leaf
 | Facade | O django utiliza de roteamento de urls centralizados em uma fachada no arquivo urls.py (uma facade por app e uma geral do projeto). As requisições são centralizadas pelo servidor Django que chama a classe view mapeada para o padrão de URL. | Arquivos urls.py |
-| Observer | O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a classe Payment é o observador, a qual notifica a classe Purchase quando há algum pagamento realizado, para que a compra seja de fato realizada.  | PURCHASE (Subject) e <br /> PAYMENT(Observer) | Foi feita uma adaptação no Observer, pois a classe PAYMENT fica observando a própria classe para notificar a PURCHASE quando o pagamento for realizado, para que ela atualize o status de pagamento e de fato finalize a compra
+| [Observer](#observer) | O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a classe Payment é o observador, a qual notifica a classe Purchase quando há algum pagamento realizado, para que a compra seja de fato realizada.  | PURCHASE (Subject) e <br /> PAYMENT(Observer) | Foi feita uma adaptação no Observer, pois a classe PAYMENT fica observando a própria classe para notificar a PURCHASE quando o pagamento for realizado, para que ela atualize o status de pagamento e de fato finalize a compra
 
 ## 1.1.1 Decorator<a name = "decorator"></a>
 ![Decorator](https://uploaddeimagens.com.br/images/001/734/825/original/Decorator.png?1542641075)
@@ -36,7 +36,10 @@
 ## 1.1.4 Composite <a name = "composite"></a>
 ![Composite ](https://uploaddeimagens.com.br/images/001/734/873/original/composite.png?1542642307)
 
-## 1.1.5 Diagrama de classe
+## 1.1.5 Observer <a name = "observer"></a>
+![Observer](https://uploaddeimagens.com.br/images/001/737/960/original/observer.png?1542759248)
+
+## 1.1.6 Diagrama de classe
 ![Diagrama](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
 
 ## 1.2 GRASP 
