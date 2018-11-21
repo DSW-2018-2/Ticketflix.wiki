@@ -12,9 +12,9 @@ __Número da sprint__: 02
 
 __Data de início__: 13/11/2018
 
-__Data de Término__: 20/11/2018
+__Data de Término__: 23/11/2018
 
-__Duração__: 7 dias
+__Duração__: 10 dias
 
 **Total de Pontos Planejados: Como relatado anteriormente, a equipe prosseguiu com o desenvolvimento sem realizar a pontuação das estórias, devido ao curto prazo de desenvolvimento. Além disso, prosseguiu-se sem a adoção dos papéis relativos ao scrum, o motivo da ausência do papel de scrum master está definido [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Abordagem).**
 
