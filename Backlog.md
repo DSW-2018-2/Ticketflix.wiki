@@ -3,6 +3,7 @@
 | -- | -- | -- |
 | Adrianne Alves | 29/10/2018 | Criação do Documento e adição de introdução, propósito, escopo, objetivos e metodologia
 | Mariana Mendes | 06/11/2018 | Adição do link do backlog do produto
+| Maria Luiza | 20/11/2018 | Adição das imagens
 
 ## Sumário <a name = "indicebacklog"></a>
   - 1 [Introdução](#introducao)
@@ -35,6 +36,12 @@ Primeiramente, foi necessário recolher os requisitos obtidos a partir de todas 
 ## 4 Product Backlog <a name="backlog"></a>
 
 O Product Backlog pode ser acessado através desse link: https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing
+
+### 4.1 Product Backlog (Implementado)
+![ProductBacklogImplementado](https://uploaddeimagens.com.br/images/001/737/942/original/backlog_P.png?1542758493)
+
+### 4.2 Product Backlog (Para próximas iterações)
+![ProductBacklogProximo](https://uploaddeimagens.com.br/images/001/737/952/original/backlog_F.png?1542758864)
 
 ## 5 Referências <a name="questionarioReferencias"></a>
 
