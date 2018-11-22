@@ -14,34 +14,59 @@
 |18/09/2018|0.0.7| Descrição do diagrama de classes | Adrianne Alves |
 |19/09/2018|0.0.8| Descrição do NFR Framework | João Pereira |
 |25/09/2018|0.0.9| Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
-|25/09/2018|0.1.0| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
-|15/11/2018|0.2.0| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
+|25/09/2018|0.1| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
+|15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
+|22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
+
+## Índice Analítico 
+
+  * 1 [Introdução](#introducao)
+    * 1.1 [Finalidade](#finalidade)
+    * 1.2 [Escopo](#escopo)
+    * 1.3 [Metodologia](#metodologia)
+    * 1.4 [Definições, acrônimos e abreviações](#definicoes)
+  * 2 [Representação Arquiteturals](#representacao)
+    * 2.1 [MVC](#mvc)
+    * 2.2 [MTV](#mtv)
+  * 3 [Padrões de Projeto](#padroes)
+  * 4 [Requisitos e Restrições Arquiteturais](#requisitos)
+  * 4.1 [TicketFlix](#ticketflix)
+  * 5 [Visão Lógica](#visaologica)
+    * 5.1 [Visão Geral:  Pacotes e Camadas](#pacotes)
+    * 5.2 [Diagrama Lógico: Base de dados TicketFlix](#base)
+    * 5.3 [Visão Geral:  Classes](#classes)
+    * 5.4 [Visão Geral:  Requisitos não-funcionais](#naofuncional)
+  * 6 [Referências](#referencias)
 
 
-## 1: Introdução
+## 1: Introdução <a name="introducao"></a>
 
-### 1.1	Finalidade
+### 1.1	Finalidade <a name="finalidade"></a>
 
 Este documento tem como finalidade apresentar uma visão geral da arquitetura que será usada no desenvolvimento do projeto e permitir um maior entendimento do sistema Ticketflix e de como ele irá se comportar e se comunicar com as outras aplicações que compõem o projeto. Com o maior detalhamento da arquitetura, espera-se deixar explícitas as decisões arquiteturais feitas pela equipe.
 
-### 1.2	Escopo
+### 1.2	Escopo <a name="escopo"></a>
 
-Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem serviços de shows, espetetáculos, apresentações, filmes e etc, onde será possível gerenciar a venda, reserva e demais serviços correlacionados a ingressos para tais atrações. Será levantado, também, a construção de um subsistema de gerenciamento de bomboniere/lanchonete para vendas de item de consumação para clientes. Este documento apresentará toda a parte arquitetural para a confecção do software Ticketflix, a fim de tornar claras as características arquiteturais do projeto.
+Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem serviços de shows, espetáculos, apresentações, filmes e etc, onde será possível gerenciar a venda, reserva e demais serviços correlacionados a ingressos para tais atrações. Será levantado, também, a construção de um subsistema de gerenciamento de bomboniere/lanchonete para vendas de item de consumação para clientes. Este documento apresentará toda a parte arquitetural para a confecção do software Ticketflix, a fim de tornar claras as características arquiteturais do projeto.
 
-### 1.3	Definições, acrônimos e abreviações
+### 1.3 Metodologia <a name="metodologia"></a>
+
+Para a elaboração desse arquivo, houve a divisão por artefato necessário para descrição da arquitetura do projeto. A primeira coisa feita 
+
+### 1.4	Definições, acrônimos e abreviações  <a name="definicoes"></a>
 
 | Abreviação | Definição |
 |--------|------|
 |UnB|Universidade de Brasília|
 |DSW|Desenho de Software|
 
-## 2: Representação Arquitetural
+## 2 Representação Arquitetural <a name="representacao"></a>
 
 A arquitetura utilizada no projeto será, essencialmente, a arquitetura providenciada pelo _framework_ de desenvolvimento _web_ **Django**, construído em torno do conceito de **_MVC_** (Model View Controller).<br> 
 Com o advento da Internet, o conceito citado vem crescendo exponencialmente, isso porque tem sido visto como a melhor maneira de desenhar aplicações do tipo cliente-servidor. A grande maioria dos _frameworks_ de desenvolvimento _web_ da atualidade é baseada nele.<br>
 O Django utiliza o conceito de _MVC_ fazendo uma adaptação do mesmo e criando o que é chamado de _MTV_ (Model Template View). Tais conceitos serão apresentados nas seguintes seções.
 
-### 2.1 _MVC_
+### 2.1 _MVC_ <a name="mvc"></a>
 
 O funcionamento do _MVC_ está representado na figura a seguir:
 
@@ -53,7 +78,7 @@ O funcionamento do _MVC_ está representado na figura a seguir:
 
 * **Controller (C\):** É a camada intermediária, que controla o fluxo de informações entre a View e a Model. É nela que as requisições de usuários são recebidas e tratadas para que a comunicação entre as duas camadas presentes na extremidades da aplicação seja feita de maneira correta.
 
-### 2.2 _MTV_
+### 2.2 _MTV_ <a name="mtv"></a>
 O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de implementação denominada o padrão MTV (Model - Template -View), que é descrito a seguir:
 
 [![MVC](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)
@@ -62,12 +87,12 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 * **Template (T):** No MVC, a camada _Template_ é representada como a View, que é a camada de apresentação. Essa camada contém questões relacionadas à apresentação: como algo deve ser exibido em uma página da Web ou outro tipo de documento.
 * **View (V):** No MVC, a camada _View_ é a Controller, que controla o fluxo das informações. Essa camada contém a lógica que representa o intermédio entre a Model e a camada Template.
 
-## 3: Padrões de Projeto
+## 3: Padrões de Projeto <a name="padroes"></a>
 
 Os Padrões de Projeto e os GRASPS podem ser acessados [aqui](https://github.com/DSW-2018-2/Ticketflix/wiki/Padr%C3%B5es-de-Projeto)
-## 4:  Requisitos e Restrições Arquiteturais
+## 4:  Requisitos e Restrições Arquiteturais <a name="requisitos"></a>
 
-### 4.1 Ticketflix
+### 4.1 Ticketflix <a name="ticketflix"></a>
 
 | Requisito | Ferramenta/Solução |
 |---|---|
@@ -78,9 +103,9 @@ Os Padrões de Projeto e os GRASPS podem ser acessados [aqui](https://github.com
 |Internacionalização (i18n)|	A aplicação terá suporte aos idiomas: Inglês e Português do Brasil (sendo esta a linguagem padrão).
 
 
-## 5:	Visão Lógica
+## 5:	Visão Lógica <a name="visaologica"></a>
 
-### 5.1	Visão Geral:  Pacotes e Camadas
+### 5.1	Visão Geral:  Pacotes e Camadas <a name="pacotes"></a>
 
 O framework Django organiza os projetos em apps, que são pastas que contêm uma funcionalidade independente do restante da aplicação. Além disso, existem arquivos de configuração e arquivos estáticos globais. A figura a seguir mostra a organização de pastas de um app.
 
@@ -137,7 +162,34 @@ O framework Django organiza os projetos em apps, que são pastas que contêm uma
 
 - **requirements** : organiza todos os pacotes/componentes que a aplicação utiliza em arquivos.
 
-### 5.2	Visão Geral:  Classes
+### 5.2	Diagrama Lógico: Base de dados TicketFlix  <a name="base"></a>
+ 
+Segue abaixo a primeira versão do diagrama lógico da aplicação TicketFlix. 
+
+![](https://github.com/DSW-2018-2/Ticketflix/blob/68eee47a282f04f92b2d5cd79a7b9a2c128ea8be/docs/driagrama_logico.png?raw=true)
+
+* **Tabelas do banco**: Até o momento existem um total de 22 tabelas na base de dados TicketFlix, a partir da qual são persistidos os dados para dar suporte à funcionalidades essenciais do sistema, como por exemplo, o usuário poder selecionar um assento para um ticket a ser adquirido na aplicação. 
+
+    - **django_content_type, django_admin_log, auth_permission, users_user_user_permission, user_user, auth_group_permission, auth_group,user_user_groups ** : Bases relativas à lógica de usuário do sistema.
+
+    - **account_emailconfirmation, account_emailaddress**: Tabelas referentes à emails
+
+    - **spetacle_play** : Tabela para persistência peça.
+
+    - **spetacle_movie** : Tabela para persistência de filme.
+
+    - **spetacle_spetacle**: Tabela para persistência da classe pai espetáculo
+    
+    - **spetacle_show**:  Tabela para persistência dos dados de show
+  
+    - **establishment_establishment**: Tabela para persistência dos dados de estabelecimento
+    
+    - **ticket_ticket**: Tabela para persistência dos dados de ticket
+    
+    - **session_session**: Tabela para persistência de sessão
+    
+
+### 5.3	Visão Geral:  Classes <a name="classes"></a>
 
 O diagrama de classes tem como principal propósito relacionar os tipos modelados no sistema. Geralmente, inclui classe, interface, tipo de dado, restrição de acesso e dependências. Dessa forma, consiste em um importante artefato da UML (Unified Modeling Language) para documentação das classes codificadas ou que serão codificadas em uma aplicação.
 
@@ -187,7 +239,7 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
   - **Purchase é composta por Payment**: Para cada compra deve existir um pagamento.
 
-### 5.3	Visão Geral:  Requisitos não-funcionais
+### 5.4	Visão Geral:  Requisitos não-funcionais <a name="naofuncional"></a>
 
 <div align="justify">O NFR Framework utiliza requisitos não-funcionais tais como segurança, precisão, performance e custo para guiar o processo geral de desenho. Ele oferece uma estrutura para representar e registrar o desenho e o processo de raciocínio em diagramas, chamados de diagramas de interdependência de softgoal (softgoal interdependency graphs - SIGs) e tem como objetivo colocar os requisitos não-funcionais em primeiro lugar na mente do desenvolvedor. Existem vários passos importantes no processo de desenho:</div>
 
@@ -210,6 +262,6 @@ O diagrama de interdependência abaixo representa os requisitos não-funcionais 
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
 
-## Referências
+## 6 Referências <a name="referencias"></a>
 
 CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
