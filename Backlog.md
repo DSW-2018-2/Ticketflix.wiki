@@ -4,6 +4,7 @@
 | Adrianne Alves | 29/10/2018 | Criação do Documento e adição de introdução, propósito, escopo, objetivos e metodologia
 | Mariana Mendes | 06/11/2018 | Adição do link do backlog do produto
 | Maria Luiza | 20/11/2018 | Adição das imagens
+| Adrianne Alves | 22/11/2018 | Atualização do documento 
 
 ## Sumário <a name = "indicebacklog"></a>
   - 1 [Introdução](#introducao)
@@ -14,8 +15,9 @@
   - 4 [Product Backlog](#backlog)
   - 5 [Referências](#questionarioReferencias)
 
-
 ## 1 Introdução <a name="introducao"></a>
+
+A partir de uma baseline de requisitos bem fundamentada, é possível definir um backlog bem estruturado a partir do qual o desenvolvimento pode obter maior sucesso.É importante lembrar, entretanto que o backlog do produto é um artefato scrum constantemente refatorado, devido à volatilidade dos requisitos dos stakeholders, dessa maneira, as diversas modificações podem ser vistas pelo histórico do [drive](https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing).
 
 ## 1.1 Propósito <a name="proposito"></a>
 
@@ -31,17 +33,20 @@ Objetiva-se, para a construção do backlog, utilizar a modelagem de requisitos 
 
 ## 3 Metodologia <a name="metodologia"></a>
 
-Primeiramente, foi necessário recolher os requisitos obtidos a partir de todas as técnicas utilizadas, para consolidar as características que devem estar presentes no software. O resultado disso, foi uma priorização, por meio do Moscow, incluída em uma planilha. Dividiu-se então entre os componentes do grupo todas as funcionalidades relatadas, de modo que cada um tivesse como responsabilidade a elaboração dos critérios de aceitação.  
+Primeiramente, foi necessário recolher os requisitos obtidos a partir de todas as técnicas utilizadas, explicitadas no moscow e previamente priorizadas, para orientar a criação do backlog do produto. A priorização do moscow foi revista por **todos os componentes** da equipe e então foram divididas entre os membros as funcionalidades relatadas. Dessa forma, cada um ficou responsável por escrever a história correspondente e elaboras os critérios de aceitação. A divisão dessa atividade está explicitada na [ata da reunião](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10) correspondente.  
 
 ## 4 Product Backlog <a name="backlog"></a>
+
+Devido ao curto tempo de desenvolvimento da aplicação pela equipe, foi preciso reduzir o escopo da aplicação de maneira a compor as partes principais que poderiam ser entregues até a data estabelecida. Dessa forma, o [backlog original](https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing) foi dividido em dois: O implementado e o constante para iterações futuras. As imagens podem ser visualizadas abaixo. 
 
 O Product Backlog pode ser acessado através desse link: https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing
 
 ### 4.1 Product Backlog (Implementado)
-![ProductBacklogImplementado](https://uploaddeimagens.com.br/images/001/737/942/original/backlog_P.png?1542758493)
+![ProductBacklogImplementado](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/Backlog%20Ticketflix%20-%20Backlog%20Presente-1.png?raw=true)
 
 ### 4.2 Product Backlog (Para próximas iterações)
-![ProductBacklogProximo](https://uploaddeimagens.com.br/images/001/737/952/original/backlog_F.png?1542758864)
+![ProductBacklogProximo](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/Backlog%20Ticketflix%20-%20Backlog%20Futuro-1.png?raw=true)
 
 ## 5 Referências <a name="questionarioReferencias"></a>
 
+ * Desenvolvimento ágil. [Product Backlog](https://www.desenvolvimentoagil.com.br/scrum/product_backlog). 
