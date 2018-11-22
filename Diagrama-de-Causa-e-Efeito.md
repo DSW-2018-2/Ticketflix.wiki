@@ -7,7 +7,7 @@
 ## Índice Analítico 
   - 1 [Diagramas de causa e efeito](#sobre)
   - 2 [Metodologia](#metodologia)
-  - 3 Execução
+  - 3 [Execução](#execucao)
     - 3.1 [Versão 1](#versao1)
     - 3.2 [Versão 2](#versao2)
   - 3 [Requisitos identificados](#requisitos)
@@ -21,7 +21,7 @@ O Diagrama de Causa e Efeito recebe também o nome “Diagrama de Ishikawa ou Fi
 
 A metodologia adotada consistiu na observação do objetivo principal da aplicação a ser desenvolvida, que diz respeito à boa venda de ingressos. Dessa forma, procurou-se a partir desse alvo os aspectos que poderiam atrapalhar o seu alcance. Esses aspectos se relacionam diretamente com características importantes esperadas nos softwares voltados para esse tipo de domínio, como se segue. 
 
-### 3. Execução
+### 3. Execução <a name = "execucao"></a>
 
 ### 3.1 Versão 1 <a name = "versao1"></a>
 
