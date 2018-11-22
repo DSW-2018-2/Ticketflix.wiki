@@ -5,13 +5,12 @@
 | Adrianne Alves |30/08/2018| Atualização de Variedade de atrações | 0.0.2 |
 | João Pedro Sconetto | 22/11/2018 | Pequenas correções no _markdown_ e consolidação | 1.0.0 |
 
-## Índice Analítico
-
+## Índice Analítico 
 1. [Diagramas de causa e efeito](#sobre)
 2. [Metodologia](#metodologia)
 3. [Execução](#execucao)
-3.1  [Versão 1](#versao1)
-3.2  [Versão 2](#versao2)
+   1. [Versão 1](#versao1)
+   2. [Versão 2](#versao2)
 4. [Requisitos identificados](#requisitos)
 5. [Referências](#referencia)
 
