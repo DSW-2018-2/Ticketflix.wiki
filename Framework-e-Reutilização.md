@@ -1,9 +1,10 @@
 ## Histórico de Revisão
 
-| Data | Versão | Descrição | Autores |
+|Autores | Data | Versão | Descrição | 
 | ---  |  ---   |  ---  |  ---  |
-|19/11/2018 | 0.1 | Criação do Documento, introdução | Mariana |
-|20/11/2018 | 0.2 | Complemento da introdução, adição dos frameworks utilizados e início da justificativa | Adrianne Alves |
+| Mariana | 19/11/2018 | Criação do Documento, introdução  | 0.1 | 
+| Adrianne Alves | 20/11/2018 | Complemento da introdução, adição dos frameworks utilizados e início da justificativa | 0.2 | 
+| Andrew Lucas | 22/11/2018 | Complemento de frameworks utilizados  | 0.3 | 
 
 ## Índice Analítico 
   - 1 [Introdução](#introducao)
