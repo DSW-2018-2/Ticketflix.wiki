@@ -17,6 +17,7 @@
 |25/09/2018|0.1| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
 |15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
 |22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
+|22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas |
 
 ## Índice Analítico 
 
@@ -36,6 +37,7 @@
     * 5.2 [Diagrama Lógico: Base de dados TicketFlix](#base)
     * 5.3 [Visão Geral:  Classes](#classes)
     * 5.4 [Visão Geral:  Requisitos não-funcionais](#naofuncional)
+    * 5.4 [Diagrama de sequência](#diagramasequencia)
   * 6 [Referências](#referencias)
 
 
@@ -261,6 +263,10 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 O diagrama de interdependência abaixo representa os requisitos não-funcionais do Ticketflix:
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
+
+### 5.4 Diagrama de sequência
+![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/user_sequence_digram.png?raw=true)
+![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)
 
 ## 6 Referências <a name="referencias"></a>
 
