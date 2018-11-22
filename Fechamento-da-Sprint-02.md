@@ -44,7 +44,7 @@
 - US09 - Carrinho de Compra
     - Foi feito um carrinho de compras onde o usuário adiciona aquilo que deseja comprar do ticketflix.
 
--US10 - Compra
+- US10 - Compra
     - Estória interligada ao carrinho de compras. Aqui o usuário finaliza a sua compra.
 
 ## O que não foi feito e por quê? 
