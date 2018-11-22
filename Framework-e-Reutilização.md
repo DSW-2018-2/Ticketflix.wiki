@@ -44,7 +44,9 @@ Esse pacote pode usar convenções comuns do Django, tais como ter submódulos m
 Assim quando desejar utilizar um módulo existente, basta importa-lo, diminuindo a duplicidade do código, e facilitando o desenvolvimento, pois é possível importar módulos de outros pojetos. 
 
 ### 2.2  Possíveis implementações
-A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, atração, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de atração podem ser facilmente acrescentados.
+A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, atração, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de: atração, pagamento e produtos, os quais podem ser facilmente acrescentados.
+
+![Framework](https://uploaddeimagens.com.br/images/001/740/959/original/FrameworkPadr%C3%B5es_Diagrama_de_classe_%281%29.png?1542921676)
 
 ### 3. Reutilização na TicketFlix
 Cada módulo da aplicação, foi dividida em apps do Django, assim caso seja necessário reutilizar um desses módulos, basta importá-lo, ou caso seja em outro projeto basta copiar a pasta do app para a pasta do atual projeto. Como cada app é uma aplicação isolada, ele irá funcionar da mesma forma em qualquer projeto em que seja acoplado. Por exemplo caso, alguém queira utilizar o módulo de pagamento do ticketflix, basta copiar o app de pagamento e adaptar as formas de pagamento para o seu contexto.
