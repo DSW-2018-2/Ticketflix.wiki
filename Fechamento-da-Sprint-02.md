@@ -18,11 +18,12 @@
 | -------- | :----: |
 | US01 - CRUD Atração | :white_check_mark: | 
 | US04 - CRUD Bomboniere | :white_check_mark: |
-| US06 - Frontend |  |
+| US06 - Frontend | :white_check_mark:  |
 | US07 - Ticket - CRUD | :white_check_mark: |
 | US08 - Linkar sessão com atração | :white_check_mark: |
-| US09 - Carrinho de compras | |
-| US10 - Compra |  |
+| US09 - Carrinho de compras | :white_check_mark: |
+| US10 - Compra | :white_check_mark:  |
+| US11 - Pagamento |  |
 
 ## O que foi feito?  
 
@@ -40,6 +41,11 @@
 - US08 - Linkar sessão com atração
     - Foi feita a ligação entre os dois apps, sessão e atração, pois uma atração tem uma sessão.
 
+- US09 - Carrinho de Compra
+    - Foi feito um carrinho de compras onde o usuário adiciona aquilo que deseja comprar do ticketflix.
+
+-US10 - Compra
+    - Estória interligada ao carrinho de compras. Aqui o usuário finaliza a sua compra.
 
 ## O que não foi feito e por quê? 
 
