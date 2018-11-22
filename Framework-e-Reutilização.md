@@ -5,6 +5,7 @@
 | Mariana | 19/11/2018 | Criação do Documento, introdução  | 0.1 | 
 | Adrianne Alves | 20/11/2018 | Complemento da introdução, adição dos frameworks utilizados e início da justificativa | 0.2 | 
 | Andrew Lucas | 22/11/2018 | Finalizando documento de Framework e Reutilização | 0.3 | 
+| Maria Luiza, Adrianne e Andrew | 22/11/2018 | Adicionando imagem do framework | 0.4 | 
 
 ## Índice Analítico 
   - 1 [Introdução](#introducao)
