@@ -6,27 +6,28 @@
 |Adrianne Alves|22/08/2018| Adição dos Léxicos : Estréia, em cartaz, em breve, lançamento, estreia, em cartaz, em breve, lançamento, pré-estreia, combo, bomboniere, bilheteria e carrinho. |0.0.2|
 |Diego França|24/08/2018| Adição dos Léxicos : Cliente, totem, gênero, duração, ator, diretor, assento, programação, 2D, 3D, localização, preço, direito autoral, formas de pagamento, data de lançamento, cinema. |0.0.3|
 |Adrianne Alves|22/11/2018| Adição de explicação sobre léxico e metodologia utilizada para elaboração |0.0.4|
+|João Pedro Sconetto|22/11/2018|Correções para entrega do Léxico|1.0.0|
 
 ## Índice Analítico 
 
   * 1 [Sobre Léxicos](#lexico)
-    * 1.1 [Metodologia](#metodologia)
+    * 1.1. [Metodologia](#metodologia)
   * 2 [Léxicos elaborados](#lexicos)
   * 3 [Referências](#referencias)
 
-### 1 Sobre Léxicos
+### 1. Sobre Léxicos
 
-O léxico consiste em um tipo de notação que usa a descrição de termos, de um determinado domínio, em uma estrutura  chamada de de LAL – Léxico Ampliado da Linguagem. O objetivo principal consiste em identificar palavras ou termos específicos de uma aplicação. De maneira geral, as palavras ou símbolos são descritos em termos de noção e impacto. 
+O Léxico consiste em um tipo de notação que usa a descrição de termos, de um determinado domínio, em uma estrutura  chamada de de LAL – Léxico Ampliado da Linguagem. O objetivo principal consiste em identificar palavras ou termos específicos de uma aplicação. De maneira geral, as palavras ou símbolos são descritos em termos de noção e impacto. 
 
-Na elaboração de cada léxico, a noção consiste no significado ou denotação do que está sendo descrito e o impacto relaciona o efeito, modo de uso ou ocorrência deste na aplicação. É importante salientar que um léxico pode ser de três tipos : verbo, objeto ou estado o que influencia diretamente na definição da noção e impacto do mesmo. É importante dizer que podem haver sinônimos para um léxico, que deve ser mostrado para orientar o leitor. 
+Na elaboração de cada léxico, a noção consiste no significado ou denotação do que está sendo descrito e o impacto relaciona o efeito, modo de uso ou ocorrência deste na aplicação. É importante salientar que um léxico pode ser de três tipos: Verbo, Objeto ou Estado, o que influencia diretamente na definição da noção e impacto do mesmo. É importante dizer, também, que podem haver sinônimos para um léxico, que deve ser mostrado para orientar o leitor. 
 
-Em um léxico do tipo verbo, a noção representa quem, quando e o que está envolvido na ocorrência da ação do mesmo, e o impacto, o que essa ação provoca no sistema. Para objetos, tem-se como noção a definição do objeto e os demais que se relacionam com ele e no impacto, as ações que ele pode sofrer. Por fim, para léxicos que representam estados coloca-se na noção o que significa e o que acontece para que esse estado seja alcançado e em impacto a relação das ações e mudanças que podem ocorrer com obtenção desse status.
+Em um léxico do tipo Verbo, a noção representa quem, quando e o que está envolvido na ocorrência da ação do mesmo, e o impacto que essa ação provoca no sistema. Para Objetos, tem-se como noção a definição do objeto e os demais que se relacionam com ele e no impacto, as ações que ele pode sofrer. Por fim, para léxicos que representam Estados coloca-se na noção o que significa e o que acontece para que esse estado seja alcançado e em impacto a relação das ações e mudanças que podem ocorrer com obtenção desse status.
 
-### 1.1 Metodologia
+### 1.1. Metodologia
 
-Os membros [alocados](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1) para essa atividade foram **Adrianne e Diego**. Inicialmente, foi feito um levantamento, com a participação dos **demais membros da equipe** dos termos mais utilizados no domínio da aplicação, para isso, com a definição de três tipos de estabelecimentos principais (teatro, cinema e casas de show) foram realizadas pesquisas sobre o tema. Com a relação dos 35 termos levantados foram elaborados os léxicos apresentados a seguir. 
+Os membros [alocados](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1) para essa atividade foram **Adrianne Alves e Diego Barbosa**. Inicialmente, foi feito um levantamento, com a participação dos **demais membros da equipe** dos termos mais utilizados no domínio da aplicação, para isso, com a definição de três tipos de estabelecimentos principais (Teatro, Cinema e Casas de Show) foram realizadas pesquisas sobre o tema. Com a relação dos 35 termos levantados foram elaborados os léxicos apresentados a seguir. 
 
-### 2 Léxicos elaborados.
+### 2. Léxicos elaborados.
 
 Foram elaborados 35 léxicos sobre os termos principais do domínio. Em casos de dúvidas, é possível acessá-los pelo índice abaixo, conforme a classificação em ordem alfabética. 
 
