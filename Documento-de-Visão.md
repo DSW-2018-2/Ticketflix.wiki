@@ -30,7 +30,7 @@
 
 ## Metodologia
 
-Para a elaboração deste documento foram alocados dois membros da equipe, o **João e o Andrew**, como exposto na [ata](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1). O primeiro passo consistiu em definir, conforme as definições da FUNPAR acerca desse documento. Os tópicos principais englobam o posicionamento, problema, envolvidos, usuários e suas necessidades, além das perspectivas e requisitos iniciais. 
+Para a elaboração deste documento foram alocados dois membros da equipe, o **João Pereira e o Andrew**, como exposto na [ata](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1). O primeiro passo consistiu em definir, conforme as definições da FUNPAR acerca desse documento. Os tópicos principais englobam o posicionamento, problema, envolvidos, usuários e suas necessidades, além das perspectivas e requisitos iniciais. 
 
 A base para esse exercício consistiu principalmente no documento 5w2h e discussões entre os membros do grupo. O resultado dessa atividade está apresentado nos tópicos abaixos.
 
