@@ -5,11 +5,12 @@
 |Natália|23/08/2018|Tela de cadastrar filme, programação e compra|0.0.2|
 |Andrew Lucas|21/09/2018|Atualização dos requisitos levantados|0.0.3|
 |Adrianne Alves|22/11/2018| Adição da metodologia |0.0.4|
+|João Pedro Sconetto|22/11/2018|Correções para a entrega da primeira versão|1.0.0|
 
 ## Sumário
-1. [Home](#1-home)
+1. [_Home_](#1-home)
 2. [Cadastrar Usuário](#2-cadastrar-usuário)<br/>
-3. [Login](#3-login)<br/>
+3. [_Login_](#3-login)<br/>
 4. [Programação](#4-programação)<br/>
 5. [Cadastrar filme](#5-cadastrar-filme)<br />
 6. [Compra](#6-compra)<br />
@@ -17,15 +18,15 @@
 
 ## Metodologia 
 
-A dupla responsável pelo desenvolvimento do protótipo foi **Maria Luiza e Natália**. Inicialmente, elas reuniram os requisitos já colocados e definiram um design base a ser adotado na plataforma. Então, foram escolhidas as telas iniciais a serem definidas no protótipo, sendo elas: Home, Cadastro de Usuário, Login, Programação, cadastro de filme e compra. Tendo sido feitas, notou-se a descoberta de novos requisitos, relatados no final do documento pelo membro do time, **Andrew**. Ao longo das reuniões **todos os membros da equipe** validaram o protótipo e ofereceram sugestões para desenvolvimento.
+A dupla responsável pelo desenvolvimento do protótipo foi **Maria Luiza e Natália Rodrigues**. Inicialmente, elas reuniram os requisitos já colocados e definiram um _design_ base a ser adotado na plataforma. Então, foram escolhidas as telas iniciais a serem definidas no protótipo, sendo elas: _Home_, Cadastro de Usuário, _Login_, Programação, Cadastro de Filme e Compra. Tendo sido feitas, notou-se a descoberta de novos requisitos, relatados no final do documento pelo membro do time, **Andrew Lucas**. Ao longo das reuniões **todos os membros da equipe** validaram o protótipo e ofereceram sugestões para desenvolvimento.
 
-# 1. Home
+# 1. _Home_
 ![](https://uploaddeimagens.com.br/images/001/575/200/original/Home.png?1535065663)
 
 # 2. Cadastrar Usuário
 ![](https://uploaddeimagens.com.br/images/001/575/204/original/Cadastro_de_Usu%C3%A1rio.png?1535065757)
 
-# 3. Login
+# 3. _Login_
 ![](https://uploaddeimagens.com.br/images/001/575/198/original/Login.png?1535065635)
 
 # 4. Programação
