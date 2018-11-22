@@ -1,12 +1,13 @@
 ## Histórico de Versões
-|Nome | Data | Descrição
-| -- | -- | -- |
-| Adrianne Alves | 21/09/2018 | Criação do Documento
-| Adrianne Alves | 29/10/2018 | Adição da estrutura básica e priorização inicial
-| João Pedro Pereira | 03/11/2018 | Inclusão do requisito 46
-| Natália Rodrigues | 03/11/2018 | Atualização da priorização de requisitos
-| João Pedro Pereira | 04/11/2018 | Desmembramento do requisito 46 nos requisitos 46 e 47 e inclusão dos requisitos 48 e 49
-| Adrianne Alves | 22/11/2018 | Atualização da metodologia
+|Nome | Data | Descrição | Versão
+| -- | -- | -- | -- |
+| Adrianne Alves | 21/09/2018 | Criação do Documento | 0.0.1
+| Adrianne Alves | 29/10/2018 | Adição da estrutura básica e priorização inicial | 0.0.2
+| João Pedro Pereira | 03/11/2018 | Inclusão do requisito 46 | 0.0.3
+| Natália Rodrigues | 03/11/2018 | Atualização da priorização de requisitos | 0.1.0
+| João Pedro Pereira | 04/11/2018 | Desmembramento do requisito 46 nos requisitos 46 e 47 e inclusão dos requisitos 48 e 49 | 0.1.1 
+| Adrianne Alves | 22/11/2018 | Atualização da metodologia | 0.2.0
+| João Pedro Sconetto | 22/11/2018 | Correções para entrega da primeira versão | 1.0.0
 
 ## Índice Analítico <a name = "indicemoscow"></a>
   - 1 [Moscow](#moscow)
@@ -25,11 +26,9 @@ Should | Importante, mas não são necessários (do ponto de vista estratégico)
 Could |  Desejável, mas não são necessários (do ponto de vista estratégico) e podem melhorar a satisfação do cliente com algum esforço de desenvolvimento.
 Would | Menos crítico, com menos retorno sobre o investimento ou não adequados para serem realizados.
 
-[<--](#indicemoscow)
-
 ### 1.1 Metodologia <a name="metodologiamoscow"></a>
 
-A metodologia consistiu no uso de um backlog com os requisitos levantados até então para execução de duas fases. A primeira delas, uma priorização individual do componente que realizou a descrição, no caso a **Adrianne**  e posterior priorização por toda a equipe. Os dois passos garantem maior confiabilidade nos resultados obtidos e orientam a ordem de desenvolvimento a ser estabelecida posteriormente. É preciso salientar que essa foi uma priorização inicial, mas a priorização final consta no documento de [backlog](https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing), onde foi feita uma conversão das prioridades para a escala Muito baixa, baixa, média, alta e muito alta, conforme a equipe achou conveniente. 
+A metodologia consistiu no uso de um _backlog_ com os requisitos levantados até então para execução de duas fases. A primeira delas, uma priorização individual do componente que realizou a descrição, onde a integrante **Adrianne Alves** foi responsável, e posteriormente, priorização por toda a equipe. Os dois passos garantem maior confiabilidade nos resultados obtidos e orientam a ordem de desenvolvimento a ser estabelecida posteriormente. É preciso salientar que essa foi uma priorização inicial, mas a priorização final consta no documento de [backlog](https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing), onde foi feita uma conversão das prioridades para a escala Muito Baixa, Baixa, Média, Alta e Muito Alta, conforme a equipe achou conveniente. 
 
 ### 1.2 Aplicação da técnica <a name="moscow01"></a>
 
