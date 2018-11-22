@@ -4,6 +4,7 @@
 |Maria Luiza|21/08/2018|Tela de cadastrar usuário, home e login|0.0.1|
 |Natália|23/08/2018|Tela de cadastrar filme, programação e compra|0.0.2|
 |Andrew Lucas|21/09/2018|Atualização dos requisitos levantados|0.0.3|
+|Adrianne Alves|22/11/2018| Adição da metodologia |0.0.4|
 
 ## Sumário
 1. [Home](#1-home)
@@ -13,6 +14,10 @@
 5. [Cadastrar filme](#5-cadastrar-filme)<br />
 6. [Compra](#6-compra)<br />
 7. [Resultado](#7-resultado)<br />
+
+## Metodologia 
+
+A dupla responsável pelo desenvolvimento do protótipo foi **Maria Luiza e Natália**. Inicialmente, elas reuniram os requisitos já colocados e definiram um design base a ser adotado na plataforma. Então, foram escolhidas as telas iniciais a serem definidas no protótipo, sendo elas: Home, Cadastro de Usuário, Login, Programação, cadastro de filme e compra. Tendo sido feitas, notou-se a descoberta de novos requisitos, relatados no final do documento pelo membro do time, **Andrew**. Ao longo das reuniões **todos os membros da equipe** validaram o protótipo e ofereceram sugestões para desenvolvimento.
 
 # 1. Home
 ![](https://uploaddeimagens.com.br/images/001/575/200/original/Home.png?1535065663)
