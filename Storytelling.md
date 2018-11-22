@@ -31,7 +31,7 @@ As histórias resultantes são compartilhadas entre os envolvidos, agregando con
 
 ### 1.1 Metodologia <a name="metodologiaStory"></a>
 
-A metodologia adotada para aplicação dessa técnica consiste na produção individual pela aluna *Adrianne*, por meio da qual será criada uma persona característica com relação ao domínio da aplicação Ticketflix. Essa persona simulará na história situações de uso, com o objetivo de levantar requisitos que não foram acordados até o momento. Abaixo seguem os cenários escolhidos para desenvolvimento das histórias.
+A metodologia adotada para aplicação dessa técnica consiste na produção individual pela aluna **Adrianne**, por meio da qual será criada uma persona característica com relação ao domínio da aplicação Ticketflix. Essa persona simulará na história situações de uso, com o objetivo de levantar requisitos que não foram acordados até o momento. Abaixo seguem os cenários escolhidos para desenvolvimento das histórias.
 
 ID | Título
 -- | --
