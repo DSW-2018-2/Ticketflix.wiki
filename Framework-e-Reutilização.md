@@ -4,15 +4,14 @@
 | ---  |  ---   |  ---  |  ---  |
 | Mariana | 19/11/2018 | Criação do Documento, introdução  | 0.1 | 
 | Adrianne Alves | 20/11/2018 | Complemento da introdução, adição dos frameworks utilizados e início da justificativa | 0.2 | 
-| Andrew Lucas | 22/11/2018 | Complemento de frameworks utilizados  | 0.3 | 
+| Andrew Lucas | 22/11/2018 | Finalizando documento de Framework e Reutilização | 0.3 | 
 
 ## Índice Analítico 
   - 1 [Introdução](#introducao)
   - 2 [Framework no TicketFlix](#tipo)
     - 2.1 [Frameworks utilizados](#frameworks)
       - 2.1.1 [Justificativa](#justificativa)
-        - 2.1.1.1 [Reutilização de Requisitos](#requisitos)
-        - 2.1.1.2 [Reutilização de Serviços](#servicos)
+        - 2.1.1.1 [Reutilização](#reutilizacao)
     - 2.2 [Possíveis implementações](#implementacoes)
   - 3 [Reutilização na TicketFlix](#reuso)
 
@@ -36,8 +35,16 @@ Mas além dos frameworks utilizados no desenvolvimento do TicketFlix, é preciso
 
 É interessante observar inclusive que o próprio framework selecionado proporciona uma solução dentro do domínio de desenvolvimento com a linguagem python, e essas soluções são fundamentadas em boas práticas, como por exemplo o grasp baixo acomplamento e alta coesão, por trás das suas várias camadas.
 
-<-- Justificativa de uso? -->
+A escolha do Django, foi baseada no fato de que boa parte da equipe já possuía alguma experiência com este framework, e que para os que nunca haviam usado, o Django apresenta uma baixa curva de aprendizagem. Além disso,
+o Django possui uma ótima documentação e uma comunidade muito ativa, o que facilita o processo de aprendizagem.
 
-### 2.1.1.1 Reutilização de Requisitos  <a name = "requisitos"></a>
+### 2.1.1.1 Reutilização  <a name = "reutilizacao"></a>
+Uma aplicação Django é apenas um pacote Python que é especificamente destinado para uso em um projeto Django.
+Esse pacote pode usar convenções comuns do Django, tais como ter submódulos models, tests, urls, e views.
+Assim quando desejar utilizar um módulo existente, basta importa-lo, diminuindo a duplicidade do código, e facilitando o desenvolvimento, pois é possível importar módulos de outros pojetos. 
 
-### 2.1.1.2 Reutilização de Serviços <a name = "servicos"></a>
+### Possíveis implementações
+A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, atração, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de atração podem ser facilmente acrescentados.
+
+### Reutilização na TicketFlix
+Cada módulo da aplicação, foi dividida em apps do Django, assim caso seja necessário reutilizar um desses módulos, basta importá-lo, ou caso seja em outro projeto basta copiar a pasta do app para a pasta do atual projeto. Como cada app é uma aplicação isolada, ele irá funcionar da mesma forma em qualquer projeto em que seja acoplado. Por exemplo caso, alguém queira utilizar o módulo de pagamento do ticketflix, basta copiar o app de pagamento e adaptar as formas de pagamento para o seu contexto.
