@@ -126,9 +126,9 @@ Na questão aberta, um dos participantes sugeriu a inclusão da funcionalidade d
 
 Número | Requisito
 -- | --
-46 | O usuário deve ser capaz de marcar atração como favorita	
-47 | O sistema deve ser capaz de enviar notificações ao usuário sobre as suas atrações favoritas
-48 | O usuário deve ser capaz de visualizar a sua lista de atrações marcadas como favoritas
-49 | O usuário deve ser capaz de desmarcar uma atração como favorita
+1 | O usuário deve ser capaz de marcar atração como favorita	
+2 | O sistema deve ser capaz de enviar notificações ao usuário sobre as suas atrações favoritas
+3 | O usuário deve ser capaz de visualizar a sua lista de atrações marcadas como favoritas
+4 | O usuário deve ser capaz de desmarcar uma atração como favorita
 
 [<--](#indicequestionario)
