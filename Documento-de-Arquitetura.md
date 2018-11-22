@@ -17,7 +17,7 @@
 |25/09/2018|0.1| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
 |15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
 |22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
-|22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas |
+|22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
 
 ## Índice Analítico 
 
