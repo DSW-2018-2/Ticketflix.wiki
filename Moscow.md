@@ -6,6 +6,7 @@
 | João Pedro Pereira | 03/11/2018 | Inclusão do requisito 46
 | Natália Rodrigues | 03/11/2018 | Atualização da priorização de requisitos
 | João Pedro Pereira | 04/11/2018 | Desmembramento do requisito 46 nos requisitos 46 e 47 e inclusão dos requisitos 48 e 49
+| Adrianne Alves | 22/11/2018 | Atualização da metodologia
 
 ## Índice Analítico <a name = "indicemoscow"></a>
   - 1 [Moscow](#moscow)
@@ -28,7 +29,7 @@ Would | Menos crítico, com menos retorno sobre o investimento ou não adequados
 
 ### 1.1 Metodologia <a name="metodologiamoscow"></a>
 
-A metodologia consistiu no uso de um backlog com os requisitos levantado até então para execução de duas fases. A primeira delas, uma priorização individual do componente que realizou a descrição e posterior priorização por toda a equipe. Os dois passos garantem maior confiabilidade nos resultados obtidos e orientam a ordem de desenvolvimento a ser estabelecida posteriormente.
+A metodologia consistiu no uso de um backlog com os requisitos levantados até então para execução de duas fases. A primeira delas, uma priorização individual do componente que realizou a descrição, no caso a **Adrianne**  e posterior priorização por toda a equipe. Os dois passos garantem maior confiabilidade nos resultados obtidos e orientam a ordem de desenvolvimento a ser estabelecida posteriormente. É preciso salientar que essa foi uma priorização inicial, mas a priorização final consta no documento de [backlog](https://docs.google.com/spreadsheets/d/1tk3AKKslzvp-USAvyrjODCVK4mIj8pOG7cYVpn8alOA/edit?usp=sharing), onde foi feita uma conversão das prioridades para a escala Muito baixa, baixa, média, alta e muito alta, conforme a equipe achou conveniente. 
 
 ### 1.2 Aplicação da técnica <a name="moscow01"></a>
 
