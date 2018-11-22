@@ -7,12 +7,12 @@
 ## Índice Analítico 
 
   * 1 [Análise de Concorrência](#analise)
-    * 1.1 [Introdução](#introducao)
+    * 1.1. [Introdução](#introducao)
   * 2 [Metodologia](#metodologia)
   * 3 [Concorrentes](#concorrentes)
-    * 3.1 [Ingresso.com](#ingresso)
-    * 3.2 [Bilheteria Digital](#bilheteria)
-    * 3.3 [Sympla](#sympla)
+    * 3.1. [Ingresso.com](#ingresso)
+    * 3.2. [Bilheteria Digital](#bilheteria)
+    * 3.3. [Sympla](#sympla)
   * 4 [Conclusão](#conclusao)
   * 5 [Resultados](#resultados)
   * 6 [Referências](#referencias)
@@ -22,11 +22,11 @@
 
 ## 1.1 Introdução <a name="introducao"></a>
 
-<p align="justify">Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda online de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando, dessa forma, com o levantamento de requisitos para o TicketFlix.</p>
+<p align="justify">Este documento possui como objetivo analisar um produto já estabelecido no mercado que propõe o gerenciamento e a venda _online_ de ingressos de eventos/atrações, verificando as vantagens e desvantagens de cada ferramenta. Colaborando, dessa forma, com o levantamento de requisitos para o Ticketflix.</p>
 
 ## 2 Metodologia <a name="metodologia"></a>
 
-Para realizar a análise de concorrência o primeiro passo consistiu numa pesquisa de mercado, a fim de descobrir produtos de software web que desempenhassem o mesmo papel que a ferramenta a ser desenvolvida. Tendo em vista as três ferramentas encontradas, o ingresso.com, bilheteria digital e synta, foram levantadas características próprias de cada uma, como especificado nos tópicos abaixo. Essa atividade foi desempenhada pelo **Andrew**.
+Para realizar a análise de concorrência o primeiro passo consistiu numa pesquisa de mercado, a fim de descobrir produtos de _software_ web que desempenhassem o mesmo papel que a ferramenta a ser desenvolvida. Tendo em vista as três ferramentas encontradas, o **ingresso.com**, **bilheteria digital** e **sympla**, foram levantadas características próprias de cada uma, como especificado nos tópicos abaixo. Essa atividade foi desempenhada pelo **Andrew Lucas**.
 
 ## 3 Principais concorrentes <a name="concorrentes"></a>
 
@@ -34,9 +34,9 @@ Para realizar a análise de concorrência o primeiro passo consistiu numa pesqui
 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/competition-analysis-images/ingresso.com.png)
 
-<p align="justify">A plataforma Ingressos.com possui um foco na venda online de ingressos para sessões de diversos cinemas em diversas cidades. 
+<p align="justify">A plataforma Ingressos.com possui um foco na venda online de ingressos para sessões de diversos cinemas em diversas cidades.
 Assim a plataforma utiliza elementos específicos para o público de cinema. No catálogo os filmes com ingressos disponíveis são expostos como os cartazes de cinemas.<br>
-Como a plataforma TicketFlix também visa atender ao público de cinema, existem elementos da plataforma Ingresso.com, os quais podem ser adaptados a plataforma TicketFlix. Como por exemplo o sistema de busca que utiliza além do termo buscado, oferece a opçãod e filtrar os resultados por categria, localização e data; A forma como as principais atrações recebem um destaque maior na página principal, facilitando para o usuário encontrar essa atração. Na compra de ingressos para sessões em alguns cinemas, é possível escolher a poltrona.</p>
+Como a plataforma Ticketflix também visa atender ao público de cinema, existem elementos da plataforma Ingresso.com, os quais podem ser adaptados a plataforma Ticketflix. Como por exemplo o sistema de busca que utiliza além do termo buscado, oferece a opção de filtrar os resultados por categoria, localização e data. A forma como as principais atrações recebem um destaque maior na página principal, facilitando para o usuário encontrar essa atração. Na compra de ingressos para sessões em alguns cinemas, é possível escolher a poltrona.</p>
 
 ### 3.2 [Bilheteria Digital](https://www.bilheteriadigital.com/) <a name="bilheteria"></a>
 
