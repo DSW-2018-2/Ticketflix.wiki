@@ -29,7 +29,7 @@ Esse _RichPicture_ considera principalmente a visão cinematográfica do uso da 
 ![](https://i.imgur.com/ZRGV5pE.png)
 
 ## 3. Resultados
-<p align="justify">Com a realização do _RichPicture_, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
+<p align="justify">Com a realização do <i>RichPicture</i>, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
 
 Requisito|Tipo
 |-|-
