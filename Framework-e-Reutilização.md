@@ -24,7 +24,7 @@ Analisando as diversas funcionalidades presentes no Ticktetflix, foi possível m
 
 O framework é uma aplicação parcial, quase completa, que reúne a funcionalidade comum a várias aplicações, dessa maneira, é normal e esperado que as aplicações pertençam a um mesmo domínio de problema. Sua composição consiste em um conjunto de classes que juntas decompõe o problema e cumprem responsabilidades específicas do contexto. Entretanto, esse conjunto deve ser flexível/extensível, pois visa possibilitar a construção de diversas aplicações mas com esforço mínimo, de maneira que seja necessário apenas especificar o que for particular dessa solução.
 
-É preciso considerar ainda que o princípio do framework parte da reutilização, assim, precisa ser bem documentado e de fácil utilização e funções abstratas a serem completadas. Além disso, é preciso que ele por si só garanta que o desenvolvedor não o corrompa ou desestruture o seu funcionamento, apresentando ao mesmo tempo completude para o problema/contexto que deseja oferecer suporte.
+É preciso considerar ainda que o princípio do framework parte da reutilização, assim, precisa ser bem documentado, de fácil utilização e funções abstratas a serem completadas. Além disso, é preciso que ele por si só garanta que o desenvolvedor não o corrompa ou desestruture o seu funcionamento, apresentando ao mesmo tempo completude para o problema/contexto que deseja oferecer suporte.
 
 ## 2.1 Frameworks utilizados <a name = "frameworks"></a>
 
@@ -34,7 +34,7 @@ Mas além dos frameworks utilizados no desenvolvimento do TicketFlix, é preciso
 
 ### 2.1.1 Justificativa <a name = "justificativa"></a>
 
-É interessante observar inclusive que o próprio framework selecionado proporciona uma solução dentro do domínio de desenvolvimento com a linguagem python, e essas soluções são fundamentadas em boas práticas, como por exemplo o grasp baixo acomplamento e alta coesão, por trás das suas várias camadas.
+É interessante observar inclusive que o próprio framework selecionado proporciona uma solução dentro do domínio de desenvolvimento com a linguagem python, e essas soluções são fundamentadas em boas práticas, como por exemplo os GRASPs baixo acoplamento e alta coesão, por trás das suas várias camadas.
 
 A escolha do Django, foi baseada no fato de que boa parte da equipe já possuía alguma experiência com este framework, e que para os que nunca haviam usado, o Django apresenta uma baixa curva de aprendizagem. Além disso,
 o Django possui uma ótima documentação e uma comunidade muito ativa, o que facilita o processo de aprendizagem.
@@ -42,7 +42,7 @@ o Django possui uma ótima documentação e uma comunidade muito ativa, o que fa
 ### 2.1.1.1 Reutilização  <a name = "reutilizacao"></a>
 Uma aplicação Django é apenas um pacote Python que é especificamente destinado para uso em um projeto Django.
 Esse pacote pode usar convenções comuns do Django, tais como ter submódulos models, tests, urls, e views.
-Assim quando desejar utilizar um módulo existente, basta importa-lo, diminuindo a duplicidade do código, e facilitando o desenvolvimento, pois é possível importar módulos de outros pojetos. 
+Assim quando desejar utilizar um módulo existente, basta importa-lo, diminuindo a duplicidade do código, e facilitando o desenvolvimento, pois é possível importar módulos de outros projetos. 
 
 ### 2.2  Possíveis implementações
 A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, atração, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de: atração, pagamento e produtos, os quais podem ser facilmente acrescentados.
