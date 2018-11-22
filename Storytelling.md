@@ -3,7 +3,7 @@
 | -- | -- | -- |
 | Adrianne Alves | 21/09/2018 | Criação do Documento
 | Adrianne Alves | 21/09/2018 | Adição da estrutura com storytellings a serem desenvolvidos
-| Adrianne Alves | 29/10/2018 | Adição dos storytellings selecionados 
+| Adrianne Alves | 29/10/2018 | Adição dos storytellings selecionados e requisitos levantados
 
 ## Índice Analítico <a name = "indiceStorytelling"></a>
   - 1 [Storytelling](#storyTelling)
