@@ -10,6 +10,7 @@
 |João Pedro Pereira|22/08/2018|Revisão Geral do documento|0.0.5|
 |Adrianne Alves| 30/08/2018 | Revisão de escrita |0.0.6|
 |Adrianne Alves| 22/11/2018 | Adição da metodologia da equipe |0.0.7|
+|João Pedro Sconetto | 22/11/2018 | Correções para entrega da primeira versão | 1.0.0 |
 
 ## Índice Analítico
 
@@ -30,12 +31,12 @@
 
 ## Metodologia
 
-Para a elaboração deste documento foram alocados dois membros da equipe, o **João Pereira e o Andrew**, como exposto na [ata](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1). O primeiro passo consistiu em definir, conforme as definições da FUNPAR acerca desse documento. Os tópicos principais englobam o posicionamento, problema, envolvidos, usuários e suas necessidades, além das perspectivas e requisitos iniciais. 
+Para a elaboração deste documento foram alocados dois membros da equipe, o **João Pereira e Andrew Lucas**, como exposto na [ata](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-1). O primeiro passo consistiu em definir, conforme as definições da FUNPAR acerca desse documento. Os tópicos principais englobam o posicionamento, problema, envolvidos, usuários e suas necessidades, além das perspectivas e requisitos iniciais. 
 
-A base para esse exercício consistiu principalmente no documento 5w2h e discussões entre os membros do grupo. O resultado dessa atividade está apresentado nos tópicos abaixos.
+A base para esse exercício consistiu principalmente no documento 5W2H e discussões entre os membros do grupo. O resultado dessa atividade está apresentado nos tópicos abaixos.
 
 ## 1. Introdução
-<div align="justify">Este documento tem como finalidade definir quais são as necessidades e os recursos dos envolvidos no Projeto, preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades.</div>
+<div align="justify">Este documento tem como finalidade definir quais são as necessidades e os recursos dos envolvidos no Projeto, preocupando-se principalmente em coletar e analisar as razões que levam a essas necessidades. Além de buscar criar uma visão comum entre toda a equipe, os colaboradores e demais pessoas envolvidas no projeto acerca do produto de _software_ a ser desenvolvido.</div>
 
 ## 2. Posicionamento	
 ### 2.1 Descrição do Problema
@@ -69,7 +70,7 @@ A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido e qu
 |Nome|Descrição|Responsabilidades|
 |--|--|--|
 |Equipe de planejamento e desenvolvimento|Estudantes da disciplina de Arquitetura e Desenho de Software|- Levantar os requisitos da aplicação<br>- Realizar o planejamento do projeto<br>- Desenvolver o sistema|
-|Consultora|Professora Milene|- Avaliar/guiar o projeto e sua execução|
+|Consultora|Professora Milene Serrano|- Avaliar/guiar o projeto e sua execução|
 
 ### 3.2 Resumo dos Usuários	
 
@@ -112,7 +113,7 @@ A tabela a seguir tem o objetivo de apresentar o produto a ser desenvolvido e qu
 
 <div align="justify">Na plataforma serão exibidas atrações que estão ou estarão com a compra de ingressos disponíveis. Assim o usuário final, cliente do estabelecimento, poderá selecionar as atrações Que ele deseja comprar ingresso(s), sendo necessária  a sua autenticação apenas no ato de pagamento.  
 Para o administrador da plataforma (funcionário do estabelecimento), o sistema possibilitará o cadastro e gerenciamento das atrações oferecidas na plataforma.  
-Durante o processo de compra, o usuário passará por algumas etapas que podem variar de acordo com o tipo de atração, como escolha de assentos no caso de cinemas e teatros, ou escolha do tipo de ingresso (vip, camarote, pista) no caso de shows. Cada etapa dessas será mapeada e a plataforma mostrará ao usuário as etapas já concluídas e quais deles ainda restam, a fim de tornar o processo mais transparente para o cliente.</div>
+Durante o processo de compra, o usuário passará por algumas etapas que podem variar de acordo com o tipo de atração, como escolha de assentos no caso de cinemas e teatros, ou escolha do tipo de ingresso (VIP, Camarote, Pista) no caso de shows. Cada etapa dessas será mapeada e a plataforma mostrará ao usuário as etapas já concluídas e quais deles ainda restam, a fim de tornar o processo mais transparente para o cliente.</div>
 
 ## 6. Outros Requisitos do Produto
 
