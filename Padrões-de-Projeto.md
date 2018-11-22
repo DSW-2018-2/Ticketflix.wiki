@@ -42,6 +42,7 @@
 
 ## 1.1.6 Diagrama de classe
 ![Diagrama](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
+[Ampliar a imagem](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
 
 ## 1.2 GRASP 
 
