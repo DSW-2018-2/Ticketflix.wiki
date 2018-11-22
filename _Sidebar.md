@@ -1,18 +1,22 @@
 ## Ticketflix :movie_camera:
 ### Dinâmica I
+#### Elicitação
+- [Plano de Elicitação](https://github.com/DSW-2018-2/Ticketflix/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 - [5W2H](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/5W2H)
 - [Diagrama de Causa e Efeito](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Diagrama-de-Causa-e-Efeito)
-- [Documento de Visão](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Documento-de-Visão)
-- [Plano de Elicitação](https://github.com/DSW-2018-2/Ticketflix/wiki/Plano-de-Elicita%C3%A7%C3%A3o)
 - [RichPicture](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/RichPicture)
 - [Questionários](https://github.com/DSW-2018-2/Ticketflix/wiki/Question%C3%A1rios)
 - [Storytelling](https://github.com/DSW-2018-2/Ticketflix/wiki/Storytelling)
-- [Moscow](https://github.com/DSW-2018-2/Ticketflix/wiki/Moscow)
-- [Léxico](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/L%C3%A9xico)
 - [Brainstorming](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Brainstorming)
 - [Protótipo](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Protótipo)
 - [Análise de Concorrência](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Análise-de-Concorrência)
+#### Priorização
+- [Moscow](https://github.com/DSW-2018-2/Ticketflix/wiki/Moscow)
+#### Modelagem
+- [Léxico](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/L%C3%A9xico)
 - [Backlog TicketFlix](https://github.com/DSW-2018-2/Ticketflix/wiki/Backlog)
+- [Documento de Visão](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Documento-de-Visão)
+
 ### Dinâmica II
 - [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
 ### Dinâmica III
