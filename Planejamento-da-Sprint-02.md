@@ -33,6 +33,7 @@ Com a experiência adquirida na sprint passada, essa deve fluir um pouco mais tr
 | US08 - Linkar sessão com atração | :x: |
 | US09 - Carrinho de compras | :x: |
 | US10 - Compra | :x: |
+| US11 - Pagamento | :x: |
 
 
 ## Backlog da Sprint
@@ -53,7 +54,7 @@ Com a experiência adquirida na sprint passada, essa deve fluir um pouco mais tr
 * **Responsáveis:** Adrianne Alves, Andrew Lucas e Maria Luiza
 ### [US10 - Compra ](https://github.com/DSW-2018-2/Ticketflix/issues/19)
 * **Responsáveis:** Adrianne Alves, Andrew Lucas e Maria Luiza
-### Pagamento
+### [US11 - Pagamento ](https://github.com/DSW-2018-2/Ticketflix/issues/26)
 * **Responsáveis:** Diego França e João Pedro Pereira
 
 ## Tarefas adicionais
