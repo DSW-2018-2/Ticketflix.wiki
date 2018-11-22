@@ -32,3 +32,6 @@
 - [Sprint 2](https://github.com/DSW-2018-2/Ticketflix/wiki/Fechamento-da-Sprint-02)
 ### Extras
 - [Atas de Reunião](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Atas-de-Reunião)
+- [README](https://github.com/DSW-2018-2/Ticketflix/blob/develop/README.rst)
+- [Código de Conduta](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/CODE_OF_CONDUCT.md)
+- [Contribuindo](https://github.com/DSW-2018-2/Ticketflix/blob/develop/.github/CONTRIBUTING.md)
