@@ -13,7 +13,7 @@
 
 ## Metodologia
 
-A fim de melhorar o planejamento da elicitação da equipe, foi elaborado um plano de elicitação pelo membro **Adrianne**, voltado para a descoberta de requisitos que não haviam sido encontrados nos brainstorms realizados pela equipe. Dessa forma, segue abaixo as atividades desempenhadas com esse intuito, cuja seleção deve-se à preocupação com as necessidades dos stakeholders. A execução das técnicas selecionadas aconteceu com a participação de todos os membros da equipe. 
+A fim de melhorar o planejamento da elicitação da equipe, foi elaborado um plano de elicitação pelo membro **Adrianne**, voltado para a descoberta de requisitos que não haviam sido encontrados nos brainstorms realizados pela equipe. Dessa forma, segue abaixo as atividades desempenhadas com esse intuito, cuja seleção deve-se à preocupação com as necessidades dos stakeholders. A execução das técnicas selecionadas aconteceu com a participação de **todos** os membros da equipe. 
 
 ## 1 Plano de Elicitação de Requisitos <a name="planoElicitacaoRequisitos"></a>
 
