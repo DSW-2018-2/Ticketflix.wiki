@@ -8,12 +8,12 @@
 | João Pedro Sconetto | 22/11/2018 | Correções para entrega da primeira versão | 1.0.0  
 
 ## Índice Analítico <a name = "indicequestionario"></a>
-  - 1. [Questionário](#questionario)
+  - 1 [Questionário](#questionario)
     - 1.1. [Metodologia](#metodologiaquestionario)
     - 1.2. [Validação das funcionalidades do TicketFlix](#questionario01)
       - 1.2.1. [Questões](#questoes1questionario)
       - 1.2.2. [Resultado](#resultado1questionario)
-  - 2. [Requisitos levantados](#requisitos) 
+  - 2 [Requisitos levantados](#requisitos) 
 
 ## 1. Questionário <a name="questionario"></a>
 
