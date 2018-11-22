@@ -4,7 +4,7 @@
 |Adrianne Alves |21/09/2018| Iniciação do documento |0.0.1|
 |Adrianne Alves |21/09/2018| Descrição do plano de elicitação |0.0.2|
 |Maria Luiza |20/11/2018| Acrescentando protótipo no plano |0.0.3|
-|Adrianne Alves |22/11/2018| Adição da metodologia utilizada |0.0.2|
+|Adrianne Alves |22/11/2018| Adição da metodologia utilizada |0.0.4|
 
 ## Índice Analítico 
 
