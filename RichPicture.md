@@ -11,11 +11,17 @@
 2. [RichPicture Geral](#2-richpicture-geral)<br/>
 3. [Resultados](#3-resultados)<br/>
 
+## Metodologia 
+
+Para a elaboração dos RichPictures, elaborados por **Adrianne e Natália**, a dupla contou com os documentos iniciais de definição das regras de negócio gerais da aplicação, relacionando o fluxo principal de utilização. O foco deu-se inicialmente com o aspecto de uso de um cinéfilo, que seria voltado para um estabelecimento específico, o cinema. Posteriormente foi feito um richpicture geral, partindo do uso de um usuário comum que deseja simplesmente visualizar uma atração. 
+
+ 
+
 ## 1. RichPicture Inicial (Cinéfilo)
 
 [![](http://uploaddeimagens.com.br/images/001/567/552/original/richPicture1.png?1534722103)](http://uploaddeimagens.com.br/images/001/567/552/original/richPicture1.png?1534722103)
 
-Esse RichPicture considera principalmente a visão cinematográfica do uso da aplicação, através da figura do cinéfilo, um viciado em cinema/assistir filmes. De forma geral, a principal preocupação desse perfil é ter que pegar grandes filas recorrentemente, para a compra dos ingressos. Além disso, houve uma preocupação geral de demonstrar a regra de negócio básica nesse cenário, que é o relacionamento do cinema com a execução dos filmes e disponibilização da programação. 
+Esse RichPicture considera principalmente a visão cinematográfica do uso da aplicação, através da figura do cinéfilo, um viciado em cinema/assistir filmes. De forma geral, a principal preocupação desse perfil é ter que pegar grandes filas recorrentemente, para a compra dos ingressos. Além disso, houve uma preocupação geral de demonstrar a regra de negócio básica nesse cenário, que é o relacionamento do cinema com a execução dos filmes e disponibilização da programação. Por fim, foram levantados os requisitos visualizados.
 
 ## 2. RichPicture Geral 
 
