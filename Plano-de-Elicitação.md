@@ -4,11 +4,16 @@
 |Adrianne Alves |21/09/2018| Iniciação do documento |0.0.1|
 |Adrianne Alves |21/09/2018| Descrição do plano de elicitação |0.0.2|
 |Maria Luiza |20/11/2018| Acrescentando protótipo no plano |0.0.3|
+|Adrianne Alves |22/11/2018| Adição da metodologia utilizada |0.0.2|
 
 ## Índice Analítico 
 
   * 1 [Plano de Elicitação de Requisitos](#planoElicitacaoRequisitos)
     * 1.1 [Técnicas Utilizadas](#tecnicasUtilizadas)
+
+## Metodologia
+
+A fim de melhorar o planejamento da elicitação da equipe, foi elaborado um plano de elicitação pelo membro **Adrianne**, voltado para a descoberta de requisitos que não haviam sido encontrados nos brainstorms realizados pela equipe. Dessa forma, segue abaixo as atividades desempenhadas com esse intuito, cuja seleção deve-se à preocupação com as necessidades dos stakeholders. A execução das técnicas selecionadas aconteceu com a participação de todos os membros da equipe. 
 
 ## 1 Plano de Elicitação de Requisitos <a name="planoElicitacaoRequisitos"></a>
 
