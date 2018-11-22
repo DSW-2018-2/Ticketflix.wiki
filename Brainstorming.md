@@ -3,9 +3,25 @@
 ### Histórico de Revisões
 |Autores|Data|Descrição|Versão|
 |---|---|---|---|
-|Todos|20/08/2018|Brainstorming e discussão para levantamento das principais funcionalidades|0.0.1|
+|Andrew, Adrianne, Diego, João Pereira, João Sconetto, Mariana, Maria Luiza, Natália |20/08/2018|Brainstorming e discussão para levantamento das principais funcionalidades|0.0.1|
+|Adrianne Alves|22/11/2018| Adição de definição de brainstorm, metodologia utilizada e referências |0.0.2|
 
-## Funcionalidades
+## Índice Analítico 
+  - 1 [Sobre brainstorm](#sobre)
+  - 2 [Metodologia](#metodologia)
+  - 3 [Resultados](#resultados)
+
+## 1. Sobre brainstorm <a name="sobre"></a>
+
+A técnica de brainstorm consiste em um processo em que é feita uma reunião para exposição de ideias inovadoras sobre um determinado contexto. Para que isso dê certo, é preciso que os membros de uma sessão não possuam medo de falar ou estejam presos a noções antigas, que consistem na repetição de erros. Além disso, as pessoas que conduzem o processo devem ter a preocupação de não permitir que ideias sejam menosprezadas ou ignoradas, pois pode culminar na perda de ideias em potencial. É preciso, por fim, evitar que as pessoas se sintam bloqueadas ou intimidadas para expor o que acreditam ser valioso para as ideias debatidas.
+
+## 2. Metodologia <a name="metodologia"></a>
+
+Para o desenvolvimento dessa técnica, todos os participantes funcionaram como moderadores, de modo que nenhuma ideia foi descartada, mas sim debatida entre os membros. É importante salientar que o processo contou com **todos os membros** da equipe. O ponto inicial consistiu em definir um objetivo para a execução do brainstorm, que foi conseguir requisitos para definição das funcionalidades da plataforma. 
+
+A partir do ponto central definido, deu-se início à discussão e então, com o debate sobre cada item/requisito citado, foi realizada a documentação disto, que consta no tópico a seguir. 
+
+## Funcionalidades <a name="resultados"></a>
 
 |*Features*|Descrição|Prioridade|
 |---|---|---|
@@ -25,12 +41,12 @@
 |Voucher/Ingresso Corporativo|Gerenciar a criação/distribuição de ingressos corporativos/voucher|Baixa|
 |FAQ/Auxílio ao usuário|Páginas com informações de dúvidas frequente e páginas de ajuda no processo de utilização da ferramenta|Baixa|
 
-
-
-## Definições Técnicas
+#### Definições Técnicas
 
 Linguagem: Python/Django
 Estilização: [Materialize CSS](https://materializecss.com/)
 
 
+### 3. Referências <a name = "referencias"></a>
 
+* [1] Universia Brasil. [Tudo o que você precisa saber sobre brainstorm](http://noticias.universia.com.br/destaque/noticia/2013/08/07/1041255/tudo-voce-precisa-saber-brainstorm.html).2013.
