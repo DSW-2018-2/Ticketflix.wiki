@@ -5,19 +5,20 @@
 |---|---|---|---|
 |Andrew, Adrianne, Diego, João Pereira, João Sconetto, Mariana, Maria Luiza, Natália |20/08/2018|Brainstorming e discussão para levantamento das principais funcionalidades|0.0.1|
 |Adrianne Alves|22/11/2018| Adição de definição de brainstorm, metodologia utilizada e referências |0.0.2|
+|João Pedro Sconetto|22/11/2018|Correções para entrega da primeira versão|1.0.0|
 
 ## Índice Analítico 
-  - 1 [Sobre brainstorm](#sobre)
-  - 2 [Metodologia](#metodologia)
-  - 3 [Resultados](#resultados)
+1. [Sobre _Brainstorming_](#sobre)
+2. [Metodologia](#metodologia)
+3. [Resultados](#resultados)
 
-## 1. Sobre brainstorm <a name="sobre"></a>
+## 1. Sobre _Brainstorming_ <a name="sobre"></a>
 
-A técnica de brainstorm consiste em um processo em que é feita uma reunião para exposição de ideias inovadoras sobre um determinado contexto. Para que isso dê certo, é preciso que os membros de uma sessão não possuam medo de falar ou estejam presos a noções antigas, que consistem na repetição de erros. Além disso, as pessoas que conduzem o processo devem ter a preocupação de não permitir que ideias sejam menosprezadas ou ignoradas, pois pode culminar na perda de ideias em potencial. É preciso, por fim, evitar que as pessoas se sintam bloqueadas ou intimidadas para expor o que acreditam ser valioso para as ideias debatidas.
+A técnica de _Brainstorming_ consiste em um processo em que é feita uma reunião para exposição de ideias inovadoras sobre um determinado contexto. Para que isso dê certo, é preciso que os membros de uma sessão não possuam medo de falar ou estejam presos a noções antigas, que consistem na repetição de erros. Além disso, as pessoas que conduzem o processo devem ter a preocupação de não permitir que ideias sejam menosprezadas ou ignoradas, pois pode culminar na perda de ideias em potencial. É preciso, por fim, evitar que as pessoas se sintam bloqueadas ou intimidadas para expor o que acreditam ser valioso para as ideias debatidas.
 
 ## 2. Metodologia <a name="metodologia"></a>
 
-Para o desenvolvimento dessa técnica, todos os participantes funcionaram como moderadores, de modo que nenhuma ideia foi descartada, mas sim debatida entre os membros. É importante salientar que o processo contou com **todos os membros** da equipe. O ponto inicial consistiu em definir um objetivo para a execução do brainstorm, que foi conseguir requisitos para definição das funcionalidades da plataforma. 
+Para o desenvolvimento dessa técnica, todos os participantes funcionaram como moderadores, de modo que nenhuma ideia foi descartada, mas sim debatida entre os membros. É importante salientar que o processo contou com **todos os membros** da equipe. O ponto inicial consistiu em definir um objetivo para a execução do _brainstorm_, que foi conseguir requisitos para definição das funcionalidades da plataforma. 
 
 A partir do ponto central definido, deu-se início à discussão e então, com o debate sobre cada item/requisito citado, foi realizada a documentação disto, que consta no tópico a seguir. 
 
@@ -43,7 +44,8 @@ A partir do ponto central definido, deu-se início à discussão e então, com o
 
 #### Definições Técnicas
 
-Linguagem: Python/Django
+Linguagem: Python
+Framework: Django
 Estilização: [Materialize CSS](https://materializecss.com/)
 
 
