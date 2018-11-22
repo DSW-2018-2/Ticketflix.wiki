@@ -265,8 +265,18 @@ O diagrama de interdependência abaixo representa os requisitos não-funcionais 
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
 
 ### 5.4 Diagrama de sequência
-![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/user_sequence_digram.png?raw=true)
-![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)
+Para melhor compreensão das interações entre os objetos, foi elaborado dois diagramas de sequência um para a sequência do processo realizado pelo usuário, ao realizar o fluxo de compra. E outro, o fluxo do administrador, ambos seguem abaixo:
+#### 5.4.1 Diagrama de sequência Usuário
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/50dafb871e7df71f3b68141b04402e5d17c025a9/docs/user_sequence_digram.png?raw=true)](https://github.com/DSW-2018-2/Ticketflix/blob/50dafb871e7df71f3b68141b04402e5d17c025a9/docs/user_sequence_digram.png?raw=true)
+
+Esse fluxo representa a sequência realizada pelo usuário no processo de compra. O fluxo inicia com o usuário selecionando uma Atração, depois uma das sessões dessa atração. Após a escolha da sessão o usuário deve escolher a quantidade de ingressos, e depois escolher os assentos. O próximo passo é selecionar os itens de bomboniere e então finalizar o pedido de compra. O usuário então, irá visualizar o resumo do pedido, confirmar a compra, e realizar o pagamento. Após a aprovação do pagamento, os ingressos serão enviados ao usuário.
+
+#### 5.4.2 Diagrama de sequência Administrador
+
+[![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)
+
+O fluxo de criação dos objetos, é realizado pelo administrador. Ele inicia cadastrando atrações, salas e itens de bomboniere. Por fim ele cadastra uma sessão definindo em qual sala ela ocorrerá e a qual atração ela pertence.
 
 ## 6 Referências <a name="referencias"></a>
 
