@@ -5,6 +5,7 @@
 |Adrianne Alves |30/08/2018| Criação RichPicture Geral |0.0.2|
 |Maria Luiza |13/09/2018| Adição dos requisitos |0.0.3|
 |Andrew Lucas|21/09/2018| Atualização dos requisitos |0.0.4|
+|Adrianne Alves |22/11/2018| Descrição da metodologia |0.0.2|
 
 ## Sumário
 1. [RichPicture Inicial (Cinéfilo)](#1-richpicture-inicial-cinéfilo)
@@ -13,9 +14,7 @@
 
 ## Metodologia 
 
-Para a elaboração dos RichPictures, elaborados por **Adrianne e Natália**, a dupla contou com os documentos iniciais de definição das regras de negócio gerais da aplicação, relacionando o fluxo principal de utilização. O foco deu-se inicialmente com o aspecto de uso de um cinéfilo, que seria voltado para um estabelecimento específico, o cinema. Posteriormente foi feito um richpicture geral, partindo do uso de um usuário comum que deseja simplesmente visualizar uma atração. 
-
- 
+Para a elaboração dos RichPictures, elaborados por **Adrianne e Natália**, a dupla contou com os documentos iniciais de definição das regras de negócio gerais da aplicação, relacionando o fluxo principal de utilização. O foco deu-se inicialmente com o aspecto de uso de um cinéfilo, que seria voltado para um estabelecimento específico, o cinema. Posteriormente foi feito um richpicture geral, partindo do uso de um usuário comum que deseja simplesmente visualizar uma atração. Com isso, os membros **Maria Luiza e Andrew** conseguiram listar os requisitos levantados.
 
 ## 1. RichPicture Inicial (Cinéfilo)
 
