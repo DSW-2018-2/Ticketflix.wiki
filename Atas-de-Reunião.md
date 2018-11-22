@@ -25,6 +25,6 @@ Seguem abaixo os links para as atas de cada uma das reuniões realizadas pela eq
 | 6 | Diagrama de classes, pacote, NFR, Documento de arquitetura | [11/09/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-7) |
 | 7 | Descrição NFR, representação Arquitetural, Bootstrap do projeto, Melhora na elicitação. | [18/09/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-8) |
 | 8 | Revisão Documento de Arquitetura, documentar os padrões, backlog, escrita das histórias | [25/10/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-9) |
-| 9 | extração de requisitos do questionário, histórias de usuário, revisão dos artefatos | [30/10/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10)|
+| 9 | Extração de requisitos do questionário, histórias de usuário, revisão dos artefatos | [30/10/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10)|
 | 10 | Escrita dos modelos de objetos principais da aplicação, criação dos objetos via FrontEnd | [06/11/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-11) |
 | 11 | Sobre as histórias concluídas e planejamento | [13/11/2018](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-12) |
