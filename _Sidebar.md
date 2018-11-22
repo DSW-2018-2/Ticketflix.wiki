@@ -15,13 +15,13 @@
 - [Backlog TicketFlix](https://github.com/DSW-2018-2/Ticketflix/wiki/Backlog)
 ### Dinâmica II
 - [Abordagem](https://github.com/DSW-2018-2/Arquitetura-Desenho-2018-2/wiki/Abordagem)
+### Dinâmica III
 - [Modelagem de Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Modelagem-de-Processo)
 - [Descrição do Processo](https://github.com/DSW-2018-2/Ticketflix/wiki/Descrição-do-Processo)
-### Dinâmica III
-- [Documento de Arquitetura](https://github.com/DSW-2018-2/Ticketflix/wiki/Documento-de-Arquitetura)
 ### Dinâmica IV
 - [Padrão de Projeto](https://github.com/DSW-2018-2/Ticketflix/wiki/Padr%C3%B5es-de-Projeto)
 ### Dinâmica V
+- [Documento de Arquitetura](https://github.com/DSW-2018-2/Ticketflix/wiki/Documento-de-Arquitetura)
 - [Framework e Reutilização](https://github.com/DSW-2018-2/Ticketflix/wiki/Framework-e-Reutiliza%C3%A7%C3%A3o)
 - [Licença de Uso](https://github.com/DSW-2018-2/Ticketflix/wiki/Licen%C3%A7a-de-Uso)
 ### Planejamento da Sprint
