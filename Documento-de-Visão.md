@@ -9,6 +9,7 @@
 |Andrew Lucas|22/08/2018|Visão Geral e outros requisitos do produto|0.0.4|
 |João Pedro Pereira|22/08/2018|Revisão Geral do documento|0.0.5|
 |Adrianne Alves| 30/08/2018 | Revisão de escrita |0.0.6|
+|Adrianne Alves| 22/11/2018 | Adição da metodologia da equipe |0.0.7|
 
 ## Índice Analítico
 
