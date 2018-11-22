@@ -1,40 +1,37 @@
 ## Histórico de Versões
-|Nome | Data | Descrição
-| -- | -- | -- |
-| Adrianne Alves | 21/09/2018 | Criação do Documento
-| Adrianne Alves | 29/10/2018 | Adição da estrutura, contexto e metodologia
-| João Pereira | 20/11/2018 | Inclusão das questões levantadas e análise dos resultados
-| Adrianne Alves | 22/11/2018 | Atualização da metodologia, resultados e validação das funcionalidades  
+|Nome | Data | Descrição | Versão
+| -- | -- | -- | -- |
+| Adrianne Alves | 21/09/2018 | Criação do Documento | 0.0.1
+| Adrianne Alves | 29/10/2018 | Adição da estrutura, contexto e metodologia | 0.0.2
+| João Pereira | 20/11/2018 | Inclusão das questões levantadas e análise dos resultados | 0.0.3
+| Adrianne Alves | 22/11/2018 | Atualização da metodologia, resultados e validação das funcionalidades | 0.0.4
+| João Pedro Sconetto | 22/11/2018 | Correções para entrega da primeira versão | 1.0.0  
 
 ## Índice Analítico <a name = "indicequestionario"></a>
-  - 1 [Questionário](#questionario)
-    - 1.1 [Metodologia](#metodologiaquestionario)
-    - 1.2 [Validação das funcionalidades do TicketFlix](#questionario01)
-      - 1.2.1 [Questões](#questoes1questionario)
-      - 1.2.2 [Resultado](#resultado1questionario)
-  - 2 [Requisitos levantados](#requisitos) 
+  - 1. [Questionário](#questionario)
+    - 1.1. [Metodologia](#metodologiaquestionario)
+    - 1.2. [Validação das funcionalidades do TicketFlix](#questionario01)
+      - 1.2.1. [Questões](#questoes1questionario)
+      - 1.2.2. [Resultado](#resultado1questionario)
+  - 2. [Requisitos levantados](#requisitos) 
 
-## 1 Questionário <a name="questionario"></a>
+## 1. Questionário <a name="questionario"></a>
 
-O uso de questionários consiste em uma técnica de elicitação com capacidade de lidar com um grande número de pessoas em locais geográficos diferentes. Dessa forma, o seu uso decorre da indisponibilidade física ou no desejo de obter dados estatísticos envolvendo os interessados. Pode-se ainda descobrir problemas organizacionais ou necessidade de melhoria do sistema. 
+O uso de questionários consiste em uma técnica de elicitação de requisitos com capacidade de lidar com um grande número de pessoas em locais geográficos diferentes. Dessa forma, o seu uso decorre da indisponibilidade física ou no desejo de obter dados estatísticos envolvendo os interessados. Pode-se ainda descobrir problemas organizacionais ou necessidade de melhoria do sistema.
 
 Ao elaborar um questionário é necessário considerar o perfil das pessoas que irão responder às questões, para que não haja problemas com a linguagem utilizada, no que diz respeito a dificuldades de interpretação. Além disso, é necessário priorizar a simplicidade e clareza com um questionário em tamanho não tão grande, para que não seja cansativo. 
 
 É possível ainda utilizar perguntas discursivas quando houver a necessidade de análise de aspectos subjetivos, entretanto, essa tarefa pode gerar um grande número de dados em texto a serem analisados. Isso por que a análise não será automatizada exigindo técnicas de análise de linguagens naturais que são complexas em sua essência.
 
-[<--](#indicequestionario)
+### 1.1. Metodologia <a name="metodologiaquestionario"></a>
 
-### 1.1 Metodologia <a name="metodologiaquestionario"></a>
+Dois dos membros da equipe ficaram responsáveis por [produzir o questionário](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10), **Diego Barbosa e João Pedro Pereira**, voltado para validação da ideia a ser implementada, entretanto, os **demais componentes da equipe** validaram as perguntas propostas. Após esse processo, o questionário foi passado para o Google Forms e o link distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede social Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e novos requisitos a serem incorporados.
 
-Dois dos membros da equipe ficaram responsáveis por [produzir o questionário](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-de-Reuni%C3%A3o-10), **Diego e João Pereira**, voltado para validação da ideia a ser implementada, entretanto, os **demais componentes da equipe** validaram as perguntas propostas. Após esse processo, o questionário foi passado para o google forms e o link distribuído à comunidade da Faculdade do Gama - FGA, através dos grupos oficiais presentes na rede do Facebook. Após uma semana, o resultado foi coletado e analisado de modo a fornecer dois aspectos principais: Aceitação da ideia e novos requisitos a serem incorporados. 
-
-[<--](#indicequestionario)
-
-### 1.2 Validação das funcionalidades do TicketFlix <a name="questionario01"></a>
+### 1.2. Validação das funcionalidades do TicketFlix <a name="questionario01"></a>
 
 Na tentativa de realizar a validação dos requisitos da plataforma a ser desenvolvida, foi incorporado ao questionários questões exclusivas para sondar o uso de plataformas do mesmo domínio e aplicação. Dessa maneira, foram desenvolvidas 10 perguntas, que serão expostas abaixo com os devidos resultados da coleta, compreendendo o período de 1 semana.
 
-### 1.2.1 Questões e respostas <a name="questoes1questionario"></a>
+### 1.2.1. Questões e Respostas <a name="questoes1questionario"></a>
 
 ### Questão 1
 
@@ -46,7 +43,7 @@ Busca sondar o engajamento do público alvo com aplicações do mesmo domínio, 
 
 ![](https://imgur.com/1fwYQoO.png)
 
-Procura observar o comportamento do usuário no que diz respeito ao concorrente mais conhecido, o site de venda de ingressos, [ingressos.com](https://www.ingresso.com/brasilia/home/)
+Procura observar o comportamento do usuário no que diz respeito ao concorrente mais conhecido, o site de venda de ingressos, [ingressos.com](https://www.ingresso.com/brasilia/home/).
 
 ### Questão 3
 
@@ -94,13 +91,13 @@ Procura analisar a possibilidade de cobrança de taxa em casos de necessidade de
 
 ![](https://imgur.com/HtC1mMQ.png)
 
-Questão voltada para elicitação de novos requisitos diretamente com o stakeholder. 
+Questão voltada para elicitação de novos requisitos diretamente com o _stakeholder_. 
 
-### 1.2.2 Resultado <a name="resultado1questionario"></a>
+### 1.2.2. Resultado <a name="resultado1questionario"></a>
 
-O questionário coletou 24 respostas durante o período em que estava disponível e foi utilizado para validar alguns requisitos previamente levantados pela equipe e para levantar novos requisitos. Tendo em vista esse objetivo, abaixo encontra-se a relação que estabelece a aceitação dos interessados quanto aos requisitos pensados anteriormente, trazendo a devida justificativa relacionada.
+O questionário coletou 24 respostas durante o período em que estava disponível, foi utilizado para validar alguns requisitos previamente levantados pela equipe e para levantar novos requisitos. Tendo em vista esse objetivo, abaixo encontra-se a relação que estabelece a aceitação dos interessados quanto aos requisitos pensados anteriormente, trazendo a devida justificativa relacionada.
 
-### 1.2.2.1 Aceitação dos Stakeholders
+### 1.2.2.1. Aceitação dos Stakeholders
 
 **Escolha de desenvolvimento de um site**
 
@@ -130,5 +127,3 @@ Número | Requisito
 2 | O sistema deve ser capaz de enviar notificações ao usuário sobre as suas atrações favoritas
 3 | O usuário deve ser capaz de visualizar a sua lista de atrações marcadas como favoritas
 4 | O usuário deve ser capaz de desmarcar uma atração como favorita
-
-[<--](#indicequestionario)
