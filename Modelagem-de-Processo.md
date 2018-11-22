@@ -7,6 +7,7 @@
 |Andrew Lucas, Maria Luiza, Natália Rodrigues|30/08/2018|Revisão do Processo (v0.0.4)|0.0.4|
 |Adrianne Alves, Diego França, Natália Rodrigues|31/08/2018|Revisão do Processo (v0.0.5)|0.0.5|
 |João Pedro Pereira, Natália Rodrigues|09/09/2018|Revisão do Processo (v0.0.6)|0.0.6|
+|Maria Luiza, Adrianne|22/11/2018|Adição de resultados|0.0.7|
 
 ## Sumário
 1. [Introdução](#1-introdução)
@@ -16,7 +17,8 @@
 2.3 [Versão 0.0.3](#23-versão-003)<br>
 2.4 [Versão 0.0.4](#24-versão-004)<br>
 2.5 [Versão 0.0.5](#25-versão-005)<br>
-2.6 [Versão 0.0.6](#26-versão-006)
+2.6 [Versão 0.0.6](#26-versão-006)<br>
+3. Resultados(#3-resultados)<br>
 
 ## 1. Introdução
 
@@ -83,3 +85,10 @@ Este documento tem como finalidade a aprensentação do processo desenhado para 
 #### Subprocesso Sprint Planning
 
 [![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/sprint-planning-v6.png)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/processo-metodologia/v6/sprint-planning-v6.png)
+
+#### Resultados
+Apesar do processo ter sido definido no início do projeto, foram diversas adaptações ao longo do desenvolvimento, para se adequar ao contexto da equipe. Dentre essas adaptações estão: 
+* **Planejamento da Release:** Foi acordado com a equipe que devido ao curto prazo para o desenvolvimento, seria considerado apenas a entrega final do projeto. Dessa forma a iteração de acompanhamento das histórias sendo realizadas, se deu por meio das sprints, através do planejamento e revisão. 
+* **Planejamento da Sprint:** Das atividades do subprocesso definido, a equipe não cumpriu com a atividade de pontuação das histórias planejadas, devido ao curto prazo.
+* **Inspeção da qualidade:** Esta atividade do processo não foi realizada, devido a falta tempo do projeto.
+* **Retrospectiva da Sprint:** Esta atividade evidenciada na metodologia Scrum não foi empregada, devido à necessidade de manter reuniões curtas.
