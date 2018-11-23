@@ -14,13 +14,14 @@
 |18/09/2018|0.0.7| Descrição do diagrama de classes | Adrianne Alves |
 |19/09/2018|0.0.8| Descrição do NFR Framework | João Pereira |
 |25/09/2018|0.0.9| Introdução da representação arquitetural e adição do tópico 2.1 | Natália Rodrigues |
-|25/09/2018|0.1| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
-|15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
-|22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
-|22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
-|22/11/2018|0.5| Adição dos estilos arquiteturais e adicionando versão 2 do NFR | Maria Luiza e Adrianne Alves  |
-|22/11/2018|0.6| Correção das classes na descrição do diagrama | Mariana Mendes  |
-|23/11/2018|0.7| Correção das classes na descrição do diagrama | João Pereira  |
+|25/09/2018|0.1.0| Introdução da representação arquitetural e adição do tópico 2.2 | Maria Luiza |
+|15/11/2018|0.2.0| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
+|22/11/2018|0.3.0| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
+|22/11/2018|0.4.0| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
+|22/11/2018|0.5.0| Adição dos estilos arquiteturais e adicionando versão 2 do NFR | Maria Luiza e Adrianne Alves  |
+|22/11/2018|0.6.0| Correção das classes na descrição do diagrama | Mariana Mendes  |
+|23/11/2018|0.7.0| Correção das classes na descrição do diagrama | João Pereira  |
+|23/11/2018|1.0.0| Correções para entrega da primeira versão | João Pedro Sconetto |
 
 ## Índice Analítico 
 
