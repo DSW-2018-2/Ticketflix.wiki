@@ -35,9 +35,6 @@
 - US04 - Bomboniere (CRUD)
     - Essa estória era uma divida técnica da sprint passada, mas também foi concluída nessa sprint. CRUD em que um produto e um combo podem ser criados, listados, editados e excluídos via front end.
 
- - US05 - Pagamento
-    - Estória interligada à compra. Aqui o usuário seleciona uma das formas de pagamento e depois visualiza uma janela de confirmação das informações deste pagamento.
-
 - US07 - Ticket (CRUD) 
     - CRUD em que uma ticket pode ser criada, listada, editada e excluída via front end.
 
@@ -49,3 +46,6 @@
 
 - US10 - Compra
     - Estória interligada ao carrinho de compras. Aqui o usuário finaliza a sua compra.
+
+ - US11 - Pagamento
+    - Estória interligada à compra. Aqui o usuário seleciona uma das formas de pagamento e depois visualiza uma janela de confirmação das informações deste pagamento.
