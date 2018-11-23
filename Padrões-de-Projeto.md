@@ -123,8 +123,7 @@ O django utiliza de roteamento de urls centralizados em uma fachada no arquivo u
 Arquivos urls.py.
 
 ## 2.2 Diagrama de classe <a name = "diagrama"></a>
-![Diagrama](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
-[Ampliar a imagem](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
+[![](https://uploaddeimagens.com.br/images/001/625/593/original/Diagrama_de_classe.png?1537477443)](https://uploaddeimagens.com.br/images/001/625/593/original/Diagrama_de_classe.png?1537477443)
 
 ## 2.3 Observações <a name = "observacoes"></a>
 Alguns métodos existentes nos diagramas puros de cada padrão deixaram de existir nos diagramas e classes dos padrões aqui aplicados por conta da tecnologia utilizada, uma vez que o Django é baseado no padrão arquitetural <i>MVC</i>, que utiliza o estilo <i>N-Camadas</i> e faz com que a lógica de processamento de requisições, tal como a definição dos métodos responsáveis por determinados comportamentos dos objetos no sistema, seja realizada em classes e rotinas diferentes daquelas que modelam os objetos.
