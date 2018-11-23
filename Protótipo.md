@@ -6,6 +6,7 @@
 |Andrew Lucas|21/09/2018|Atualização dos requisitos levantados|0.0.3|
 |Adrianne Alves|22/11/2018| Adição da metodologia |0.0.4|
 |João Pedro Sconetto|22/11/2018|Correções para a entrega da primeira versão|1.0.0|
+|Maria Luiza, Adrianne e Natália|22/11/2018|Adição do fluxo de compra da aplicação|1.1.0|
 
 ## Sumário
 1. [_Home_](#1-home)
@@ -14,7 +15,8 @@
 4. [Programação](#4-programação)<br/>
 5. [Cadastrar filme](#5-cadastrar-filme)<br />
 6. [Compra](#6-compra)<br />
-7. [Resultado](#7-resultado)<br />
+7. [Protótipo de papel](#7-protótipo-de-papel)<br />
+8. [Resultado](#7-resultado)<br />
 
 ## Metodologia 
 
@@ -38,8 +40,10 @@ A dupla responsável pelo desenvolvimento do protótipo foi **Maria Luiza e Nat�
 # 6. Compra 
 ![](https://uploaddeimagens.com.br/images/001/575/202/original/Comprar.png?1535065699)
 
+# 7. Protótipo de Papel(Fluxo da compra)
+![](https://uploaddeimagens.com.br/images/001/741/419/original/WhatsApp_Image_2018-11-21_at_22.30.39.jpeg?1542943031)
 
-## 7. Resultados
+## 8. Resultados
 <p align="justify">Com a realização do Protótipo, foi possível levantar alguns requisitos do sistema, exibidos a seguir:</p>
 
 Requisito|Tipo
