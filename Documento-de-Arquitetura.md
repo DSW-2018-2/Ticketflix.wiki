@@ -53,7 +53,7 @@ Este documento tem como finalidade apresentar uma visão geral da arquitetura qu
 
 ### 1.2	Escopo <a name="escopo"></a>
 
-Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem serviços de shows, espetáculos, apresentações, filmes e etc, onde será possível gerenciar a venda, reserva e demais serviços correlacionados a ingressos para tais atrações. Será levantado, também, a construção de um subsistema de gerenciamento de bomboniere/lanchonete para vendas de item de consumação para clientes. Este documento apresentará toda a parte arquitetural para a confecção do software Ticketflix, a fim de tornar claras as características arquiteturais do projeto.
+Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem serviços de shows, espetáculos, apresentações, filmes e etc, onde será possível gerenciar a venda, reserva e demais serviços correlacionados a ingressos para tais espetáculos. Será levantado, também, a construção de um subsistema de gerenciamento de bomboniere/lanchonete para vendas de item de consumação para clientes. Este documento apresentará toda a parte arquitetural para a confecção do software Ticketflix, a fim de tornar claras as características arquiteturais do projeto.
 
 ### 1.3 Metodologia <a name="metodologia"></a>
 
@@ -229,8 +229,8 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
   - **Authentication**: Interface que padroniza o processo de autenticação para os cliente e gerente.
   - **Cart**: Classe destinada ao carrinho mantido por um cliente. Possui os atributos preço parcial, lista de tickets e lista de atributos da bomboniere.
   - **bomboniereProduct**: Classe para os produtos de bomboniere dos estabelecimentos. Possui o preço do produto, o tipo, descrição e a que estabelecimento pertence.
-  - **Ticket**: Classe definida para o ticket de uma atração. Possui atributos básicos como sessão a que esse ticket pertence, o tipo de ticket, correspondente à inteira ou meia entrada e o preço do mesmo. Essa classe compõe a classe Card.
-  - **Session**: Classe que define as sessões de uma atração. Possui atributos como a que atração pertence, a data , o tempo de execução, a localização e o número de entradas disponíveis. É composta por tickets e compõe uma sessão.
+  - **Ticket**: Classe definida para o ticket de uma espetáculo. Possui atributos básicos como sessão a que esse ticket pertence, o tipo de ticket, correspondente à inteira ou meia entrada e o preço do mesmo. Essa classe compõe a classe Card.
+  - **Session**: Classe que define as sessões de uma espetáculo. Possui atributos como a que espetáculo pertence, a data , o tempo de execução, a localização e o número de entradas disponíveis. É composta por tickets e compõe uma sessão.
   - **User**: Classe que determina o usuário do sistema, com atributos como nome, login, senha e email. É especializada em administrador e cliente.
   - **Payment**: Classe destinada ao pagamento que tem como principal atributo o preço total da compra. É especializada em cartão de crédito e boleto. Compõe uma compra.
   - **CreditCard**: Classe que define um cartão de crédito. Possui atributos como nome do proprietário, número do cartão, código de segurança. É uma especialização de pagamento.
@@ -238,9 +238,9 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 - **Relações**
 
-  - **Establishment promotes Attraction**. Determina que um estabelecimento pode promover várias atrações e cada atração pode ser promovida por mais que um estabelecimento.
+  - **Establishment promotes Attraction**. Determina que um estabelecimento pode promover várias espetáculos e cada espetáculo pode ser promovida por mais que um estabelecimento.
 
-  - **Administrator register Attraction**. Determina que um administrador pode registrar várias atrações, mas cada atração só pode ser registrada por um administrador.
+  - **Administrator register Attraction**. Determina que um administrador pode registrar várias espetáculos, mas cada espetáculo só pode ser registrada por um administrador.
 
   - **Customer makes Purchase**: Define que um cliente pode realizar várias compras no site e uma compra só pode pertencer à um cliente.
 
@@ -252,7 +252,7 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
   - **Sessão é composta por Ticket**: Define que não há sessão se não houverem tickets. Além disso, uma sessão pode conter vários tickets, mas um ticket só pode pertencer à uma sessão.
 
-  - **Attraction é composta por Session**: Define que não há atração se não houver sessão. Além disso, cada atração pode ter várias sessões, mas uma sessão só pode ser de uma atração.
+  - **Attraction é composta por Session**: Define que não há espetáculo se não houver sessão. Além disso, cada espetáculo pode ter várias sessões, mas uma sessão só pode ser de uma espetáculo.
 
   - **Purchase é composta por Payment**: Para cada compra deve existir um pagamento.
 
@@ -285,13 +285,13 @@ Para melhor compreensão das interações entre os objetos, foi elaborado dois d
 
 [![](https://github.com/DSW-2018-2/Ticketflix/blob/50dafb871e7df71f3b68141b04402e5d17c025a9/docs/user_sequence_digram.png?raw=true)](https://github.com/DSW-2018-2/Ticketflix/blob/50dafb871e7df71f3b68141b04402e5d17c025a9/docs/user_sequence_digram.png?raw=true)
 
-Esse fluxo representa a sequência realizada pelo usuário no processo de compra. O fluxo inicia com o usuário selecionando uma Atração, depois uma das sessões dessa atração. Após a escolha da sessão o usuário deve escolher a quantidade de ingressos, e depois escolher os assentos. O próximo passo é selecionar os itens de bomboniere e então finalizar o pedido de compra. O usuário então, irá visualizar o resumo do pedido, confirmar a compra, e realizar o pagamento. Após a aprovação do pagamento, os ingressos serão enviados ao usuário.
+Esse fluxo representa a sequência realizada pelo usuário no processo de compra. O fluxo inicia com o usuário selecionando uma Espetáculo, depois uma das sessões desse espetáculo. Após a escolha da sessão o usuário deve escolher a quantidade de ingressos, e depois escolher os assentos. O próximo passo é selecionar os itens de bomboniere e então finalizar o pedido de compra. O usuário então, irá visualizar o resumo do pedido, confirmar a compra, e realizar o pagamento. Após a aprovação do pagamento, os ingressos serão enviados ao usuário.
 
 #### 5.4.2 Diagrama de sequência Administrador
 
 [![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/admin_sequence_digram.png?raw=true)
 
-O fluxo de criação dos objetos, é realizado pelo administrador. Ele inicia cadastrando atrações, salas e itens de bomboniere. Por fim ele cadastra uma sessão definindo em qual sala ela ocorrerá e a qual atração ela pertence.
+O fluxo de criação dos objetos, é realizado pelo administrador. Ele inicia cadastrando espetáculos, salas e itens de bomboniere. Por fim ele cadastra uma sessão definindo em qual sala ela ocorrerá e a qual espetáculo ela pertence.
 
 ## 6 Referências <a name="referencias"></a>
 
