@@ -48,7 +48,7 @@ O conceito de padrões de projeto diz respeito a princípios e soluções usadas
 | Facade | O django utiliza de roteamento de urls centralizados em uma fachada no arquivo urls.py (uma facade por app e uma geral do projeto). As requisições são centralizadas pelo servidor Django que chama a classe view mapeada para o padrão de URL. | Arquivos urls.py |
 | [Observer](#observer) | O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a classe Payment é o observador, a qual notifica a classe Purchase quando há algum pagamento realizado, para que a compra seja de fato realizada.  | PURCHASE (Subject) e <br /> PAYMENT(Observer) | Foi feita uma adaptação no Observer, pois a classe PAYMENT fica observando a própria classe para notificar a PURCHASE quando o pagamento for realizado, para que ela atualize o status de pagamento e de fato finalize a compra.
 
-2.2 No diagrama de classes <a name="diagrama"></a>
+## 2.2 No diagrama de classes <a name="diagrama"></a>
 
 No diagrama, os padrões identificados e implementados, estão relacionados a baixo.
 
