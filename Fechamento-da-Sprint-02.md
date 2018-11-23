@@ -23,7 +23,7 @@
 | US08 - Linkar sessão com atração | :white_check_mark: |
 | US09 - Carrinho de compras | :white_check_mark: |
 | US10 - Compra | :white_check_mark:  |
-| US11 - Pagamento |  |
+| US11 - Pagamento | :white_check_mark: |
 
 ## O que foi feito?  
 
