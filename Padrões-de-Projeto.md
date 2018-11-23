@@ -74,7 +74,7 @@ No diagrama, os padrões identificados e implementados, estão relacionados a ba
 ## 3. GRASP 
 
 | GRASP|  Descrição | Identificador |
-| ---  |  ---   |
+| ---  |  ---   | ---- |
 | Polimorfismo | Uso de relações de classes pais e filhas com reaproveitamento por semelhança | Ex: Views que sobrescreve os métodos post, success_url, etc |
 | Especialista | Destinar a responsabilidade de realizar alguma ação no sistema para a melhor classe voltada para isso | Ex: Atração que possui apenas a responsabilidade de gerenciar uma atração. |
 | Alta coesão | Destinar responsabilidade única para cada classe e realizar isso de maneira satisfatória. |  Ex: Classe de pagamento, pois possui responsabilidade única de realizar métodos relacionados à finalização do pagamento |
