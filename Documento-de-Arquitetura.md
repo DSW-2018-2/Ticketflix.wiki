@@ -19,6 +19,7 @@
 |22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
 |22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
 |22/11/2018|0.5| Adição dos estilos arquiteturais | Maria Luiza e Adrianne Alves  |
+|22/11/2018|0.6| Correção das classes na descrição do diagrama | Mariana Mendes  |
 
 ## Índice Analítico 
 
@@ -217,9 +218,11 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
   - **Establishment**: Classe destinada aos estabelecimentos. Possui endereço, nome, cep e telefone.
 
-  - **Play**: Classe destinada às peças. É parte de uma especialização total de atração. Contém como atributos a Sinopse, diretor e elenco.
+  - **Play**: Classe destinada às peças. É parte de uma especialização total de espetáculo. Contém como atributos a Sinopse, diretor e elenco.
 
-  - **Show**: Especialização de atração, contém atributo específico de show, a banda.
+  - **Show**: Especialização de espetáculo, contém atributo específico de show, a banda.
+  - **Movie**: Especialização de espetáculo, contém atributos específicos ao filme.
+  - **Spectacle**: Classe que define o espetáculo. Movie, Show e Play são especializações de Espetáculo.
   - **Administrator**: Classe que define o administrador. É uma especialização de usuário que possui um atributo de permissão booleano que registra a sua permissão para tarefas de administrador.
   - **Customer**: Classe definida para o cliente, que contém como atributo a lista de compras já feitas no site. É uma especialização de usuário.
   - **Purchase**: Classe definida para a compra, possui um cliente, o preço total da compra, um carrinho e um status para definir a sua situação.
