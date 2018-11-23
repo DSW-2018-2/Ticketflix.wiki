@@ -152,7 +152,7 @@ Apesar do planejamento das práticas a serem utilizadas de acordo com as metodol
 
 * **Papeis SCRUM:** Apesar de relatar que haveria a presença de papéis scrum dentro da equipe, esses papéis não foram praticados, assim, todos os membros desempenharam o papel de Development Team. 
 
-* **Práticas de avaliação e planejamento da sprint:** Foram realizados o planejamento e revisão da sprint. Entretanto, como possuíamos poucas reuniões na semana, por conta da disponibilidade dos membros, não foi feita a revisão da sprint. 
+* **Práticas de avaliação e planejamento da sprint:** Foram realizados o planejamento e revisão da sprint. Entretanto, como possuíamos poucas reuniões na semana, por conta da disponibilidade dos membros, a revisão foi feita de uma maneira um pouco diferente da planejada. Algumas foram feitas via hangouts, antes de levantar o que seria feito na próxima dinâmica ou sprint, a equipe revia o que havia sido feito anteriormente. Entretando, as vezes não era possível fazer essa reunião e para que a equipe não ficasse perdida sobre o que foi e não foi feito, era informado via Slack e a partir dai a equipe conseguia se planejar sem que haja conflitos.
 
 Sobre o Kanban como recurso: Apesar de constar no planejamento, o kanban não foi utilizado pela equipe, de modo que o maior controle das tarefas se deu por meio das atas de reunião. Sendo definidos durante ela o a fazer, o que está sendo feito e o que foi terminado durante a sprint.  
 
