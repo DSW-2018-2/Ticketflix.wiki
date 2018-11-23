@@ -15,14 +15,14 @@
 ## Índice Analítico 
 1. [Metodologia](#metodologia)
 2. [Padrões de Projeto](#padroes)
-  2.1 [Padrões aplicados](#aplicados)
-  2.2 [No diagrama de classes](#diagrama)
-    2.2.1 [Decorator](#decorator)
-    2.2.2 [Strategy e Template Method](#strategy)
-    2.2.3 [Mediator](#mediator)
-    2.2.4 [Composite](#composite)
-    2.2.5 [Observer](#observer)
-  2.3 Diagrama de classe
+  2.1 [Padrões aplicados](#aplicados)<br>
+  2.2 [No diagrama de classes](#diagrama)<br>
+     2.2.1 [Decorator](#decorator) <br>
+     2.2.2 [Strategy e Template Method](#strategy)<br>
+     2.2.3 [Mediator](#mediator)<br>
+     2.2.4 [Composite](#composite)<br>
+     2.2.5 [Observer](#observer)<br>
+  2.3 [Diagrama de classe](#diagrama)
 3. [GRASPS](#grasps)
 4. [Referências](#referencia)
 
