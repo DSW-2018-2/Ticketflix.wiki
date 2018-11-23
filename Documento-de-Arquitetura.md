@@ -18,6 +18,7 @@
 |15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
 |22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
 |22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
+|22/11/2018|0.5| Adição dos estilos arquiteturais | Maria Luiza e Adrianne Alves  |
 
 ## Índice Analítico 
 
@@ -27,8 +28,10 @@
     * 1.3 [Metodologia](#metodologia)
     * 1.4 [Definições, acrônimos e abreviações](#definicoes)
   * 2 [Representação Arquiteturals](#representacao)
-    * 2.1 [MVC](#mvc)
-    * 2.2 [MTV](#mtv)
+    * 2.1 [Padrão Arquitetural](#padraoarquitetural)
+        * 2.1.1 [MVC](#mvc)
+        * 2.1.2 [MTV](#mtv)
+    * 2.2 [Estilos arquiteturais](#estilosarquiteturais)
   * 3 [Padrões de Projeto](#padroes)
   * 4 [Requisitos e Restrições Arquiteturais](#requisitos)
   * 4.1 [TicketFlix](#ticketflix)
@@ -63,12 +66,12 @@ Para a elaboração desse arquivo, houve a divisão por artefato necessário par
 |DSW|Desenho de Software|
 
 ## 2 Representação Arquitetural <a name="representacao"></a>
-
+### 2.1 Padrão Arquitetural <a name="padraoarquitetural"></a>
 A arquitetura utilizada no projeto será, essencialmente, a arquitetura providenciada pelo _framework_ de desenvolvimento _web_ **Django**, construído em torno do conceito de **_MVC_** (Model View Controller).<br> 
 Com o advento da Internet, o conceito citado vem crescendo exponencialmente, isso porque tem sido visto como a melhor maneira de desenhar aplicações do tipo cliente-servidor. A grande maioria dos _frameworks_ de desenvolvimento _web_ da atualidade é baseada nele.<br>
 O Django utiliza o conceito de _MVC_ fazendo uma adaptação do mesmo e criando o que é chamado de _MTV_ (Model Template View). Tais conceitos serão apresentados nas seguintes seções.
 
-### 2.1 _MVC_ <a name="mvc"></a>
+#### 2.1.1 _MVC_ <a name="mvc"></a>
 
 O funcionamento do _MVC_ está representado na figura a seguir:
 
@@ -80,7 +83,7 @@ O funcionamento do _MVC_ está representado na figura a seguir:
 
 * **Controller (C\):** É a camada intermediária, que controla o fluxo de informações entre a View e a Model. É nela que as requisições de usuários são recebidas e tratadas para que a comunicação entre as duas camadas presentes na extremidades da aplicação seja feita de maneira correta.
 
-### 2.2 _MTV_ <a name="mtv"></a>
+#### 2.1.2 _MTV_ <a name="mtv"></a>
 O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de implementação denominada o padrão MTV (Model - Template -View), que é descrito a seguir:
 
 [![MVC](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)](https://uploaddeimagens.com.br/images/001/635/983/original/MTV.png?1537923217)
@@ -88,6 +91,15 @@ O Django utiliza o padrão MVC, no entanto ele usa sua própria lógica de imple
 * **Model (M):**  Assim como no MVC, a _Model_ é a camada de acesso a dados. Essa camada contém tudo e qualquer coisa sobre os dados: como acessá-lo, como validá-lo, quais comportamentos ele possui e as relações entre os dados.
 * **Template (T):** No MVC, a camada _Template_ é representada como a View, que é a camada de apresentação. Essa camada contém questões relacionadas à apresentação: como algo deve ser exibido em uma página da Web ou outro tipo de documento.
 * **View (V):** No MVC, a camada _View_ é a Controller, que controla o fluxo das informações. Essa camada contém a lógica que representa o intermédio entre a Model e a camada Template.
+
+### 2.2 Estilos Arquiteturais <a name="estilosarquiteturais"></a>
+Estilo arquiteturais são princípios aplicados ao padrão arquitetural, a fim de dar um grau de uniformidade à arquitetura. Tendo em vista esse conceito, foi aplicado os seguintes estilos arquiteturais ao projeto.
+
+#### 2.2.1 Stand-Alone
+A aplicação é independente e não depende de terceiros que fornecem dados ou serviços para a aplicação. Portanto, este estilo arquitetural faz-se presente na representação da arquitetura deste projeto.
+
+#### 2.2.2 N-Camadas
+A aplicação é dividida em um conjunto de camadas, cada uma especializada em um tipo de serviço específico. Este é um estilo muito comum em padrões arquiteturais que utilizam MVC ou MTV, o qual está sendo usado neste projeto. Portanto, a aplicação é formada por 3 camadas, sendo Model, Template e View. 
 
 ## 3: Padrões de Projeto <a name="padroes"></a>
 
