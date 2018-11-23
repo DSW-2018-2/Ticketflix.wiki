@@ -47,7 +47,5 @@
 - US10 - Compra
     - Estória interligada ao carrinho de compras. Aqui o usuário finaliza a sua compra.
 
-## O que não foi feito e por quê? 
-
-
-
+- US11 - Pagamento
+    - Estória interligada à compra. Aqui o usuário seleciona uma das formas de pagamento e depois visualiza uma janela de confirmação das informações deste pagamento.
