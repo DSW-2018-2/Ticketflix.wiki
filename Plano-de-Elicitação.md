@@ -36,3 +36,6 @@ As categorias a serem utilizadas englobam 3 níveis de priorização sendo eles:
 * [Questionários](https://github.com/DSW-2018-2/Ticketflix/wiki/Question%C3%A1rios)
 * [MoSCoW](https://github.com/DSW-2018-2/Ticketflix/wiki/Moscow)
 * [Protótipo](https://github.com/DSW-2018-2/Ticketflix/wiki/Prot%C3%B3tipo)
+* [Diagrama de Causa e Efeito](https://github.com/DSW-2018-2/Ticketflix/wiki/Diagrama-de-Causa-e-Efeito)
+* [Brainstorming](https://github.com/DSW-2018-2/Ticketflix/wiki/Brainstorming)
+
