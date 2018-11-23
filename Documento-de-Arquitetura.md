@@ -20,6 +20,7 @@
 |22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
 |22/11/2018|0.5| Adição dos estilos arquiteturais e adicionando versão 2 do NFR | Maria Luiza e Adrianne Alves  |
 |22/11/2018|0.6| Correção das classes na descrição do diagrama | Mariana Mendes  |
+|23/11/2018|0.7| Correção das classes na descrição do diagrama | João Pereira  |
 
 ## Índice Analítico 
 
@@ -245,9 +246,9 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
   - **Ticket**: Classe definida para o ticket de uma espetáculo. Possui atributos básicos como sessão a que esse ticket pertence, o tipo de ticket, correspondente à inteira ou meia entrada e o preço do mesmo. Essa classe compõe a classe Card.
   - **Session**: Classe que define as sessões de uma espetáculo. Possui atributos como a que espetáculo pertence, a data , o tempo de execução, a localização e o número de entradas disponíveis. É composta por tickets e compõe uma sessão.
   - **User**: Classe que determina o usuário do sistema, com atributos como nome, login, senha e email. É especializada em administrador e cliente.
-  - **Payment**: Classe destinada ao pagamento que tem como principal atributo o preço total da compra. É especializada em cartão de crédito e boleto. Compõe uma compra.
+  - **PaymentStrategy**: Classe destinada ao pagamento que tem como principal atributo o preço total da compra. É especializada em cartão de crédito e boleto. Compõe uma compra.
   - **CreditCard**: Classe que define um cartão de crédito. Possui atributos como nome do proprietário, número do cartão, código de segurança. É uma especialização de pagamento.
-  - **PaymentSlip**: Classe definida para boleto, contendo como atributos o nome do proprietário, seu cpf, data de vencimento e cnpj da empresa. É uma das especializações de pagamento.
+  - **BankTicket**: Classe definida para boleto, contendo como atributos o nome do proprietário, seu cpf, data de vencimento e cnpj da empresa. É uma das especializações de pagamento.
 
 - **Relações**
 
