@@ -296,3 +296,5 @@ O fluxo de criação dos objetos, é realizado pelo administrador. Ele inicia ca
 ## 6 Referências <a name="referencias"></a>
 
 CHUNG, Lawrence et al. Non-functional requirements in software engineering. Springer Science & Business Media, 2012.
+
+SERRANO, Milene. Arquitetura e Desenho de Software - Aula 02. 2018. 45 slides. Material apresentado na disciplina de Arquitetura e Desenho de Software no curso de Engenharia de Software da UnB, FGA.
