@@ -18,7 +18,7 @@
 |15/11/2018|0.2| Evolução do Diagrama de Pacotes | João Pedro Sconetto |
 |22/11/2018|0.3| Adição do diagrama lógico do banco e descrição das tabelas da versão 1, além da linkagem | Adrianne Alves |
 |22/11/2018|0.4| Adição do diagramas de sequências | Andrew Lucas, Maria Luiza e Adrianne Alves  |
-|22/11/2018|0.5| Adição dos estilos arquiteturais | Maria Luiza e Adrianne Alves  |
+|22/11/2018|0.5| Adição dos estilos arquiteturais e adicionando versão 2 do NFR | Maria Luiza e Adrianne Alves  |
 |22/11/2018|0.6| Correção das classes na descrição do diagrama | Mariana Mendes  |
 
 ## Índice Analítico 
@@ -290,7 +290,11 @@ O diagrama abaixo representa a arquitetura geral do Ticketflix :
 
 O diagrama de interdependência abaixo representa os requisitos não-funcionais do Ticketflix:
 
+**Versão 1**
 ![](https://github.com/DSW-2018-2/Ticketflix/blob/develop/docs/diagrama-nfr.png)
+
+**Versão 2**
+![](https://uploaddeimagens.com.br/images/001/741/363/original/Diagrama_NFR.png?1542941309)
 
 ### 5.4 Diagrama de sequência
 Para melhor compreensão das interações entre os objetos, foi elaborado dois diagramas de sequência um para a sequência do processo realizado pelo usuário, ao realizar o fluxo de compra. E outro, o fluxo do administrador, ambos seguem abaixo:
