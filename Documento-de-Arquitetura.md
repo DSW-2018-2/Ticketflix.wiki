@@ -57,7 +57,20 @@ Ticketflix será uma ferramenta desenvolvida voltada para empresas que fornecem 
 
 ### 1.3 Metodologia <a name="metodologia"></a>
 
-Para a elaboração desse arquivo, houve a divisão por artefato necessário para descrição da arquitetura do projeto. A primeira coisa feita 
+Para a elaboração desse arquivo, houve a divisão por artefato necessário para descrição da arquitetura do projeto. A primeira coisa feita foi a definição dos tópicos a serem descritos no documento, essa atividade foi realizada pelo **João Sconetto e Mariana**.
+
+| Tópico | Autores |
+| -- | -- |
+| Diagrama de pacotes | **João Sconetto e Mariana** |
+| Diagrama de classes | **Adrianne Alves, Andrew Lucas, Maria Luiza e Natália** | 
+| NFR inicial | **Diego Barbosa e João Pereira**  | 
+| Representação arquitetural | **Natália Rodrigues e Maria Luiza** |
+| Diagrama lógico do banco | **Adrianne Alves** |
+| Diagrama de sequência | **Andrew Lucas, Maria Luiza e Adrianne Alves** |
+| Estilos arquiteturais | **Maria Luiza e Adrianne Alves**|
+| Diagrama NFR versão 2 | **Maria Luiza e Adrianne Alves**|
+
+É preciso salientar que a versão do documento conta com a revisão de **todos os membros** da equipe.
 
 ### 1.4	Definições, acrônimos e abreviações  <a name="definicoes"></a>
 
