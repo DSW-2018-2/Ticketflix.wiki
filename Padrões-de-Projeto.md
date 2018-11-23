@@ -12,6 +12,7 @@
 |22/11/2018 | 0.1.8 | Modificando o padrão Facade para o Mediator | Maria Luiza |
 |22/11/2018 | 0.1.9 | Adicionando a metodologia | Adrianne Alves |
 |23/11/2018 | 0.2.0 | Modificando estrutura do documento e os diagramas do Mediator, Composite, Strategy e Template Method | Natália Rodrigues |
+|23/11/2018 | 0.2.1 | Modificando o diagrama do padrão Observer, acrescentando alguns aspectos da aplicação do composite e adicionando o tópico de observações | Natália Rodrigues |
 
 ## Índice Analítico 
 1. [Metodologia](#metodologia)
@@ -23,7 +24,7 @@
      2.1.4 [Composite](#composite)<br>
      2.1.5 [Observer](#observer)<br>
      2.1.6 [Facade](#facade)<br>
-  2.2 [Diagrama de classe](#diagrama)
+  2.2 [Diagrama de classe](#diagrama)<br>
   2.3 [Observações](#observacoes)
 3. [GRASPS](#grasps)
 4. [Referências](#referencia)
