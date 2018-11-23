@@ -45,7 +45,7 @@ Esse pacote pode usar convenções comuns do Django, tais como ter submódulos m
 Assim quando desejar utilizar um módulo existente, basta importa-lo, diminuindo a duplicidade do código, e facilitando o desenvolvimento, pois é possível importar módulos de outros projetos. 
 
 ### 2.2  Possíveis implementações
-A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, espetáculo, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de: atração, pagamento e produtos, os quais podem ser facilmente acrescentados.
+A aplicação pode ser reutilizada para construção de sistemas que envolvam em seu contexto carrinho, compra, pagamento, espetáculo, sessão e ingresso. Pois devido aos padrões de projeto utilizados novos tipos de: espetáculo, pagamento e produtos, os quais podem ser facilmente acrescentados.
 
 ![Framework](https://uploaddeimagens.com.br/images/001/740/959/original/FrameworkPadr%C3%B5es_Diagrama_de_classe_%281%29.png?1542921676)
 [Ampliar a imagem](https://uploaddeimagens.com.br/images/001/740/959/original/FrameworkPadr%C3%B5es_Diagrama_de_classe_%281%29.png?1542921676)
