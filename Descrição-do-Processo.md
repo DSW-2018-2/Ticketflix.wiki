@@ -5,38 +5,45 @@
 |Adrianne Alves |05/09/2018| Descrição dos processos 2.10 ao 2.14 |0.0.2|
 |Maria Luiza |06/09/2018| Descrição dos processos 2.7 ao 2.9 |0.0.3|
 |Adrianne Alves |06/09/2018| Descrição dos processos 2.14 ao 2.18 |0.0.4|
-|João Pedro Pereira |09/09/2018| Inclusão da nova atividade 2.14 e renumeração das posteriores a ela |0.0.5|
+|João Pedro Pereira |09/09/2018| Inclusão da nova atividade 2.14|0.0.5|
+|Adrianne Alves e Maria Luiza |22/11/2018| Adição da metodologia |0.0.6|
 
 ## Sumário
 1. [Introdução](#1-introdução)
-2. [Tarefas do processo](#2-tarefas-do-processo)<br/>
-2.1. [Definição do escopo](#21-definição-do-escopo)<br/>
-2.2. [Definição das tecnologias do projeto](#22-definição-das-tecnologias-do-projeto)<br/>
-2.3. [Elicitação de requisitos](#23-elicitação-de-requisitos)<br/>
-2.4. [Definição de features](#23-definição-de-features)<br/>
-2.5. [Elaboração do Design/Arquitetura do Sistema](#25-elaboração-do-design-arquitetura-do-sistema)<br/>
-2.6. [Definição do Product Backlog](#26-definição-do-product-backlog)<br />
-2.7. [Planejamento da Release](#27-planejamento-da-realease) <br/>
-2.8. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
-2.8.1. [Definição do Sprint Backlog](#281-definição-do-sprint-backlog) <br/>
-2.8.2. [Pontuação das histórias do usuário](#282-pontuação-das-histórias-do-usuário) <br/>
-2.8.3. [Definição de critérios de aceitação](#283-definição-de-critérios-de-aceitação) <br/>
-2.8.4. [Definição de pares de execução](#284-definição-de-pares-de-execução) <br/>
-2.9. [Desenvolvimento](#29-desenvolvimento) <br/>
-2.10 [Garantia da Qualidade](#210-garantia-da-qualidade)<br/>
-2.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
-2.12 [Revisão de Sprint](#212-revisão-de-sprint)<br/>
-2.13 [Retrospectiva da Sprint](#213-retrospectiva-da-sprint)<br/>
-2.14 [Gerenciamento de Mudança de Requisitos](#214-gerenciamento-de-mudança-de-requisitos)<br/>
-2.15 [Execução do pipeline de entrega](#215-execução-do-pipeline-de-entrega)<br/>
-2.16 [Correção de Erros](#216-correção-de-erros)<br/>
-2.17 [Publicação da Release](#217-publicação-da-release)<br/>
-2.18 [Execução das Tarefas de Integridade](#218-execução-das-tarefas-de-integridade)<br/>
-2.19 [Disponibilização da Nova Versão Para o Usuário](#219-disponibilização-da-nova-versão-para-o-usuário)<br/>
+2. [Metodologia](#metodologia)
+3. [Tarefas do processo](#2-tarefas-do-processo)<br/>
+3.1. [Definição do escopo](#21-definição-do-escopo)<br/>
+3.2. [Definição das tecnologias do projeto](#22-definição-das-tecnologias-do-projeto)<br/>
+3.3. [Elicitação de requisitos](#23-elicitação-de-requisitos)<br/>
+3.4. [Definição de features](#23-definição-de-features)<br/>
+3.5. [Elaboração do Design/Arquitetura do Sistema](#25-elaboração-do-design-arquitetura-do-sistema)<br/>
+3.6. [Definição do Product Backlog](#26-definição-do-product-backlog)<br />
+3.7. [Planejamento da Release](#27-planejamento-da-realease) <br/>
+3.8. [Planejamento da Sprint](#28-planejamento-da-sprint) <br/>
+3.8.1. [Definição do Sprint Backlog](#281-definição-do-sprint-backlog) <br/>
+3.8.2. [Pontuação das histórias do usuário](#282-pontuação-das-histórias-do-usuário) <br/>
+3.8.3. [Definição de critérios de aceitação](#283-definição-de-critérios-de-aceitação) <br/>
+3.8.4. [Definição de pares de execução](#284-definição-de-pares-de-execução) <br/>
+3.9. [Desenvolvimento](#29-desenvolvimento) <br/>
+3.10 [Garantia da Qualidade](#210-garantia-da-qualidade)<br/>
+3.11 [Realização de Daily Meeting](#211-realização-de-daily-meeting)<br/>
+3.12 [Revisão de Sprint](#212-revisão-de-sprint)<br/>
+3.13 [Retrospectiva da Sprint](#213-retrospectiva-da-sprint)<br/>
+3.14 [Gerenciamento de Mudança de Requisitos](#214-gerenciamento-de-mudança-de-requisitos)<br/>
+3.15 [Execução do pipeline de entrega](#215-execução-do-pipeline-de-entrega)<br/>
+3.16 [Correção de Erros](#216-correção-de-erros)<br/>
+3.17 [Publicação da Release](#217-publicação-da-release)<br/>
+3.18 [Execução das Tarefas de Integridade](#218-execução-das-tarefas-de-integridade)<br/>
+3.19 [Disponibilização da Nova Versão Para o Usuário](#219-disponibilização-da-nova-versão-para-o-usuário)<br/>
 
 ## 1. Introdução
 
+## 2. Metodologia <a name="metodologia"></a>
+
+Após o desenvolvimento do modelo do processo a ser seguido pelo time, foi realizado um esforço para a descrição das atividades definidas. As alunas **Adrianne e Maria Luiza**, em posse do diagrama, descreveu ou definiu cada uma das atividades e subprocessos elaborados, de acordo com o contexto a ser desenvolvido, mas o documento foi revisado pelos **demais membros**. A divisão encontra-se presente na [ata de reunião](https://github.com/DSW-2018-2/Ticketflix/wiki/Ata-da-Reuni%C3%A3o-6) e o resultado desse execicio encontra-se abaixo.
+
 ## 2. Tarefas do processo
+
 ### 2.1. Definição do escopo
 Esta tarefa define o escopo do projeto, o qual é definido o tema que será feito no projeto, bem como a plataforma que será desenvolvida, seja Web ou Mobile. O artefato gerado por esta tarefa é o Documento de Visão, o qual auxilia na Elicitação de Requisitos.
 
