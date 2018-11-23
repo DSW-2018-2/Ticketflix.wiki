@@ -11,6 +11,7 @@
 |22/11/2018 | 0.1.7 | Adicionando justificativa dos padrão de projeto do Decorator | Mariana Mendes e João Pedro Sconetto |
 |22/11/2018 | 0.1.8 | Modificando o padrão Facade para o Mediator | Maria Luiza |
 |22/11/2018 | 0.1.9 | Adicionando a metodologia | Adrianne Alves |
+|23/11/2018 | 0.2.0 | Modificando estrutura do documento e os diagramas do Mediator, Composite, Strategy e Template Method | Natália Rodrigues |
 
 ## Índice Analítico 
 1. [Metodologia](#metodologia)
@@ -54,7 +55,7 @@ O padrão decorator foi aplicado na model SPECTACLE onde o mesmo atua como o com
 Foi feita uma adaptação no Decorator, devido a limitação da tecnologia utilizada. Tivemos que adaptar as classes abstratas e foi preciso fazer uma composição por meio de uma chave estrangeira nos objetos decoradores.
 
 ## 2.1.2 Strategy e Template Method<a name = "strategy"></a>
-![Strategy](https://uploaddeimagens.com.br/images/001/734/840/original/strategy.png?1542641522)
+![Strategy](http://uploaddeimagens.com.br/images/001/741/431/original/Padr%C3%B5es_Diagrama_de_classe-Page-1.png?1542943958)
 
 ### Strategy
 #### Forma Aplicada
@@ -73,7 +74,7 @@ O padrão Template Method foi aplicado na classe Payment onde a mesma possui uma
 * PAYMENT: Classe que contém o método template
 
 ## 2.1.3 Mediator <a name = "mediator"></a>
-![Mediator](https://uploaddeimagens.com.br/images/001/734/860/original/Facade.png?1542642009)
+![Mediator](http://uploaddeimagens.com.br/images/001/741/428/original/Padr%C3%B5es_Diagrama_de_classe-Page-2.png?1542943706)
 
 #### Forma Aplicada
 O padrão Mediator foi aplicado na classe Cart onde a mesma atua como um mediador entre os itens a serem colocados no carrinho, ou seja, as classes BomboniereProduct e Ticket, e a classe Purchase. 
@@ -85,7 +86,7 @@ O padrão Mediator foi aplicado na classe Cart onde a mesma atua como um mediado
 * PURCHASE: Classe concreta
 
 ## 2.1.4 Composite <a name = "composite"></a>
-![Composite ](https://uploaddeimagens.com.br/images/001/734/873/original/composite.png?1542642307)
+![Composite ](http://uploaddeimagens.com.br/images/001/741/429/original/Padr%C3%B5es_Diagrama_de_classe-Page-2_%281%29.png?1542943832)
 
 #### Forma Aplicada
 O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.
