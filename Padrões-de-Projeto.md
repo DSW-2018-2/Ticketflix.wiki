@@ -15,15 +15,16 @@
 
 ## Índice Analítico 
 1. [Metodologia](#metodologia)
-2. [Padrões de Projeto](#padroes)
+2. [Padrões de Projeto](#padroes)<br>
   2.1 [Padrões aplicados](#aplicados)<br>
-  2.2 [No diagrama de classes](#diagrama)<br>
-     2.2.1 [Decorator](#decorator) <br>
-     2.2.2 [Strategy e Template Method](#strategy)<br>
-     2.2.3 [Mediator](#mediator)<br>
-     2.2.4 [Composite](#composite)<br>
-     2.2.5 [Observer](#observer)<br>
-  2.3 [Diagrama de classe](#diagrama)
+     2.1.1 [Decorator](#decorator) <br>
+     2.1.2 [Strategy e Template Method](#strategy)<br>
+     2.1.3 [Mediator](#mediator)<br>
+     2.1.4 [Composite](#composite)<br>
+     2.1.5 [Observer](#observer)<br>
+     2.1.6 [Facade](#facade)<br>
+  2.2 [Diagrama de classe](#diagrama)
+  2.3 [Observações](#observacoes)
 3. [GRASPS](#grasps)
 4. [Referências](#referencia)
 
@@ -39,7 +40,7 @@ O conceito de padrões de projeto diz respeito a princípios e soluções usadas
 
 ## 2.1 Padrões aplicados <a name="aplicados"></a>
 
-## 2.1.1 Decorator<a name = "decorator"></a>
+### 2.1.1 Decorator<a name = "decorator"></a>
 ![Decorator](https://uploaddeimagens.com.br/images/001/734/825/original/Decorator.png?1542641075)
 
 #### Forma Aplicada
@@ -54,7 +55,7 @@ O padrão decorator foi aplicado na model SPECTACLE onde o mesmo atua como o com
 #### Justificativa de Adaptação
 Foi feita uma adaptação no Decorator, devido a limitação da tecnologia utilizada. Tivemos que adaptar as classes abstratas e foi preciso fazer uma composição por meio de uma chave estrangeira nos objetos decoradores.
 
-## 2.1.2 Strategy e Template Method<a name = "strategy"></a>
+### 2.1.2 Strategy e Template Method<a name = "strategy"></a>
 ![Strategy](http://uploaddeimagens.com.br/images/001/741/431/original/Padr%C3%B5es_Diagrama_de_classe-Page-1.png?1542943958)
 
 ### Strategy
@@ -73,7 +74,7 @@ O padrão Template Method foi aplicado na classe Payment onde a mesma possui uma
 #### Classes Aplicadas
 * PAYMENT: Classe que contém o método template
 
-## 2.1.3 Mediator <a name = "mediator"></a>
+### 2.1.3 Mediator <a name = "mediator"></a>
 ![Mediator](http://uploaddeimagens.com.br/images/001/741/428/original/Padr%C3%B5es_Diagrama_de_classe-Page-2.png?1542943706)
 
 #### Forma Aplicada
@@ -85,11 +86,11 @@ O padrão Mediator foi aplicado na classe Cart onde a mesma atua como um mediado
 * TICKET: Classe concreta
 * PURCHASE: Classe concreta
 
-## 2.1.4 Composite <a name = "composite"></a>
+### 2.1.4 Composite <a name = "composite"></a>
 ![Composite ](http://uploaddeimagens.com.br/images/001/741/429/original/Padr%C3%B5es_Diagrama_de_classe-Page-2_%281%29.png?1542943832)
 
 #### Forma Aplicada
-O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto.
+O padrão composite foi aplicado nas classes Product e Combo, uma vez que um combo pode ser composto por vários produtos e ele por si só é também um produto. Em respeito ao padrão, foi criada uma classe abstrata PRODUCTCOMPONENT que seta os atributos comuns às duas classes, levando em conta que o Combo é também um produto.
 
 #### Classes Aplicadas
 * PRODUCTCOMPONENT: Classe Component
@@ -99,8 +100,8 @@ O padrão composite foi aplicado nas classes Product e Combo, uma vez que um com
 #### Justificativa de Adaptação
 Foi realizado uma adaptação no Composite, devido a limitação da tecnologia utilizada que não aceita um relacionamento com a classe abstrata, então a composição foi realizada com a própria leaf.
 
-## 2.1.5 Observer <a name = "observer"></a>
-![Observer](https://uploaddeimagens.com.br/images/001/737/960/original/observer.png?1542759248)
+### 2.1.5 Observer <a name = "observer"></a>
+![Observer](http://uploaddeimagens.com.br/images/001/741/461/original/Padr%C3%B5es_Diagrama_de_classe-Page-2_%282%29.png?1542948029)
 
 #### Forma Aplicada
 O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a classe Payment é o observador, a qual notifica a classe Purchase quando há algum pagamento realizado, para que a compra seja de fato realizada.
@@ -112,7 +113,7 @@ O padrão Observer foi aplicado nas classes de Purchase e de Payment, onde a cla
 #### Justificativa de Adaptação
 Foi feita uma adaptação no Observer, pois a classe PAYMENT fica observando a própria classe para notificar a PURCHASE quando o pagamento for realizado, para que ela atualize o status de pagamento e de fato finalize a compra.
 
-## 2.1.6 Facade <a name = "facade"></a>
+### 2.1.6 Facade <a name = "facade"></a>
 
 #### Forma Aplicada
 O django utiliza de roteamento de urls centralizados em uma fachada no arquivo urls.py (uma facade por app e uma geral do projeto). As requisições são centralizadas pelo servidor Django que chama a classe view mapeada para o padrão de URL.
@@ -120,9 +121,12 @@ O django utiliza de roteamento de urls centralizados em uma fachada no arquivo u
 #### Classes Aplicadas
 Arquivos urls.py.
 
-## 2.1.7 Diagrama de classe
+## 2.2 Diagrama de classe <a name = "diagrama"></a>
 ![Diagrama](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
 [Ampliar a imagem](https://uploaddeimagens.com.br/images/001/734/886/original/Padr%C3%B5es_Diagrama_de_classe.png?1542642461)
+
+## 2.3 Observações <a name = "observacoes"></a>
+Alguns métodos existentes nos diagramas puros de cada padrão deixaram de existir nos diagramas e classes dos padrões aqui aplicados por conta da tecnologia utilizada, uma vez que o Django é baseado no padrão arquitetural <i>MVC</i>, que utiliza o estilo <i>N-Camadas</i> e faz com que a lógica de processamento de requisições, tal como a definição dos métodos responsáveis por determinados comportamentos dos objetos no sistema, seja realizada em classes e rotinas diferentes daquelas que modelam os objetos.
 
 ## 3. GRASP 
 
