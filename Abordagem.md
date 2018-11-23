@@ -9,6 +9,7 @@
 |Diego França|25/08/2018|Revisão do texto|0.0.6|
 |Mariana de Souza Mendes|20/11/2018|Correção de português e adiciona uma justificativa ao papel de scrum|0.0.6|
 |Adrianne Alves|22/11/2018| Adição de metodologia e conclusão |0.0.7|
+|Mariana Mendes|23/11/2018| Pequena correção no Resultado |0.0.8|
 
 ## Sumário
 1. [Introdução](#1-introdução)
