@@ -29,7 +29,7 @@ A aplicação desenvolvida consiste em uma plataforma de venda de ingressos e vi
 ||Nome|GitHub|E-mail|
 |---|--|--|--|
 |![](https://avatars3.githubusercontent.com/u/22451668?s=70&v=4)|Andrew Lucas|[@andrewlucasgs](https://github.com/andrewlucasgs)|andrewlucasgs@gmail.com|
-|![](https://avatars2.githubusercontent.com/u/16694289?s=70&v=4)|Adrianne Alves|[@drianne](https://github.com/drianne)|driah_as@hotmail.com|
+|![](https://avatars2.githubusercontent.com/u/16694289?s=70&v=4)|Adrianne Alves|[@drianne](https://github.com/drianne)|adrianneas.soft@gmail.com|
 |![](https://avatars0.githubusercontent.com/u/14080330?s=70&v=4)|Diego Barbosa|[@diego-bf](https://github.com/diego-bf)|diegobmf@gmail.com|
 |![](https://avatars1.githubusercontent.com/u/13935419?s=70&v=4)|João Pedro Pereira|[@jplpereira](https://github.com/jplpereira)|jplpereira@gmail.com|
 |![](https://avatars0.githubusercontent.com/u/11671985?s=70&v=4)|João Pedro Sconetto|[@sconetto](https://github.com/sconetto)|sconetto.joao@gmail.com|
